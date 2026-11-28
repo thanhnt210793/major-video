@@ -8,7 +8,15 @@ Bạn không cần biết lập trình. Bạn chỉ cần làm 4 việc:
 
 Mọi việc còn lại Claude làm: tìm nguồn, kiểm tra thông tin, viết kịch bản, làm giọng đọc, vẽ hình, dựng video.
 
-Video làm ra là video dọc 30–60 giây cho TikTok và YouTube Shorts. Mỗi video kể **một tình huống** trong **một nghề**, nhìn qua mắt người làm nghề đó, dành cho học sinh cấp 2 và cấp 3.
+Video làm ra là video dọc dài **3–5 phút** cho TikTok và YouTube, dành cho học sinh cấp 2 và cấp 3. Loạt video chính là **"Một ngày làm [nghề]"**. Mỗi video giới thiệu **một nghề**, nhìn qua mắt người làm nghề đó, theo 4 phần:
+1. **Một ngày làm việc:** làm những gì, xử lý những gì, giờ làm ra sao. Có một chuyện bất ngờ trong ngày làm điểm nhấn.
+2. **Khó khăn và thuận lợi.**
+3. **Thăng tiến và lương:** các bậc thăng tiến, ở mỗi bậc làm gì, lương bao nhiêu (có nguồn, có năm).
+4. **Học gì:** học ngành gì, và cần những kỹ năng gì để ra làm được nghề.
+
+Video dài hơn 3 phút thì trên YouTube là video thường, không nằm trong mục Shorts.
+
+Nếu bạn muốn, kênh vẫn làm được video kể **một tình huống** riêng của nghề, dài 30–70 giây, như video "Lỗi trên hệ thống thật sau khi phát hành".
 
 ## Chuẩn bị (chỉ làm một lần)
 
@@ -71,10 +79,11 @@ Hoá ra máy tính cộng số lẻ không chính xác tuyệt đối...
 Ghi chú: giọng vui, dài khoảng 45 giây
 ```
 
-Chỉ có một dòng cũng được, ví dụ `/lam-video nghề điều dưỡng`. Khi đó Claude sẽ đề xuất vài tình huống cụ thể để bạn chọn.
+Mẫu trên là cho video một tình huống. Muốn làm video "Một ngày làm [nghề]", chỉ một dòng là đủ, ví dụ `/lam-video một ngày làm điều dưỡng`. Claude sẽ tự tìm nguồn cho cả 4 phần.
 
 Mẹo để video hay:
-- Chọn **một tình huống**, có **một khoảnh khắc bất ngờ**. "Một ngày của bác sĩ" thì quá rộng; "bác sĩ trực đêm nhận ca cấp cứu lúc 2 giờ sáng" thì vừa.
+- Nêu **nghề cụ thể**: "lập trình viên back-end" thay vì "làm IT"; "điều dưỡng ở bệnh viện" thay vì "ngành y".
+- Có chuyện vui hay bất ngờ của nghề thì kể ra. Claude sẽ đưa nó vào làm **điểm nhấn** trong phần "một ngày". Với video một tình huống, chọn **một tình huống** có **một khoảnh khắc bất ngờ**.
 - Nói rõ **người xem nên hiểu gì** sau khi xem.
 - Con số, mức lương, "nhiều nhất", "đa số"… Claude sẽ tìm nguồn để kiểm tra. Điều gì không tìm được nguồn sẽ bị bỏ hoặc nói lại cho đúng.
 
@@ -159,6 +168,16 @@ Gom nhiều góp ý vào **một tin nhắn** thì Claude sửa một lần, nha
 Đổi màu hay cỡ chữ thì Claude sửa ngay. Đổi lời thoại thì Claude kiểm tra lại độ dài và thông tin trước khi sửa. Nếu đổi cả câu chuyện, ví dụ thêm hoặc bớt cảnh, kịch bản sẽ phải duyệt lại.
 
 Video nằm trong thư mục `videos/<nhóm>/<tên video>/renders/`. Mỗi lần sửa có một bản mới, đuôi số tăng dần (`-1`, `-2`, …). Bản số lớn nhất là bản mới nhất.
+
+## Khi video đã xong
+
+Khi bạn thấy video ổn, nhắn "chốt". Claude kiểm tra lần cuối rồi mở thư mục chứa video để bạn tự đăng.
+
+Sau đó gõ `/hoan-thanh` kèm tên video, ví dụ `/hoan-thanh mot-ngay-lap-trinh-vien`, để dọn dẹp:
+- **Giữ lại:** bản video cuối cùng, kịch bản, nguồn, giọng đọc đã dùng và phần dựng, để sau này còn sửa được.
+- **Xoá:** các bản xem thử cũ, ảnh chụp kiểm tra, các lượt đọc không dùng.
+
+Claude luôn cho bạn xem danh sách sẽ xoá và hỏi trước khi xoá. Bạn chọn "Chưa xoá" thì không có gì bị xoá.
 
 ## Làm tiếp một video cũ
 

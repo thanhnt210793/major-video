@@ -51,6 +51,15 @@ const HOOK_NAMES = {
   "relatable": "Điều học sinh từng gặp",
   "wrong-move": "Làm sai trước mắt người xem",
 };
+// Vietnamese names for scene `part` ids ("Một ngày làm <nghề>" series, scripts/validate-storyboard.mjs).
+const PART_NAMES = {
+  "hook": "mở đầu",
+  "mot-ngay": "Phần 1 · Một ngày làm việc",
+  "kho-khan-thuan-loi": "Phần 2 · Khó khăn và thuận lợi",
+  "thang-tien-luong": "Phần 3 · Thăng tiến và lương",
+  "nganh-hoc": "Phần 4 · Học gì: ngành học và kỹ năng",
+  "cau-hoi": "kết",
+};
 const RESEARCH_STATUS = {
   verified: "✅ Đã kiểm chứng",
   simulation: "🎭 Tình huống giả lập",
@@ -171,11 +180,12 @@ export function render(doc, existing, { history, clearFeedback, resetApproval } 
     "",
     "## Kịch bản từng cảnh",
     "",
-    `Video dài khoảng ${secs(doc.durationSeconds ?? 0)} giây, gồm ${scenes.length} cảnh.`,
+    `Video dài khoảng ${secs(doc.durationSeconds ?? 0)} giây${(doc.durationSeconds ?? 0) >= 90 ? ` (${Math.floor(doc.durationSeconds / 60)} phút ${Math.round(doc.durationSeconds % 60)} giây)` : ""}, gồm ${scenes.length} cảnh.`,
   ];
   scenes.forEach((s, i) => {
     const end = (s.start ?? 0) + (s.duration ?? 0);
-    const tag = i === 0 ? " · mở đầu" : i === scenes.length - 1 ? " · kết" : "";
+    const tag = PART_NAMES[s.part] ? ` · ${PART_NAMES[s.part]}`
+      : i === 0 ? " · mở đầu" : i === scenes.length - 1 ? " · kết" : "";
     out.push("", `### Cảnh ${i + 1} · ${secs(s.start ?? 0)}–${secs(end)} giây${tag}`, "");
     for (const { key, label } of FIELDS) out.push(`- **${label}:** ${norm(s[key]) || EMPTY}`);
     if (s.voice) out.push(`- Giọng đọc riêng cho cảnh này: giọng có sẵn tên "${s.voice}"`);

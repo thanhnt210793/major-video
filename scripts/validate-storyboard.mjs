@@ -19,6 +19,18 @@ const RESEARCH_STATUSES = ["verified", "simulation", "unverified"];
 // draft → approved (human approved script; build may start) → published
 const STORYBOARD_STATUSES = ["draft", "approved", "published"];
 const SPEC = { fps: 30, width: 1080, height: 1920, minSeconds: 30, maxSeconds: 70, hookMaxSeconds: 4 };
+// Series (CLAUDE.md "Video format"). A storyboard without `series` is a one-situation POV video.
+// "mot-ngay" = "Một ngày làm <nghề>": scenes tagged with `part`, in PARTS order, every part present.
+const SERIES = {
+  "mot-ngay": {
+    // 3–5 min (channel owner, 2026-10-28); up to 330 s leaves room for real narration timings.
+    targetSeconds: [180, 300],
+    maxSeconds: 330,
+    parts: ["hook", "mot-ngay", "kho-khan-thuan-loi", "thang-tien-luong", "nganh-hoc", "cau-hoi"],
+    // Parts whose scenes state facts (salary, ladder, majors) and so must cite research.
+    sourced: ["thang-tien-luong", "nganh-hoc"],
+  },
+};
 const EPS = 1e-6;
 // Pattern ids from .claude/skills/career-hook/hook-patterns.md (career-log compares retention by pattern).
 const HOOK_PATTERNS = [
@@ -44,8 +56,18 @@ export function validate(doc, { strict = false } = {}) {
   if (doc.fps !== SPEC.fps) errors.push(`\`fps\` must be ${SPEC.fps}.`);
   if (doc.width !== SPEC.width || doc.height !== SPEC.height)
     errors.push(`Canvas must be ${SPEC.width}x${SPEC.height}; got ${doc.width}x${doc.height}.`);
-  if (!isNum(doc.durationSeconds) || doc.durationSeconds < SPEC.minSeconds || doc.durationSeconds > SPEC.maxSeconds)
-    errors.push(`\`durationSeconds\` must be between ${SPEC.minSeconds} and ${SPEC.maxSeconds}.`);
+  if (doc.series !== undefined && !SERIES[doc.series])
+    errors.push(`\`series\` must be one of ${Object.keys(SERIES).join(", ")}, or absent for a one-situation video.`);
+  const series = SERIES[doc.series];
+  // The channel owner can lift the cap for one video: `lengthOverride` records who decided it and when.
+  const override = doc.lengthOverride;
+  if (override !== undefined && !(isNum(override?.maxSeconds) && isStr(override?.approvedBy) && isStr(override?.date)))
+    errors.push("`lengthOverride` needs `maxSeconds`, `approvedBy` and `date`.");
+  const maxSeconds = (isNum(override?.maxSeconds) && override.maxSeconds) || series?.maxSeconds || SPEC.maxSeconds;
+  if (!isNum(doc.durationSeconds) || doc.durationSeconds < SPEC.minSeconds || doc.durationSeconds > maxSeconds)
+    errors.push(`\`durationSeconds\` must be between ${SPEC.minSeconds} and ${maxSeconds}.`);
+  else if (series?.targetSeconds && (doc.durationSeconds < series.targetSeconds[0] || doc.durationSeconds > series.targetSeconds[1]))
+    warnings.push(`Series "${doc.series}" aims for ${series.targetSeconds.join("–")} s; this storyboard is ${doc.durationSeconds} s.`);
 
   const research = Array.isArray(doc.research) ? doc.research : [];
   if (!Array.isArray(doc.research)) errors.push("`research` must be an array (may be empty).");
@@ -101,6 +123,22 @@ export function validate(doc, { strict = false } = {}) {
         (strict ? errors : warnings).push(`${at}: cites unverified claim "${id}" — verify or remove before publishing.`);
     }
   }
+  if (series) {
+    let last = -1;
+    for (const [i, s] of scenes.entries()) {
+      const at = `scenes[${i}]${s?.id ? ` (${s.id})` : ""}`;
+      const p = series.parts.indexOf(s?.part);
+      if (p < 0) { errors.push(`${at}: \`part\` must be one of ${series.parts.join(", ")}.`); continue; }
+      if (p < last) errors.push(`${at}: part "${s.part}" comes after "${series.parts[last]}"; keep the parts in order.`);
+      last = Math.max(last, p);
+      if (series.sourced.includes(s.part) && !(Array.isArray(s.factIds) && s.factIds.length))
+        errors.push(`${at}: a "${s.part}" scene states facts, so it must cite \`factIds\`.`);
+    }
+    const missing = series.parts.filter((p) => !scenes.some((s) => s?.part === p));
+    if (missing.length) errors.push(`Series "${doc.series}" is missing part(s): ${missing.join(", ")}.`);
+    if (scenes[0] && scenes[0].part !== "hook") errors.push("The first scene must be the `hook` part.");
+  }
+
   if (scenes.length && isNum(doc.durationSeconds) && Math.abs(expectedStart - doc.durationSeconds) > EPS)
     errors.push(`Scenes end at ${expectedStart}s but \`durationSeconds\` is ${doc.durationSeconds}.`);
   if (isNum(scenes[0]?.duration) && scenes[0].duration > SPEC.hookMaxSeconds)

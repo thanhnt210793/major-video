@@ -78,13 +78,14 @@ If the input names a video, a kichban file, an occupation or an idea from `kichb
 - **Pick the occupation folder** `kichban/<group>/<n>-<occupation>/` from the group's `top-5-nganh-hot.md`, or `khac/` if none of the five fits. Create `khac/` when first needed.
 - **Tell them where it is filed** in one line, e.g. "Video này mình xếp vào nhóm Công nghệ thông tin, nghề Kỹ sư AI."
 - **Save their message verbatim** to `content/<slug>/y-tuong-goc.md`, with the date. Later steps check against it so their intent isn't lost.
-- **If the idea is only a career name** ("nghề y tá") or a whole field, Step 2 proposes concrete situations.
+- **Pick the series.** The default is a "Một ngày làm <nghề>" video (CLAUDE.md "Video format"; name `mot-ngay-<occupation>`). Make a one-situation video only when the idea is clearly one situation and the reviewer wants it told on its own. When unsure, ask in Step 2. A situation idea for an occupation that has no "Một ngày" video yet can become that video's highlight.
+- **If the idea is only a whole field** ("ngành y"), Step 2 proposes 2–3 specific occupations from the group's plan.
 
 ## Step 2 — Phân tích và gợi ý
 
 Judge the idea against the channel:
-- one career and one concrete situation
-- 30–70 s
+- one specific occupation; for a one-situation video, also one concrete situation
+- 3–5 min with all four parts for "Một ngày làm <nghề>"; 30–70 s for a one-situation video
 - a THCS/THPT audience
 - a first-person POV
 - facts kept separate from fiction
@@ -97,7 +98,7 @@ Reply in chat with four short parts:
 3. **Nên chỉnh:** only what applies, each with a concrete suggestion.
    - Several ideas → pick one, and say which.
    - No concrete situation → 2–3 situations to choose from.
-   - Too long for 60 s → what to cut.
+   - Too long for its length → what to cut.
    - Words a 12–18-year-old won't know → simpler words.
    - Facts that need a source (numbers, salaries, "most…") → say you will check them, and that anything unsourced gets cut or rephrased.
    - A weak opening → one hook idea, using the `/career-hook` patterns.
@@ -252,3 +253,4 @@ When they say it's done ("ok rồi", "chốt", "được rồi"):
 
 3. **Never upload or publish.** Never run `npx hyperframes publish`, `cloud`, `lambda` or `feedback`.
 4. **After they post it.** When they say it's posted, `/career-qa` step 4 marks it published, and `/career-log` records the links. When they share views and comments later, `/career-log` records those too.
+5. **Tidy up.** Once the final render is handed over, offer `/hoan-thanh <slug>`. It keeps the final video and everything needed to edit it later, and deletes the draft renders and caches, but only after they confirm the list.
