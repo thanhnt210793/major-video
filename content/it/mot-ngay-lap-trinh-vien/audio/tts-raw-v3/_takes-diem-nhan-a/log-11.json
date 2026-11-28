@@ -1,0 +1,62 @@
+{
+  "sceneId": "diem-nhan",
+  "voice": "Hải Đăng",
+  "ttsText": "Bốn giờ chiều, chị Mai báo… trang đặt hàng hỏng rồi! Mình chỉ sửa phần đăng nhập mà? Lần theo nhật ký lỗi… mười phút, hai mươi phút…",
+  "temperature": 1,
+  "candidates": [
+    {
+      "take": 0,
+      "file": "11-t0.wav",
+      "pitch_std_st": 2.6,
+      "pitch_range_st": 7.29,
+      "score": 4.42,
+      "duration_s": 6.56,
+      "whisper": {
+        "heard": "4 giờ chiều chị máy báo, trang đặt hàng hỏng rồi, mình chỉ sửa phần đăng nhập mà, lần theo nhật ký lỗi, 10 phút, 20 phút.",
+        "ratio": 0.8214285714285714,
+        "extra": 1
+      }
+    },
+    {
+      "take": 1,
+      "file": "11-t1.wav",
+      "pitch_std_st": 2.76,
+      "pitch_range_st": 6.88,
+      "score": 4.48,
+      "duration_s": 6.4,
+      "whisper": {
+        "heard": "4 giờ chiều chị Mai báo, chắc đã tháng hỏng rồi, mình chỉ sửa phần đăng nhập mà. Lần theo nhập ký lỗi 10 phút, 20 phút.",
+        "ratio": 0.7142857142857143,
+        "extra": 4
+      }
+    },
+    {
+      "take": 2,
+      "file": "11-t2.wav",
+      "pitch_std_st": 3.09,
+      "pitch_range_st": 8.52,
+      "score": 5.22,
+      "duration_s": 6.64,
+      "whisper": {
+        "heard": "4 giờ chiều chị mai báo. Trang đặt hàng hóng rồi, mình chỉ sửa phần đăng nhập mà. Lần theo nhiệt kỳ lỗi, 10 phút, 20 phút.",
+        "ratio": 0.75,
+        "extra": 3
+      }
+    },
+    {
+      "take": 3,
+      "file": "11-t3.wav",
+      "pitch_std_st": 3.02,
+      "pitch_range_st": 8.17,
+      "score": 5.06,
+      "duration_s": 6.48,
+      "whisper": {
+        "heard": "4 giờ chiều, chị mái báo, trang đặt hàng hỏng rồi, mình chỉ sửa phần đăng nhập mà, lần theo nhật ký lỗi 10 phút 20 phút.",
+        "ratio": 0.8214285714285714,
+        "extra": 1
+      }
+    }
+  ],
+  "chosen": 0,
+  "chosenOk": false
+}
