@@ -1,0 +1,2054 @@
+{
+  "bgm": {
+    "path": "assets/bgm/bed.wav",
+    "volume": 1,
+    "note": "in-house room tone; level, dips and fade baked by tools/make-bed.mjs"
+  },
+  "bgm_pending": false,
+  "voices": [
+    {
+      "frame": 1,
+      "path": "assets/voice/01.wav",
+      "duration_s": 2.16,
+      "words": [
+        {
+          "id": "w0",
+          "text": "50",
+          "start": 0.07,
+          "end": 0.35
+        },
+        {
+          "id": "w1",
+          "text": "bước",
+          "start": 0.35,
+          "end": 0.58
+        },
+        {
+          "id": "w2",
+          "text": "y",
+          "start": 0.58,
+          "end": 0.64
+        },
+        {
+          "id": "w3",
+          "text": "hệt…",
+          "start": 0.64,
+          "end": 0.94
+        },
+        {
+          "id": "w4",
+          "text": "lần",
+          "start": 0.94,
+          "end": 0.99
+        },
+        {
+          "id": "w5",
+          "text": "thứ",
+          "start": 1.22,
+          "end": 1.24
+        },
+        {
+          "id": "w6",
+          "text": "100.",
+          "start": 1.24,
+          "end": 1.9
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "path": "assets/voice/02.wav",
+      "duration_s": 5.76,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Mình",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "id": "w1",
+          "text": "làm",
+          "start": 0.24,
+          "end": 0.42
+        },
+        {
+          "id": "w2",
+          "text": "kiểm",
+          "start": 0.42,
+          "end": 0.66
+        },
+        {
+          "id": "w3",
+          "text": "thử",
+          "start": 0.66,
+          "end": 0.81
+        },
+        {
+          "id": "w4",
+          "text": "phần",
+          "start": 0.86,
+          "end": 1.08
+        },
+        {
+          "id": "w5",
+          "text": "mềm.",
+          "start": 1.08,
+          "end": 1.42
+        },
+        {
+          "id": "w6",
+          "text": "Trước",
+          "start": 1.63,
+          "end": 1.77
+        },
+        {
+          "id": "w7",
+          "text": "mỗi",
+          "start": 1.77,
+          "end": 1.98
+        },
+        {
+          "id": "w8",
+          "text": "bản",
+          "start": 1.98,
+          "end": 2.19
+        },
+        {
+          "id": "w9",
+          "text": "cập",
+          "start": 2.19,
+          "end": 2.4
+        },
+        {
+          "id": "w10",
+          "text": "nhật,",
+          "start": 2.4,
+          "end": 2.83
+        },
+        {
+          "id": "w11",
+          "text": "mình",
+          "start": 2.83,
+          "end": 3.06
+        },
+        {
+          "id": "w12",
+          "text": "tự",
+          "start": 3.06,
+          "end": 3.16
+        },
+        {
+          "id": "w13",
+          "text": "tay",
+          "start": 3.17,
+          "end": 3.32
+        },
+        {
+          "id": "w14",
+          "text": "bấm",
+          "start": 3.33,
+          "end": 3.48
+        },
+        {
+          "id": "w15",
+          "text": "lại",
+          "start": 3.48,
+          "end": 3.63
+        },
+        {
+          "id": "w16",
+          "text": "từng",
+          "start": 3.72,
+          "end": 3.87
+        },
+        {
+          "id": "w17",
+          "text": "bước,",
+          "start": 3.87,
+          "end": 3.98
+        },
+        {
+          "id": "w18",
+          "text": "xem",
+          "start": 4.26,
+          "end": 4.38
+        },
+        {
+          "id": "w19",
+          "text": "phần",
+          "start": 4.38,
+          "end": 4.59
+        },
+        {
+          "id": "w20",
+          "text": "cũ",
+          "start": 4.69,
+          "end": 4.78
+        },
+        {
+          "id": "w21",
+          "text": "còn",
+          "start": 4.78,
+          "end": 4.96
+        },
+        {
+          "id": "w22",
+          "text": "chạy",
+          "start": 4.96,
+          "end": 5.17
+        },
+        {
+          "id": "w23",
+          "text": "đúng",
+          "start": 5.18,
+          "end": 5.41
+        },
+        {
+          "id": "w24",
+          "text": "không.",
+          "start": 5.41,
+          "end": 5.75
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "path": "assets/voice/03.wav",
+      "duration_s": 4.16,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Bước",
+          "start": 0.06,
+          "end": 0.21
+        },
+        {
+          "id": "w1",
+          "text": "37…",
+          "start": 0.31,
+          "end": 0.64
+        },
+        {
+          "id": "w2",
+          "text": "mình",
+          "start": 0.64,
+          "end": 0.73
+        },
+        {
+          "id": "w3",
+          "text": "đánh",
+          "start": 0.91,
+          "end": 1.08
+        },
+        {
+          "id": "w4",
+          "text": "dấu",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "id": "w5",
+          "text": "\"đạt\"",
+          "start": 1.24,
+          "end": 1.39
+        },
+        {
+          "id": "w6",
+          "text": "theo",
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "id": "w7",
+          "text": "thói",
+          "start": 1.59,
+          "end": 1.77
+        },
+        {
+          "id": "w8",
+          "text": "quen,",
+          "start": 1.77,
+          "end": 2.08
+        },
+        {
+          "id": "w9",
+          "text": "rồi",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "id": "w10",
+          "text": "khựng",
+          "start": 2.24,
+          "end": 2.56
+        },
+        {
+          "id": "w11",
+          "text": "lại:",
+          "start": 2.56,
+          "end": 2.92
+        },
+        {
+          "id": "w12",
+          "text": "mình",
+          "start": 2.97,
+          "end": 3.15
+        },
+        {
+          "id": "w13",
+          "text": "đã",
+          "start": 3.16,
+          "end": 3.28
+        },
+        {
+          "id": "w14",
+          "text": "nhìn",
+          "start": 3.28,
+          "end": 3.44
+        },
+        {
+          "id": "w15",
+          "text": "kỹ",
+          "start": 3.53,
+          "end": 3.64
+        },
+        {
+          "id": "w16",
+          "text": "chưa",
+          "start": 3.64,
+          "end": 3.88
+        },
+        {
+          "id": "w17",
+          "text": "nhỉ?",
+          "start": 3.88,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "path": "assets/voice/04.wav",
+      "duration_s": 4.72,
+      "words": [
+        {
+          "id": "w0",
+          "text": "\"Bước",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "id": "w1",
+          "text": "nào",
+          "start": 0.24,
+          "end": 0.43
+        },
+        {
+          "id": "w2",
+          "text": "lặp",
+          "start": 0.43,
+          "end": 0.61
+        },
+        {
+          "id": "w3",
+          "text": "lại",
+          "start": 0.61,
+          "end": 0.8
+        },
+        {
+          "id": "w4",
+          "text": "y",
+          "start": 0.8,
+          "end": 0.86
+        },
+        {
+          "id": "w5",
+          "text": "hệt,",
+          "start": 0.86,
+          "end": 1.03
+        },
+        {
+          "id": "w6",
+          "text": "em",
+          "start": 1.16,
+          "end": 1.19
+        },
+        {
+          "id": "w7",
+          "text": "viết",
+          "start": 1.19,
+          "end": 1.39
+        },
+        {
+          "id": "w8",
+          "text": "code",
+          "start": 1.49,
+          "end": 1.6
+        },
+        {
+          "id": "w9",
+          "text": "cho",
+          "start": 1.71,
+          "end": 1.77
+        },
+        {
+          "id": "w10",
+          "text": "máy",
+          "start": 1.77,
+          "end": 1.93
+        },
+        {
+          "id": "w11",
+          "text": "chạy",
+          "start": 1.93,
+          "end": 2.1
+        },
+        {
+          "id": "w12",
+          "text": "thay.",
+          "start": 2.19,
+          "end": 2.43
+        },
+        {
+          "id": "w13",
+          "text": "Còn",
+          "start": 2.73,
+          "end": 2.78
+        },
+        {
+          "id": "w14",
+          "text": "mắt",
+          "start": 2.78,
+          "end": 2.96
+        },
+        {
+          "id": "w15",
+          "text": "em,",
+          "start": 3.05,
+          "end": 3.15
+        },
+        {
+          "id": "w16",
+          "text": "để",
+          "start": 3.15,
+          "end": 3.26
+        },
+        {
+          "id": "w17",
+          "text": "dành",
+          "start": 3.37,
+          "end": 3.6
+        },
+        {
+          "id": "w18",
+          "text": "tìm",
+          "start": 3.65,
+          "end": 3.77
+        },
+        {
+          "id": "w19",
+          "text": "lỗi",
+          "start": 3.84,
+          "end": 4.03
+        },
+        {
+          "id": "w20",
+          "text": "mới.\"",
+          "start": 4.03,
+          "end": 4.36
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "path": "assets/voice/05.wav",
+      "duration_s": 4.8,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Hai",
+          "start": 0.14,
+          "end": 0.14
+        },
+        {
+          "id": "w1",
+          "text": "tuần",
+          "start": 0.14,
+          "end": 0.32
+        },
+        {
+          "id": "w2",
+          "text": "liền,",
+          "start": 0.32,
+          "end": 0.64
+        },
+        {
+          "id": "w3",
+          "text": "mình",
+          "start": 0.64,
+          "end": 0.71
+        },
+        {
+          "id": "w4",
+          "text": "biến",
+          "start": 1.01,
+          "end": 1.15
+        },
+        {
+          "id": "w5",
+          "text": "từng",
+          "start": 1.15,
+          "end": 1.4
+        },
+        {
+          "id": "w6",
+          "text": "bước",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "id": "w7",
+          "text": "bấm",
+          "start": 1.74,
+          "end": 1.9
+        },
+        {
+          "id": "w8",
+          "text": "tay",
+          "start": 1.9,
+          "end": 2.16
+        },
+        {
+          "id": "w9",
+          "text": "thành",
+          "start": 2.16,
+          "end": 2.45
+        },
+        {
+          "id": "w10",
+          "text": "dòng",
+          "start": 2.45,
+          "end": 2.64
+        },
+        {
+          "id": "w11",
+          "text": "lệnh…",
+          "start": 2.72,
+          "end": 3.01
+        },
+        {
+          "id": "w12",
+          "text": "chạy",
+          "start": 3.02,
+          "end": 3.18
+        },
+        {
+          "id": "w13",
+          "text": "hỏng",
+          "start": 3.18,
+          "end": 3.32
+        },
+        {
+          "id": "w14",
+          "text": "thì",
+          "start": 3.38,
+          "end": 3.48
+        },
+        {
+          "id": "w15",
+          "text": "sửa,",
+          "start": 3.53,
+          "end": 3.7
+        },
+        {
+          "id": "w16",
+          "text": "sửa",
+          "start": 3.7,
+          "end": 3.82
+        },
+        {
+          "id": "w17",
+          "text": "xong",
+          "start": 3.86,
+          "end": 4
+        },
+        {
+          "id": "w18",
+          "text": "lại",
+          "start": 4,
+          "end": 4.14
+        },
+        {
+          "id": "w19",
+          "text": "chạy.",
+          "start": 4.14,
+          "end": 4.58
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "path": "assets/voice/06.wav",
+      "duration_s": 6.32,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Mình",
+          "start": 0.05,
+          "end": 0.21
+        },
+        {
+          "id": "w1",
+          "text": "bấm",
+          "start": 0.21,
+          "end": 0.32
+        },
+        {
+          "id": "w2",
+          "text": "chạy.",
+          "start": 0.37,
+          "end": 0.62
+        },
+        {
+          "id": "w3",
+          "text": "Cả",
+          "start": 0.7,
+          "end": 0.72
+        },
+        {
+          "id": "w4",
+          "text": "50",
+          "start": 0.99,
+          "end": 1.18
+        },
+        {
+          "id": "w5",
+          "text": "bước",
+          "start": 1.18,
+          "end": 1.41
+        },
+        {
+          "id": "w6",
+          "text": "xong",
+          "start": 1.41,
+          "end": 1.55
+        },
+        {
+          "id": "w7",
+          "text": "trong",
+          "start": 1.65,
+          "end": 1.85
+        },
+        {
+          "id": "w8",
+          "text": "ba",
+          "start": 1.93,
+          "end": 2.11
+        },
+        {
+          "id": "w9",
+          "text": "phút…",
+          "start": 2.11,
+          "end": 2.57
+        },
+        {
+          "id": "w10",
+          "text": "và",
+          "start": 2.57,
+          "end": 2.85
+        },
+        {
+          "id": "w11",
+          "text": "máy",
+          "start": 2.85,
+          "end": 2.99
+        },
+        {
+          "id": "w12",
+          "text": "báo",
+          "start": 2.99,
+          "end": 3.24
+        },
+        {
+          "id": "w13",
+          "text": "đỏ:",
+          "start": 3.24,
+          "end": 3.4
+        },
+        {
+          "id": "w14",
+          "text": "đúng",
+          "start": 3.4,
+          "end": 3.51
+        },
+        {
+          "id": "w15",
+          "text": "bước",
+          "start": 3.82,
+          "end": 4.08
+        },
+        {
+          "id": "w16",
+          "text": "37,",
+          "start": 4.08,
+          "end": 4.69
+        },
+        {
+          "id": "w17",
+          "text": "chỗ",
+          "start": 4.69,
+          "end": 4.92
+        },
+        {
+          "id": "w18",
+          "text": "hôm",
+          "start": 4.92,
+          "end": 5.05
+        },
+        {
+          "id": "w19",
+          "text": "trước",
+          "start": 5.05,
+          "end": 5.23
+        },
+        {
+          "id": "w20",
+          "text": "mình",
+          "start": 5.29,
+          "end": 5.46
+        },
+        {
+          "id": "w21",
+          "text": "đánh",
+          "start": 5.46,
+          "end": 5.64
+        },
+        {
+          "id": "w22",
+          "text": "dấu",
+          "start": 5.64,
+          "end": 5.77
+        },
+        {
+          "id": "w23",
+          "text": "\"đạt\"!",
+          "start": 5.77,
+          "end": 6.07
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "path": "assets/voice/07.wav",
+      "duration_s": 4.32,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Một",
+          "start": 0.07,
+          "end": 0.324
+        },
+        {
+          "id": "w1",
+          "text": "tuần",
+          "start": 0.324,
+          "end": 0.664
+        },
+        {
+          "id": "w2",
+          "text": "sau,",
+          "start": 0.664,
+          "end": 0.918
+        },
+        {
+          "id": "w3",
+          "text": "máy",
+          "start": 0.918,
+          "end": 1.172
+        },
+        {
+          "id": "w4",
+          "text": "báo",
+          "start": 1.172,
+          "end": 1.427
+        },
+        {
+          "id": "w5",
+          "text": "đỏ",
+          "start": 1.427,
+          "end": 1.596
+        },
+        {
+          "id": "w6",
+          "text": "cả",
+          "start": 1.596,
+          "end": 1.766
+        },
+        {
+          "id": "w7",
+          "text": "loạt:",
+          "start": 1.766,
+          "end": 2.105
+        },
+        {
+          "id": "w8",
+          "text": "12",
+          "start": 2.105,
+          "end": 2.275
+        },
+        {
+          "id": "w9",
+          "text": "bước!",
+          "start": 2.275,
+          "end": 2.614
+        },
+        {
+          "id": "w10",
+          "text": "Ứng",
+          "start": 2.614,
+          "end": 2.868
+        },
+        {
+          "id": "w11",
+          "text": "dụng",
+          "start": 2.868,
+          "end": 3.208
+        },
+        {
+          "id": "w12",
+          "text": "hỏng",
+          "start": 3.208,
+          "end": 3.547
+        },
+        {
+          "id": "w13",
+          "text": "hết",
+          "start": 3.547,
+          "end": 3.801
+        },
+        {
+          "id": "w14",
+          "text": "rồi",
+          "start": 3.801,
+          "end": 4.056
+        },
+        {
+          "id": "w15",
+          "text": "sao?",
+          "start": 4.056,
+          "end": 4.31
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "path": "assets/voice/08.wav",
+      "duration_s": 6.48,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Mình",
+          "start": 0.06,
+          "end": 0.338
+        },
+        {
+          "id": "w1",
+          "text": "bấm",
+          "start": 0.338,
+          "end": 0.546
+        },
+        {
+          "id": "w2",
+          "text": "tay",
+          "start": 0.546,
+          "end": 0.754
+        },
+        {
+          "id": "w3",
+          "text": "thử",
+          "start": 0.754,
+          "end": 0.963
+        },
+        {
+          "id": "w4",
+          "text": "lại:",
+          "start": 0.963,
+          "end": 1.171
+        },
+        {
+          "id": "w5",
+          "text": "ứng",
+          "start": 1.171,
+          "end": 1.379
+        },
+        {
+          "id": "w6",
+          "text": "dụng",
+          "start": 1.379,
+          "end": 1.657
+        },
+        {
+          "id": "w7",
+          "text": "vẫn",
+          "start": 1.657,
+          "end": 1.865
+        },
+        {
+          "id": "w8",
+          "text": "chạy",
+          "start": 1.865,
+          "end": 2.143
+        },
+        {
+          "id": "w9",
+          "text": "đúng!",
+          "start": 2.143,
+          "end": 2.421
+        },
+        {
+          "id": "w10",
+          "text": "Hoá",
+          "start": 2.421,
+          "end": 2.629
+        },
+        {
+          "id": "w11",
+          "text": "ra",
+          "start": 2.629,
+          "end": 2.768
+        },
+        {
+          "id": "w12",
+          "text": "nút",
+          "start": 2.768,
+          "end": 2.976
+        },
+        {
+          "id": "w13",
+          "text": "\"Thanh",
+          "start": 2.976,
+          "end": 3.324
+        },
+        {
+          "id": "w14",
+          "text": "toán\"",
+          "start": 3.324,
+          "end": 3.601
+        },
+        {
+          "id": "w15",
+          "text": "đã",
+          "start": 3.601,
+          "end": 3.74
+        },
+        {
+          "id": "w16",
+          "text": "đổi",
+          "start": 3.74,
+          "end": 3.949
+        },
+        {
+          "id": "w17",
+          "text": "tên",
+          "start": 3.949,
+          "end": 4.157
+        },
+        {
+          "id": "w18",
+          "text": "thành",
+          "start": 4.157,
+          "end": 4.504
+        },
+        {
+          "id": "w19",
+          "text": "\"Đặt",
+          "start": 4.504,
+          "end": 4.712
+        },
+        {
+          "id": "w20",
+          "text": "hàng\",",
+          "start": 4.712,
+          "end": 4.99
+        },
+        {
+          "id": "w21",
+          "text": "còn",
+          "start": 4.99,
+          "end": 5.198
+        },
+        {
+          "id": "w22",
+          "text": "code",
+          "start": 5.198,
+          "end": 5.476
+        },
+        {
+          "id": "w23",
+          "text": "vẫn",
+          "start": 5.476,
+          "end": 5.684
+        },
+        {
+          "id": "w24",
+          "text": "tìm",
+          "start": 5.684,
+          "end": 5.893
+        },
+        {
+          "id": "w25",
+          "text": "chữ",
+          "start": 5.893,
+          "end": 6.101
+        },
+        {
+          "id": "w26",
+          "text": "cũ.",
+          "start": 6.101,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "path": "assets/voice/09.wav",
+      "duration_s": 3.84,
+      "words": [
+        {
+          "id": "w0",
+          "text": "\"Máy",
+          "start": 0.05,
+          "end": 0.219
+        },
+        {
+          "id": "w1",
+          "text": "chỉ",
+          "start": 0.219,
+          "end": 0.387
+        },
+        {
+          "id": "w2",
+          "text": "làm",
+          "start": 0.387,
+          "end": 0.556
+        },
+        {
+          "id": "w3",
+          "text": "đúng",
+          "start": 0.556,
+          "end": 0.781
+        },
+        {
+          "id": "w4",
+          "text": "điều",
+          "start": 0.781,
+          "end": 1.006
+        },
+        {
+          "id": "w5",
+          "text": "em",
+          "start": 1.006,
+          "end": 1.118
+        },
+        {
+          "id": "w6",
+          "text": "dặn.",
+          "start": 1.118,
+          "end": 1.287
+        },
+        {
+          "id": "w7",
+          "text": "Ứng",
+          "start": 1.287,
+          "end": 1.456
+        },
+        {
+          "id": "w8",
+          "text": "dụng",
+          "start": 1.456,
+          "end": 1.681
+        },
+        {
+          "id": "w9",
+          "text": "đổi",
+          "start": 1.681,
+          "end": 1.849
+        },
+        {
+          "id": "w10",
+          "text": "thì",
+          "start": 1.849,
+          "end": 2.018
+        },
+        {
+          "id": "w11",
+          "text": "code",
+          "start": 2.018,
+          "end": 2.243
+        },
+        {
+          "id": "w12",
+          "text": "kiểm",
+          "start": 2.243,
+          "end": 2.468
+        },
+        {
+          "id": "w13",
+          "text": "thử",
+          "start": 2.468,
+          "end": 2.637
+        },
+        {
+          "id": "w14",
+          "text": "cũng",
+          "start": 2.637,
+          "end": 2.861
+        },
+        {
+          "id": "w15",
+          "text": "phải",
+          "start": 2.861,
+          "end": 3.086
+        },
+        {
+          "id": "w16",
+          "text": "sửa",
+          "start": 3.086,
+          "end": 3.255
+        },
+        {
+          "id": "w17",
+          "text": "theo.\"",
+          "start": 3.255,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "path": "assets/voice/10.wav",
+      "duration_s": 6.88,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Máy",
+          "start": 0.06,
+          "end": 0.18
+        },
+        {
+          "id": "w1",
+          "text": "lo",
+          "start": 0.18,
+          "end": 0.31
+        },
+        {
+          "id": "w2",
+          "text": "phần",
+          "start": 0.31,
+          "end": 0.57
+        },
+        {
+          "id": "w3",
+          "text": "lặp",
+          "start": 0.57,
+          "end": 0.7
+        },
+        {
+          "id": "w4",
+          "text": "lại,",
+          "start": 0.76,
+          "end": 1.1
+        },
+        {
+          "id": "w5",
+          "text": "mình",
+          "start": 1.25,
+          "end": 1.3
+        },
+        {
+          "id": "w6",
+          "text": "thử",
+          "start": 1.3,
+          "end": 1.43
+        },
+        {
+          "id": "w7",
+          "text": "những",
+          "start": 1.49,
+          "end": 1.71
+        },
+        {
+          "id": "w8",
+          "text": "điều",
+          "start": 1.71,
+          "end": 1.91
+        },
+        {
+          "id": "w9",
+          "text": "chưa",
+          "start": 1.91,
+          "end": 2.11
+        },
+        {
+          "id": "w10",
+          "text": "có",
+          "start": 2.11,
+          "end": 2.15
+        },
+        {
+          "id": "w11",
+          "text": "trong",
+          "start": 2.24,
+          "end": 2.47
+        },
+        {
+          "id": "w12",
+          "text": "danh",
+          "start": 2.47,
+          "end": 2.67
+        },
+        {
+          "id": "w13",
+          "text": "sách:",
+          "start": 2.67,
+          "end": 3.07
+        },
+        {
+          "id": "w14",
+          "text": "tên",
+          "start": 3.07,
+          "end": 3.26
+        },
+        {
+          "id": "w15",
+          "text": "có",
+          "start": 3.35,
+          "end": 3.39
+        },
+        {
+          "id": "w16",
+          "text": "dấu",
+          "start": 3.39,
+          "end": 3.58
+        },
+        {
+          "id": "w17",
+          "text": "thật",
+          "start": 3.58,
+          "end": 3.84
+        },
+        {
+          "id": "w18",
+          "text": "dài,",
+          "start": 3.84,
+          "end": 4.2
+        },
+        {
+          "id": "w19",
+          "text": "mạng",
+          "start": 4.2,
+          "end": 4.45
+        },
+        {
+          "id": "w20",
+          "text": "chập",
+          "start": 4.47,
+          "end": 4.68
+        },
+        {
+          "id": "w21",
+          "text": "chờn,",
+          "start": 4.72,
+          "end": 5.14
+        },
+        {
+          "id": "w22",
+          "text": "bấm",
+          "start": 5.16,
+          "end": 5.34
+        },
+        {
+          "id": "w23",
+          "text": "nút",
+          "start": 5.41,
+          "end": 5.52
+        },
+        {
+          "id": "w24",
+          "text": "hai",
+          "start": 5.52,
+          "end": 5.7
+        },
+        {
+          "id": "w25",
+          "text": "lần",
+          "start": 5.7,
+          "end": 5.8
+        },
+        {
+          "id": "w26",
+          "text": "thật",
+          "start": 5.9,
+          "end": 6.12
+        },
+        {
+          "id": "w27",
+          "text": "nhanh…",
+          "start": 6.12,
+          "end": 6.62
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "path": "assets/voice/11.wav",
+      "duration_s": 5.12,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Bấm",
+          "start": 0.05,
+          "end": 0.255
+        },
+        {
+          "id": "w1",
+          "text": "\"Đặt",
+          "start": 0.255,
+          "end": 0.46
+        },
+        {
+          "id": "w2",
+          "text": "hàng\"",
+          "start": 0.46,
+          "end": 0.733
+        },
+        {
+          "id": "w3",
+          "text": "hai",
+          "start": 0.733,
+          "end": 0.938
+        },
+        {
+          "id": "w4",
+          "text": "lần",
+          "start": 0.938,
+          "end": 1.143
+        },
+        {
+          "id": "w5",
+          "text": "liền…",
+          "start": 1.143,
+          "end": 1.416
+        },
+        {
+          "id": "w6",
+          "text": "ra",
+          "start": 1.416,
+          "end": 1.553
+        },
+        {
+          "id": "w7",
+          "text": "hai",
+          "start": 1.553,
+          "end": 1.758
+        },
+        {
+          "id": "w8",
+          "text": "đơn,",
+          "start": 1.758,
+          "end": 1.963
+        },
+        {
+          "id": "w9",
+          "text": "trừ",
+          "start": 1.963,
+          "end": 2.168
+        },
+        {
+          "id": "w10",
+          "text": "tiền",
+          "start": 2.168,
+          "end": 2.441
+        },
+        {
+          "id": "w11",
+          "text": "hai",
+          "start": 2.441,
+          "end": 2.646
+        },
+        {
+          "id": "w12",
+          "text": "lần.",
+          "start": 2.646,
+          "end": 2.851
+        },
+        {
+          "id": "w13",
+          "text": "Danh",
+          "start": 2.851,
+          "end": 3.124
+        },
+        {
+          "id": "w14",
+          "text": "sách",
+          "start": 3.124,
+          "end": 3.397
+        },
+        {
+          "id": "w15",
+          "text": "50",
+          "start": 3.397,
+          "end": 3.534
+        },
+        {
+          "id": "w16",
+          "text": "bước",
+          "start": 3.534,
+          "end": 3.807
+        },
+        {
+          "id": "w17",
+          "text": "không",
+          "start": 3.807,
+          "end": 4.149
+        },
+        {
+          "id": "w18",
+          "text": "hề",
+          "start": 4.149,
+          "end": 4.285
+        },
+        {
+          "id": "w19",
+          "text": "có",
+          "start": 4.285,
+          "end": 4.422
+        },
+        {
+          "id": "w20",
+          "text": "bước",
+          "start": 4.422,
+          "end": 4.695
+        },
+        {
+          "id": "w21",
+          "text": "này.",
+          "start": 4.695,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "path": "assets/voice/12.wav",
+      "duration_s": 3.52,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Mình",
+          "start": 0.06,
+          "end": 0.26
+        },
+        {
+          "id": "w1",
+          "text": "báo",
+          "start": 0.26,
+          "end": 0.45
+        },
+        {
+          "id": "w2",
+          "text": "lỗi",
+          "start": 0.45,
+          "end": 0.64
+        },
+        {
+          "id": "w3",
+          "text": "cho",
+          "start": 0.64,
+          "end": 0.84
+        },
+        {
+          "id": "w4",
+          "text": "nhóm,",
+          "start": 0.84,
+          "end": 1.03
+        },
+        {
+          "id": "w5",
+          "text": "rồi",
+          "start": 1.21,
+          "end": 1.34
+        },
+        {
+          "id": "w6",
+          "text": "thêm",
+          "start": 1.34,
+          "end": 1.58
+        },
+        {
+          "id": "w7",
+          "text": "bước",
+          "start": 1.58,
+          "end": 1.75
+        },
+        {
+          "id": "w8",
+          "text": "này",
+          "start": 1.83,
+          "end": 2.02
+        },
+        {
+          "id": "w9",
+          "text": "để",
+          "start": 2.02,
+          "end": 2.17
+        },
+        {
+          "id": "w10",
+          "text": "máy",
+          "start": 2.17,
+          "end": 2.3
+        },
+        {
+          "id": "w11",
+          "text": "kiểm",
+          "start": 2.4,
+          "end": 2.68
+        },
+        {
+          "id": "w12",
+          "text": "tra",
+          "start": 2.68,
+          "end": 2.9
+        },
+        {
+          "id": "w13",
+          "text": "từ",
+          "start": 2.9,
+          "end": 3.05
+        },
+        {
+          "id": "w14",
+          "text": "lần",
+          "start": 3.05,
+          "end": 3.26
+        },
+        {
+          "id": "w15",
+          "text": "sau.",
+          "start": 3.26,
+          "end": 3.51
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "path": "assets/voice/13.wav",
+      "duration_s": 5.6,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Vậy",
+          "start": 0.1,
+          "end": 0.29
+        },
+        {
+          "id": "w1",
+          "text": "ai",
+          "start": 0.29,
+          "end": 0.48
+        },
+        {
+          "id": "w2",
+          "text": "hơn",
+          "start": 0.48,
+          "end": 0.74
+        },
+        {
+          "id": "w3",
+          "text": "ai?",
+          "start": 1,
+          "end": 1.09
+        },
+        {
+          "id": "w4",
+          "text": "Máy",
+          "start": 1.09,
+          "end": 1.22
+        },
+        {
+          "id": "w5",
+          "text": "giỏi",
+          "start": 1.22,
+          "end": 1.36
+        },
+        {
+          "id": "w6",
+          "text": "lặp",
+          "start": 1.36,
+          "end": 1.45
+        },
+        {
+          "id": "w7",
+          "text": "lại,",
+          "start": 1.52,
+          "end": 1.67
+        },
+        {
+          "id": "w8",
+          "text": "không",
+          "start": 1.81,
+          "end": 1.95
+        },
+        {
+          "id": "w9",
+          "text": "mệt.",
+          "start": 1.95,
+          "end": 2.25
+        },
+        {
+          "id": "w10",
+          "text": "Người",
+          "start": 2.44,
+          "end": 2.59
+        },
+        {
+          "id": "w11",
+          "text": "giỏi",
+          "start": 2.59,
+          "end": 2.79
+        },
+        {
+          "id": "w12",
+          "text": "hỏi:",
+          "start": 2.79,
+          "end": 3.02
+        },
+        {
+          "id": "w13",
+          "text": "nếu",
+          "start": 3.02,
+          "end": 3.39
+        },
+        {
+          "id": "w14",
+          "text": "làm",
+          "start": 3.39,
+          "end": 3.62
+        },
+        {
+          "id": "w15",
+          "text": "khác",
+          "start": 3.62,
+          "end": 3.93
+        },
+        {
+          "id": "w16",
+          "text": "đi",
+          "start": 3.93,
+          "end": 4.08
+        },
+        {
+          "id": "w17",
+          "text": "thì",
+          "start": 4.08,
+          "end": 4.31
+        },
+        {
+          "id": "w18",
+          "text": "sao?",
+          "start": 4.31,
+          "end": 4.69
+        },
+        {
+          "id": "w19",
+          "text": "Cần",
+          "start": 4.79,
+          "end": 4.92
+        },
+        {
+          "id": "w20",
+          "text": "cả",
+          "start": 4.92,
+          "end": 5.07
+        },
+        {
+          "id": "w21",
+          "text": "hai.",
+          "start": 5.07,
+          "end": 5.36
+        }
+      ]
+    },
+    {
+      "frame": 14,
+      "path": "assets/voice/14.wav",
+      "duration_s": 2.48,
+      "words": [
+        {
+          "id": "w0",
+          "text": "Bạn",
+          "start": 0.06,
+          "end": 0.17
+        },
+        {
+          "id": "w1",
+          "text": "thích",
+          "start": 0.17,
+          "end": 0.46
+        },
+        {
+          "id": "w2",
+          "text": "tự",
+          "start": 0.46,
+          "end": 0.55
+        },
+        {
+          "id": "w3",
+          "text": "tay",
+          "start": 0.63,
+          "end": 0.74
+        },
+        {
+          "id": "w4",
+          "text": "tìm",
+          "start": 0.81,
+          "end": 0.91
+        },
+        {
+          "id": "w5",
+          "text": "lỗi,",
+          "start": 0.91,
+          "end": 1.13
+        },
+        {
+          "id": "w6",
+          "text": "hay",
+          "start": 1.13,
+          "end": 1.2
+        },
+        {
+          "id": "w7",
+          "text": "viết",
+          "start": 1.48,
+          "end": 1.67
+        },
+        {
+          "id": "w8",
+          "text": "code",
+          "start": 1.67,
+          "end": 1.9
+        },
+        {
+          "id": "w9",
+          "text": "cho",
+          "start": 1.98,
+          "end": 2.21
+        },
+        {
+          "id": "w10",
+          "text": "máy?",
+          "start": 2.21,
+          "end": 2.47
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "frame": 1,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 0.5,
+      "duration_s": 0.1,
+      "volume": 0.35
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 0.76,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 1.21,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 1.67,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 2.13,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 2.59,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 3.05,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 3.5,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 3.96,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 2,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 4.42,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 3,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 0.91,
+      "duration_s": 0.1,
+      "volume": 0.35
+    },
+    {
+      "frame": 3,
+      "file": "assets/sfx-norm/tension-hit--freesound-719022.wav",
+      "offset_s": 2.24,
+      "duration_s": 1.7,
+      "volume": 0.5
+    },
+    {
+      "frame": 4,
+      "file": "assets/sfx-norm/chair-swivel--freesound-125139.wav",
+      "offset_s": 0.05,
+      "duration_s": 0.56,
+      "volume": 0.6
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/keyboard-typing--freesound-447909.wav",
+      "offset_s": 0.3,
+      "duration_s": 1.8,
+      "volume": 0.45
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/clock-tick--freesound-403001.wav",
+      "offset_s": 1.87,
+      "duration_s": 0.25,
+      "volume": 0.3
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/clock-tick--freesound-403001.wav",
+      "offset_s": 2.58,
+      "duration_s": 0.25,
+      "volume": 0.3
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/clock-tick--freesound-403001.wav",
+      "offset_s": 3.3,
+      "duration_s": 0.25,
+      "volume": 0.3
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/clock-tick--freesound-403001.wav",
+      "offset_s": 4.01,
+      "duration_s": 0.25,
+      "volume": 0.3
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/clock-tick--freesound-403001.wav",
+      "offset_s": 4.73,
+      "duration_s": 0.25,
+      "volume": 0.3
+    },
+    {
+      "frame": 5,
+      "file": "assets/sfx-norm/keyboard-typing--freesound-447909.wav",
+      "offset_s": 3.53,
+      "duration_s": 0.6,
+      "volume": 0.45
+    },
+    {
+      "frame": 6,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 0.27,
+      "duration_s": 0.1,
+      "volume": 0.35
+    },
+    {
+      "frame": 6,
+      "file": "assets/sfx-norm/error-beep--freesound-145287.wav",
+      "offset_s": 3.24,
+      "duration_s": 0.37,
+      "volume": 0.35
+    },
+    {
+      "frame": 7,
+      "file": "assets/sfx-norm/error-beep--freesound-145287.wav",
+      "offset_s": 1.43,
+      "duration_s": 0.37,
+      "volume": 0.28
+    },
+    {
+      "frame": 7,
+      "file": "assets/sfx-norm/error-beep--freesound-145287.wav",
+      "offset_s": 1.61,
+      "duration_s": 0.37,
+      "volume": 0.24
+    },
+    {
+      "frame": 7,
+      "file": "assets/sfx-norm/error-beep--freesound-145287.wav",
+      "offset_s": 1.79,
+      "duration_s": 0.37,
+      "volume": 0.21
+    },
+    {
+      "frame": 7,
+      "file": "assets/sfx-norm/tension-hit--freesound-719022.wav",
+      "offset_s": 2.11,
+      "duration_s": 1.7,
+      "volume": 0.5
+    },
+    {
+      "frame": 8,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 0.5,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 8,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 1,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 8,
+      "file": "assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav",
+      "offset_s": 1.54,
+      "duration_s": 0.1,
+      "volume": 0.22
+    },
+    {
+      "frame": 9,
+      "file": "assets/sfx-norm/keyboard-typing--freesound-447909.wav",
+      "offset_s": 2.7,
+      "duration_s": 0.6,
+      "volume": 0.45
+    },
+    {
+      "frame": 9,
+      "file": "assets/sfx-norm/success-chime--kenney-interface-sounds-confirmation_002.wav",
+      "offset_s": 3.6,
+      "duration_s": 0.54,
+      "volume": 0.35
+    },
+    {
+      "frame": 10,
+      "file": "assets/sfx-norm/tap--freesound-332713.wav",
+      "offset_s": 1,
+      "duration_s": 0.11,
+      "volume": 0.6
+    },
+    {
+      "frame": 10,
+      "file": "assets/sfx-norm/tap--freesound-332713.wav",
+      "offset_s": 4.2,
+      "duration_s": 0.11,
+      "volume": 0.6
+    },
+    {
+      "frame": 10,
+      "file": "assets/sfx-norm/tap--freesound-332713.wav",
+      "offset_s": 5.66,
+      "duration_s": 0.11,
+      "volume": 0.6
+    },
+    {
+      "frame": 11,
+      "file": "assets/sfx-norm/tap--freesound-332713.wav",
+      "offset_s": 0.25,
+      "duration_s": 0.11,
+      "volume": 0.6
+    },
+    {
+      "frame": 11,
+      "file": "assets/sfx-norm/tap--freesound-332713.wav",
+      "offset_s": 0.45,
+      "duration_s": 0.11,
+      "volume": 0.6
+    },
+    {
+      "frame": 11,
+      "file": "assets/sfx-norm/error-beep--freesound-145287.wav",
+      "offset_s": 1.55,
+      "duration_s": 0.37,
+      "volume": 0.35
+    },
+    {
+      "frame": 12,
+      "file": "assets/sfx-norm/keyboard-typing--freesound-447909.wav",
+      "offset_s": 0.1,
+      "duration_s": 0.8,
+      "volume": 0.45
+    },
+    {
+      "frame": 12,
+      "file": "assets/sfx-norm/notification--freesound-740423.wav",
+      "offset_s": 0.84,
+      "duration_s": 0.32,
+      "volume": 0.35
+    },
+    {
+      "frame": 12,
+      "file": "assets/sfx-norm/keyboard-typing--freesound-447909.wav",
+      "offset_s": 1.34,
+      "duration_s": 0.8,
+      "volume": 0.45
+    },
+    {
+      "frame": 13,
+      "file": "assets/sfx-norm/soft-pop--kenney-interface-sounds-drop_002.wav",
+      "offset_s": 4.99,
+      "duration_s": 0.19,
+      "volume": 0.4
+    },
+    {
+      "frame": 14,
+      "file": "assets/sfx-norm/soft-pop--kenney-interface-sounds-drop_002.wav",
+      "offset_s": 0.25,
+      "duration_s": 0.19,
+      "volume": 0.4
+    }
+  ]
+}

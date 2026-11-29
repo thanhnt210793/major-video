@@ -1,0 +1,89 @@
+{
+  "total": 76.8,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 2.7,
+      "voiceEnd": 1.9
+    },
+    {
+      "id": "routine",
+      "start": 2.7,
+      "duration": 6.3,
+      "voiceEnd": 8.45
+    },
+    {
+      "id": "slip",
+      "start": 9,
+      "duration": 5.1,
+      "voiceEnd": 13.1
+    },
+    {
+      "id": "suggest",
+      "start": 14.1,
+      "duration": 5.3,
+      "voiceEnd": 18.46
+    },
+    {
+      "id": "learn",
+      "start": 19.4,
+      "duration": 5.4,
+      "voiceEnd": 23.98
+    },
+    {
+      "id": "automate",
+      "start": 24.8,
+      "duration": 7.3,
+      "voiceEnd": 30.87
+    },
+    {
+      "id": "turn",
+      "start": 32.1,
+      "duration": 5.1,
+      "voiceEnd": 36.41
+    },
+    {
+      "id": "check",
+      "start": 37.2,
+      "duration": 7,
+      "voiceEnd": 43.44
+    },
+    {
+      "id": "maintain",
+      "start": 44.2,
+      "duration": 4.7,
+      "voiceEnd": 47.68
+    },
+    {
+      "id": "explore",
+      "start": 48.9,
+      "duration": 7.4,
+      "voiceEnd": 55.52
+    },
+    {
+      "id": "found",
+      "start": 56.3,
+      "duration": 6,
+      "voiceEnd": 61.2
+    },
+    {
+      "id": "report",
+      "start": 62.3,
+      "duration": 4.2,
+      "voiceEnd": 65.81
+    },
+    {
+      "id": "takeaway",
+      "start": 66.5,
+      "duration": 6.4,
+      "voiceEnd": 71.86
+    },
+    {
+      "id": "question",
+      "start": 72.9,
+      "duration": 3.9,
+      "voiceEnd": 75.37
+    }
+  ]
+}

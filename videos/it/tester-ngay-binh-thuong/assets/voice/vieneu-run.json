@@ -1,0 +1,99 @@
+{
+  "scenes": {
+    "01": {
+      "sceneId": "hook",
+      "voice": "Hải Đăng",
+      "ttsText": "Đơn từ hai trăm nghìn… tính trước hay sau mã giảm giá?",
+      "file": "01.wav"
+    },
+    "02": {
+      "sceneId": "standup",
+      "voice": "Hải Đăng",
+      "ttsText": "Tua lại chín giờ sáng. Họp nhanh, mình nhận thử một tính năng nghe rất dễ: miễn phí giao hàng.",
+      "file": "02.wav"
+    },
+    "03": {
+      "sceneId": "ask",
+      "voice": "Hải Đăng",
+      "ttsText": "Đọc kỹ mới thấy vướng: đơn hai trăm mười nghìn, dùng mã hai mươi nghìn… được miễn phí không? Chưa rõ thì đừng đoán, hỏi trước đã.",
+      "file": "03.wav"
+    },
+    "04": {
+      "sceneId": "answer",
+      "voice": "Trúc Ly",
+      "ttsText": "Câu hay đấy! Chị đã hỏi lại người viết yêu cầu: tính sau khi trừ mã.",
+      "file": "04.wav"
+    },
+    "05": {
+      "sceneId": "guess",
+      "voice": "Hải Đăng",
+      "ttsText": "Mốc hai trăm nghìn thì nên thử đơn bao nhiêu tiền?",
+      "file": "05.wav"
+    },
+    "06": {
+      "sceneId": "checks",
+      "voice": "Hải Đăng",
+      "ttsText": "Sát mốc, vì lỗi thường nấp ở đó: một trăm chín chín nghìn, đúng hai trăm nghìn… và một đơn dùng mã.",
+      "file": "06.wav"
+    },
+    "07": {
+      "sceneId": "routine",
+      "voice": "Hải Đăng",
+      "ttsText": "Trưa, cả nhóm đặt cơm bằng chính ứng dụng mình đang thử. Ba giờ chiều, bản thử có tính năng mới!",
+      "file": "07.wav"
+    },
+    "08": {
+      "sceneId": "found",
+      "voice": "Hải Đăng",
+      "ttsText": "Trừ mã xong còn một trăm chín mươi nghìn… mà vẫn miễn phí giao hàng! Đúng chỗ sáng nay mình hỏi.",
+      "file": "08.wav"
+    },
+    "09": {
+      "sceneId": "pushback",
+      "voice": "Quốc Tuấn",
+      "ttsText": "Anh thử rồi, phí giao vẫn đúng mà em!",
+      "file": "09.wav"
+    },
+    "10": {
+      "sceneId": "doubt",
+      "voice": "Hải Đăng",
+      "ttsText": "Hay là mình nhầm? Làm lại từ đầu, chậm từng bước… vẫn miễn phí. Vậy là mình không nhầm.",
+      "file": "10.wav"
+    },
+    "11": {
+      "sceneId": "report",
+      "voice": "Hải Đăng",
+      "ttsText": "Không cãi, mình gửi anh Tú phiếu báo lỗi thật rõ: các bước, mong đợi, thực tế và ảnh chụp.",
+      "file": "11.wav"
+    },
+    "12": {
+      "sceneId": "repro",
+      "voice": "Quốc Tuấn",
+      "ttsText": "À… anh quên nhập mã! Phiếu rõ quá, cảm ơn em.",
+      "file": "12.wav"
+    },
+    "13": {
+      "sceneId": "fix",
+      "voice": "Hải Đăng",
+      "ttsText": "Năm giờ chiều, anh Tú sửa xong. Mình chạy lại cả ba bài kiểm tra: một trăm chín mươi nghìn, giờ đã tính phí. Đạt!",
+      "file": "13.wav"
+    },
+    "14": {
+      "sceneId": "takeaway",
+      "voice": "Hải Đăng",
+      "ttsText": "Một ngày của mình là vậy: đọc kỹ, hỏi sớm, báo lỗi thật rõ. Bắt lỗi trước khi tới tay khách là cả đội cùng thắng.",
+      "file": "14.wav"
+    },
+    "15": {
+      "sceneId": "question",
+      "voice": "Hải Đăng",
+      "ttsText": "Nếu là bạn, bạn sẽ hỏi thêm câu gì về dòng yêu cầu này?",
+      "file": "15.wav"
+    }
+  },
+  "provider": "VieNeu-TTS",
+  "sdkVersion": "3.8.3",
+  "voice": "Hải Đăng",
+  "storyboard": "content\\it\\tester-ngay-binh-thuong\\storyboard.json",
+  "updatedAt": "2026-11-19T17:04:13+00:00"
+}

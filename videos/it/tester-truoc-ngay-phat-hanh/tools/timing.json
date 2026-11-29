@@ -1,0 +1,110 @@
+{
+  "total": 75.4,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 3,
+      "voiceStart": 0.13,
+      "voiceEnd": 2.53
+    },
+    {
+      "id": "chieu-nay",
+      "start": 3,
+      "duration": 4.4,
+      "voiceStart": 3.11,
+      "voiceEnd": 6.92
+    },
+    {
+      "id": "bug",
+      "start": 7.4,
+      "duration": 5.3,
+      "voiceStart": 7.45,
+      "voiceEnd": 12.1
+    },
+    {
+      "id": "hesitate",
+      "start": 12.7,
+      "duration": 5,
+      "voiceStart": 12.78,
+      "voiceEnd": 17.32
+    },
+    {
+      "id": "speak-up",
+      "start": 17.7,
+      "duration": 5,
+      "voiceStart": 17.8,
+      "voiceEnd": 22.34
+    },
+    {
+      "id": "send",
+      "start": 22.7,
+      "duration": 4.6,
+      "voiceStart": 22.81,
+      "voiceEnd": 26.96
+    },
+    {
+      "id": "wait",
+      "start": 27.3,
+      "duration": 5.7,
+      "voiceStart": 28.25,
+      "voiceEnd": 32.28
+    },
+    {
+      "id": "weigh",
+      "start": 33,
+      "duration": 6,
+      "voiceStart": 33.08,
+      "voiceEnd": 38.56
+    },
+    {
+      "id": "tu",
+      "start": 39,
+      "duration": 5,
+      "voiceStart": 39.04,
+      "voiceEnd": 43.48
+    },
+    {
+      "id": "decide",
+      "start": 44,
+      "duration": 4.6,
+      "voiceStart": 44.01,
+      "voiceEnd": 48.16
+    },
+    {
+      "id": "mai",
+      "start": 48.6,
+      "duration": 5.5,
+      "voiceStart": 48.66,
+      "voiceEnd": 53.4
+    },
+    {
+      "id": "next-day",
+      "start": 54.1,
+      "duration": 4,
+      "voiceStart": 54.16,
+      "voiceEnd": 57.48
+    },
+    {
+      "id": "confirm",
+      "start": 58.1,
+      "duration": 7.2,
+      "voiceStart": 58.16,
+      "voiceEnd": 64.74
+    },
+    {
+      "id": "takeaway",
+      "start": 65.3,
+      "duration": 6.2,
+      "voiceStart": 65.36,
+      "voiceEnd": 70.76
+    },
+    {
+      "id": "question",
+      "start": 71.5,
+      "duration": 3.9,
+      "voiceStart": 71.56,
+      "voiceEnd": 74.23
+    }
+  ]
+}

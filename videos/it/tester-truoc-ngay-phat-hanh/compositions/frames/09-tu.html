@@ -1,0 +1,250 @@
+<template>
+<style>
+
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Regular.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Medium.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Bold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-style:normal;font-display:block;src:url("assets/fonts/JetBrainsMono-Variable.ttf") format("truetype");}
+#root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;font-family:"Be Vietnam Pro";color:#F5EFE4;}
+.f09-ground{position:absolute;inset:0;background:#0F1E33;}
+.f09-zoom{position:absolute;inset:0;}
+.f09-pan{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f09-wall{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f09-fg{position:absolute;inset:0;}
+.f09-screen{position:absolute;left:68px;top:258px;width:944px;height:724px;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#152B47,#0D1B2E);}
+.f09-sbar{position:absolute;left:0;right:0;top:0;height:50px;padding:0 22px;display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;color:#B8C4D3;background:rgba(7,13,23,0.6);}
+.f09-sbar .clk{font-size:30px;font-weight:800;color:#F5EFE4;}
+.f09-tag{position:absolute;left:60px;right:60px;top:126px;margin:0 auto;width:fit-content;max-width:960px;text-align:center;font-size:44px;line-height:1.22;font-weight:800;padding:14px 34px;border-radius:30px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;box-shadow:0 10px 30px rgba(0,0,0,0.35);}
+.f09-card{position:absolute;border-radius:20px;background:#1B2E4A;border:3px solid #14B8A6;padding:18px 24px;}
+.f09-pill{position:absolute;font-weight:800;border-radius:100px;white-space:nowrap;}
+.f09-who{position:absolute;left:24px;font-size:28px;font-weight:700;color:#14B8A6;}
+.f09-bub{position:absolute;left:24px;max-width:800px;padding:14px 24px;border-radius:8px 26px 26px 26px;background:#24395A;font-size:36px;font-weight:600;line-height:1.28;color:#F5EFE4;}
+.f09-bub.me{left:auto;right:24px;border-radius:26px 8px 26px 26px;background:#14B8A6;color:#0F1E33;}
+.f09-comp{position:absolute;left:18px;right:18px;bottom:18px;height:100px;display:flex;gap:16px;}
+.f09-inp{flex:1;border-radius:20px;background:#0A1322;border:3px solid rgba(245,239,228,0.18);display:flex;align-items:center;padding:0 24px;font-size:44px;font-weight:700;color:#F5EFE4;white-space:nowrap;overflow:hidden;}
+.f09-caret{display:inline-block;width:4px;height:48px;background:#14B8A6;margin-left:4px;}
+.f09-send{width:150px;border-radius:20px;background:#14B8A6;color:#0F1E33;font-size:36px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.f09-dots{display:inline-flex;gap:8px;margin-left:10px;vertical-align:middle;}
+.f09-dots i{width:12px;height:12px;border-radius:50%;background:#B8C4D3;display:inline-block;}
+.f09-pscr{position:absolute;left:196px;top:176px;width:688px;height:1388px;border-radius:74px;overflow:hidden;background:#F5EFE4;color:#0F1E33;}
+.f09-av{width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800;color:#F5EFE4;flex:none;}
+.f09-mrow{position:absolute;left:40px;right:40px;height:120px;display:flex;align-items:center;gap:24px;font-size:40px;font-weight:700;border-bottom:3px solid #E2DACB;}
+.f09-mrow .amt{margin-left:auto;font-weight:800;}
+.f09-name{position:absolute;top:1120px;transform:translateX(-50%);white-space:nowrap;padding:4px 18px !important;text-align:center;font-size:28px;font-weight:800;color:#F5EFE4;background:rgba(15,30,51,0.82);border-radius:100px;padding:4px 0;}
+.f09-board{position:absolute;left:60px;top:262px;width:960px;height:470px;border-radius:22px;background:#EDE6D8;border:12px solid #2C4262;box-shadow:0 18px 40px rgba(0,0,0,0.45);}
+.f09-note{position:absolute;border-radius:10px;background:#FFFDF7;color:#0F1E33;box-shadow:0 8px 18px rgba(0,0,0,0.22);padding:20px 24px 18px;}
+.f09-note .band{position:absolute;left:0;right:0;top:0;height:14px;border-radius:10px 10px 0 0;}
+.f09-note .t{font-size:34px;font-weight:800;line-height:1.2;margin-top:8px;}
+.f09-note .c{font-size:28px;font-weight:700;line-height:1.25;color:#B23A33;margin-top:12px;}
+.f09-sw{position:relative;width:132px;height:68px;border-radius:40px;background:#3FB68B;flex:none;}
+.f09-sw i{position:absolute;top:7px;left:71px;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,0.3);}
+.f09-lbl{position:absolute;font-size:32px;font-weight:800;padding:8px 22px;border-radius:100px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;white-space:nowrap;}
+
+
+</style>
+<div id="root" data-composition-id="09-tu" data-width="1080" data-height="1920" data-duration="5">
+  <div id="f09-ground" class="f09-ground clip" data-start="0" data-duration="5" data-track-index="0"></div>
+
+  <div id="f09-zoom" class="f09-zoom clip" data-start="0" data-duration="5" data-track-index="1">
+    <div id="f09-wall" class="f09-wall" style="transform:translateX(-330px);"><svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" width="2400" height="1920" viewBox="0 0 2400 1920">
+  <defs>
+    <linearGradient id="f09-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2D48"/><stop offset="1" stop-color="#0F1E33"/></linearGradient>
+    <radialGradient id="f09-sun" cx="0.38" cy="0.12" r="0.5"><stop offset="0" stop-color="#F5EFE4" stop-opacity="0.13"/><stop offset="1" stop-color="#F5EFE4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="2400" height="1920" fill="url(#f09-wall)"/>
+  <rect width="2400" height="1920" fill="url(#f09-sun)"/>
+  <g transform="translate(760 110)"><rect width="330" height="430" rx="12" fill="#F5EFE4" fill-opacity="0.07" stroke="#F5EFE4" stroke-opacity="0.12" stroke-width="4"/><path d="M165 0v430 M0 215h330" stroke="#F5EFE4" stroke-opacity="0.12" stroke-width="4"/></g>
+  <g transform="translate(1500 380)"><rect x="0" y="80" width="300" height="16" rx="6" fill="#2C4262"/><rect x="40" y="10" width="70" height="70" rx="12" fill="#14B8A6" fill-opacity="0.5"/><path d="M75 10 C 60 -30 90 -40 75 -60 M75 10 C 95 -20 110 -10 120 -40 M75 10 C 50 -10 40 -30 30 -35" stroke="#3FB68B" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="150" y="30" width="110" height="50" rx="6" fill="#F5EFE4" fill-opacity="0.18"/></g>
+</svg></div>
+    <div id="f09-board" class="f09-board"><div style="position:absolute;left:24px;top:12px;font-size:30px;font-weight:800;color:#0F1E33;">Bản phát hành · 9:00 sáng mai</div><div id="f09-fix" class="f09-note" style="left:660px;top:4px;width:250px;padding:8px 18px;transform:rotate(3deg);background:#FFF2C9;"><div class="t" style="font-size:32px;margin-top:0;white-space:nowrap;">Sửa: 2 ngày</div></div><div id="f09-cA" class="f09-note" style="left:18px;top:66px;width:440px;height:210px;padding:16px 20px;"><div class="band" style="background:#F2A93B;"></div><div class="t">Hoãn cả bản cập nhật</div><div class="c">→ Phần đã xong cũng phải chờ</div></div><div id="f09-cB" class="f09-note" style="left:478px;top:66px;width:440px;height:210px;padding:16px 20px;"><div class="band" style="background:#E5534B;"></div><div class="t">Cứ lên, kèm lỗi</div><div class="c">→ Người rời nhóm vẫn bị trừ tiền</div></div><div id="f09-cC" class="f09-note" style="left:68px;top:290px;width:800px;height:150px;padding:14px 22px;border:5px solid #14B8A6;opacity:0;"><div class="band" style="background:#14B8A6;"></div><div class="t" style="font-size:32px;white-space:nowrap;">Lên đúng giờ, tắt riêng “Chia tiền nhóm”</div><div class="c" style="color:#0E7C70;">→ Phần khác vẫn lên</div></div></div>
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;">
+      <g id="f09-mai2" transform="translate(185 862) scale(0.9)"><g id="f09-mai2-b"><g transform="translate(-1860 -712)">
+    <path d="M1690 1180 C 1700 980 1760 900 1860 890 C 1960 900 2020 980 2030 1180 Z" fill="#F5EFE4" stroke="#8796A9" stroke-opacity="0.35" stroke-width="5"/>
+    <path d="M1810 892 L1860 960 L1910 892" stroke="#B8C4D3" stroke-width="6" fill="none" stroke-linejoin="round"/><path d="M1772 880 C 1772 940 1948 940 1948 880" stroke="#14B8A6" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <g id="f09-mai2-head">
+      <rect x="1838" y="790" width="44" height="70" rx="18" fill="#D9A07A"/>
+      <path d="M1738 700 C 1738 560 1982 560 1982 700 L1982 800 C 1960 815 1930 790 1925 760 L1795 760 C 1790 790 1760 815 1738 800 Z" fill="#2A2320"/>
+      <ellipse cx="1860" cy="712" rx="104" ry="112" fill="#D9A07A" stroke="#BF845F" stroke-width="3"/>
+      <path d="M1752 680 C 1760 600 1820 580 1880 590 C 1940 600 1972 640 1968 700 C 1930 650 1860 640 1800 660 C 1780 668 1764 676 1752 680 Z" fill="#2A2320"/>
+      <g id="f09-mai2-eyes"><ellipse cx="1822" cy="716" rx="11" ry="14" fill="#1A1412"/><ellipse cx="1898" cy="716" rx="11" ry="14" fill="#1A1412"/></g>
+      
+      <path id="f09-mai2-brows" d="M1806 684 q16 -10 32 0 M1882 684 q16 -10 32 0" stroke="#1A1412" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="1800" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="1920" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/>
+      <path id="f09-mai2-mouth" d="M1834 770 q26 18 52 0" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="f09-mai2-flat" d="M1838 776 h44" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+      <ellipse id="f09-mai2-open" cx="1860" cy="776" rx="20" ry="14" fill="#7A3B2E" opacity="0"/>
+    </g>
+    <g id="f09-mai2-arms">
+      <path d="M1712 1000 C 1690 1060 1684 1120 1704 1158 L1782 1166" stroke="#8796A9" stroke-opacity="0.35" stroke-width="62" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2008 1000 C 2030 1060 2036 1120 2016 1158 L1938 1166" stroke="#8796A9" stroke-opacity="0.35" stroke-width="62" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1712 1000 C 1690 1060 1684 1120 1704 1158 L1782 1166" stroke="#F5EFE4" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2008 1000 C 2030 1060 2036 1120 2016 1158 L1938 1166" stroke="#F5EFE4" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1800" cy="1164" rx="36" ry="24" fill="#D9A07A" stroke="#BF845F" stroke-width="3"/><ellipse cx="1920" cy="1164" rx="36" ry="24" fill="#D9A07A" stroke="#BF845F" stroke-width="3"/></g>
+    
+  </g></g></g>
+      <g id="f09-quan" transform="translate(540 848) scale(0.93)"><g id="f09-quan-b"><g transform="translate(-1860 -712)">
+    <path d="M1690 1180 C 1700 980 1760 900 1860 890 C 1960 900 2020 980 2030 1180 Z" fill="#3B5C86" stroke="#0A1424" stroke-opacity="0.35" stroke-width="5"/>
+    <path d="M1812 892 L1860 950 L1908 892 L1890 884 L1860 920 L1830 884 Z" fill="#F5EFE4"/>
+    <g id="f09-quan-head">
+      <rect x="1838" y="790" width="44" height="70" rx="18" fill="#C98E68"/>
+      
+      <ellipse cx="1860" cy="712" rx="104" ry="112" fill="#C98E68" stroke="#A9714F" stroke-width="3"/>
+      <path d="M1750 700 C 1736 610 1796 578 1862 578 C 1934 578 1986 612 1970 700 C 1960 664 1936 640 1900 636 C 1862 650 1808 646 1782 636 C 1764 650 1756 672 1750 700 Z" fill="#1E1A18"/>
+      <g id="f09-quan-eyes"><ellipse cx="1822" cy="716" rx="11" ry="14" fill="#1A1412"/><ellipse cx="1898" cy="716" rx="11" ry="14" fill="#1A1412"/></g>
+      <g stroke="#1A1412" stroke-width="5" fill="#F5EFE4" fill-opacity="0.12"><rect x="1792" y="692" width="60" height="48" rx="16"/><rect x="1868" y="692" width="60" height="48" rx="16"/><path d="M1852 712 h16" fill="none"/></g>
+      <path id="f09-quan-brows" d="M1806 684 q16 -10 32 0 M1882 684 q16 -10 32 0" stroke="#1A1412" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="1800" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="1920" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/>
+      <path id="f09-quan-mouth" d="M1834 770 q26 18 52 0" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="f09-quan-flat" d="M1838 776 h44" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+      <ellipse id="f09-quan-open" cx="1860" cy="776" rx="20" ry="14" fill="#7A3B2E" opacity="0"/>
+    </g>
+    <g id="f09-quan-arms">
+      <path d="M1712 1000 C 1690 1060 1684 1120 1704 1158 L1782 1166" stroke="#0A1424" stroke-opacity="0.35" stroke-width="62" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2008 1000 C 2030 1060 2036 1120 2016 1158 L1938 1166" stroke="#0A1424" stroke-opacity="0.35" stroke-width="62" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1712 1000 C 1690 1060 1684 1120 1704 1158 L1782 1166" stroke="#3B5C86" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2008 1000 C 2030 1060 2036 1120 2016 1158 L1938 1166" stroke="#3B5C86" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1800" cy="1164" rx="36" ry="24" fill="#C98E68" stroke="#A9714F" stroke-width="3"/><ellipse cx="1920" cy="1164" rx="36" ry="24" fill="#C98E68" stroke="#A9714F" stroke-width="3"/></g>
+    
+  </g></g></g>
+      <g id="f09-tu" transform="translate(895 862) scale(0.9)"><g id="f09-tu-b"><g transform="translate(-1860 -712)">
+    <path d="M1690 1180 C 1700 980 1760 900 1860 890 C 1960 900 2020 980 2030 1180 Z" fill="#0E7C70" stroke="#0A1424" stroke-opacity="0.35" stroke-width="5"/>
+    <path d="M1772 900 C 1790 960 1930 960 1948 900" stroke="#0A5E55" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M1836 940 v70 M1884 940 v70" stroke="#F5EFE4" stroke-width="6" stroke-linecap="round"/>
+    <g id="f09-tu-head">
+      <rect x="1838" y="790" width="44" height="70" rx="18" fill="#E3B08A"/>
+      
+      <ellipse cx="1860" cy="712" rx="104" ry="112" fill="#E3B08A" stroke="#C8916B" stroke-width="3"/>
+      <path d="M1748 696 L1752 628 L1784 646 L1792 592 L1830 628 L1856 576 L1884 624 L1918 590 L1928 640 L1966 618 L1970 696 C 1946 660 1900 646 1860 650 C 1818 650 1776 664 1748 696 Z" fill="#2A2320"/>
+      <g id="f09-tu-eyes"><ellipse cx="1822" cy="716" rx="11" ry="14" fill="#1A1412"/><ellipse cx="1898" cy="716" rx="11" ry="14" fill="#1A1412"/></g>
+      
+      <path id="f09-tu-brows" d="M1806 684 q16 -10 32 0 M1882 684 q16 -10 32 0" stroke="#1A1412" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="1800" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="1920" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/>
+      <path id="f09-tu-mouth" d="M1834 770 q26 18 52 0" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="f09-tu-flat" d="M1838 776 h44" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+      <ellipse id="f09-tu-open" cx="1860" cy="776" rx="20" ry="14" fill="#7A3B2E" opacity="0"/>
+    </g>
+    <g id="f09-tu-arms">
+      <path d="M1712 1000 C 1690 1060 1684 1120 1704 1158 L1782 1166" stroke="#0A1424" stroke-opacity="0.35" stroke-width="62" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2008 1000 C 2030 1060 2036 1120 2016 1158 L1938 1166" stroke="#0A1424" stroke-opacity="0.35" stroke-width="62" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1712 1000 C 1690 1060 1684 1120 1704 1158 L1782 1166" stroke="#0E7C70" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2008 1000 C 2030 1060 2036 1120 2016 1158 L1938 1166" stroke="#0E7C70" stroke-width="54" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="1800" cy="1164" rx="36" ry="24" fill="#E3B08A" stroke="#C8916B" stroke-width="3"/><ellipse cx="1920" cy="1164" rx="36" ry="24" fill="#E3B08A" stroke="#C8916B" stroke-width="3"/></g>
+    
+  </g></g></g>
+      <rect x="0" y="1262" width="1080" height="658" fill="#22344F"/><rect x="0" y="1262" width="1080" height="22" fill="#2C4262"/>
+      <g id="f09-lap" transform="translate(968 1150)"><polygon points="0,120 22,0 190,0 168,120" fill="#2C4262" stroke="#0A1424" stroke-width="4"/><circle cx="95" cy="60" r="12" fill="#F5EFE4" fill-opacity="0.14"/><rect x="-10" y="116" width="200" height="14" rx="5" fill="#16263D"/></g>
+      <g transform="translate(330 1172)"><rect width="56" height="70" rx="8" fill="#F5EFE4" fill-opacity="0.85"/><path d="M56 18 c 22 0 22 34 0 34" stroke="#F5EFE4" stroke-opacity="0.85" stroke-width="8" fill="none"/></g>
+    </svg>
+    <div id="f09-nm0" class="f09-name" style="left:185px;">Chị Mai</div><div id="f09-nm1" class="f09-name" style="left:540px;">Anh Quân</div><div id="f09-nm2" class="f09-name" style="left:895px;transform:translateX(-72%);">Anh Tú</div>
+    <div id="f09-mynote" style="position:absolute;left:250px;top:1460px;width:580px;height:420px;border-radius:12px;background:#FFFDF7;color:#0F1E33;transform:rotate(-2deg);box-shadow:0 14px 30px rgba(0,0,0,0.45);">
+      <div style="position:absolute;left:0;right:0;top:0;height:18px;background:#F2A93B;border-radius:12px 12px 0 0;"></div>
+      <div style="position:absolute;left:30px;top:38px;font-size:30px;font-weight:800;line-height:1.5;">Ai bị? Người rời nhóm phút chót<br>Hay gặp không? Ít — nhưng 5/5<br>Nặng cỡ nào? <span style="border-bottom:5px solid #F2A93B;">Mất tiền thật</span></div></div>
+    <div style="position:absolute;left:0;top:0;width:1080px;height:2020px;transform:translateY(340px);"><svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" width="1080" height="2020" viewBox="0 0 1080 2020">
+    <g id="f09-hand-l"><g transform="">
+    <path d="M70 1980 L210 1600 L350 1650 L250 1980 Z" fill="#1B2E4A"/>
+    <path d="M134 1792 L290 1830" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="14" stroke-linecap="round"/>
+    <path d="M200 1610 C 190 1520 270 1440 360 1440 C 440 1440 480 1500 450 1570 C 420 1640 310 1680 200 1610 Z" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+    <rect x="290" y="1416" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="332" y="1402" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="374" y="1402" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="416" y="1416" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+    <rect x="430" y="1500" width="34" height="80" rx="17" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-50 447 1540)"/>
+  </g></g><g id="f09-hand-r"><g transform="translate(1500 0) scale(-1 1)">
+    <path d="M490 1980 L630 1600 L770 1650 L670 1980 Z" fill="#1B2E4A"/>
+    <path d="M554 1792 L710 1830" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="14" stroke-linecap="round"/>
+    <path d="M620 1610 C 610 1520 690 1440 780 1440 C 860 1440 900 1500 870 1570 C 840 1640 730 1680 620 1610 Z" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+    <rect x="710" y="1416" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="752" y="1402" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="794" y="1402" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="836" y="1416" width="36" height="64" rx="18" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+    <rect x="850" y="1500" width="34" height="80" rx="17" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-50 867 1540)"/>
+  </g></g>
+  </svg></div>
+    
+  </div>
+  <div id="f09-ov" class="f09-fg clip" data-layout-allow-overlap data-start="0" data-duration="5" data-track-index="3"><div id="f09-adm" style="position:absolute;border-radius:24px;overflow:hidden;background:#0A1322;border:4px solid #14B8A6;box-shadow:0 20px 50px rgba(0,0,0,0.55);left:90px;top:330px;width:900px;opacity:0;">
+  <div style="height:58px;background:#16263D;display:flex;align-items:center;gap:10px;padding:0 20px;font-size:28px;font-weight:700;color:#B8C4D3;"><i style="width:14px;height:14px;border-radius:50%;background:#E5534B;display:inline-block;"></i><i style="width:14px;height:14px;border-radius:50%;background:#F2A93B;display:inline-block;"></i><i style="width:14px;height:14px;border-radius:50%;background:#3FB68B;display:inline-block;"></i><span style="margin-left:10px;">Máy anh Tú · Trang quản lý</span></div>
+  <div style="padding:22px 30px;">
+    <div style="font-size:30px;font-weight:700;color:#B8C4D3;margin-bottom:14px;">Công tắc tính năng</div>
+    <div style="display:flex;align-items:center;gap:22px;padding:18px 0;border-bottom:2px solid rgba(245,239,228,0.1);font-size:40px;font-weight:800;opacity:0.55;"><span>Đặt món</span><span style="margin-left:auto;font-size:30px;color:#3FB68B;">Bật</span><div id="f09-adm-s0" class="f09-sw" style=""><i id="f09-adm-s0-k" style=""></i></div></div>
+    <div style="display:flex;align-items:center;gap:22px;padding:18px 0;font-size:40px;font-weight:800;"><span>Chia tiền nhóm</span><span id="f09-adm-st" style="margin-left:auto;font-size:30px;color:#3FB68B;">Bật</span><div id="f09-adm-sw" class="f09-sw" style=""><i id="f09-adm-sw-k" style=""></i></div></div>
+  </div></div><div id="f09-tag" class="f09-tag" style="opacity:0;">Công tắc làm sẵn: tắt riêng một phần, khỏi sửa code</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function () {
+  const P = "f09-";
+  const $ = (s) => document.getElementById(P + s);
+  const tl = gsap.timeline({ paused: true });
+  const D = 5;
+  const PAR = 0.55;
+  const has = (s) => !!$(s);
+  gsap.set($("zoom"), { scale: 1.06, transformOrigin: "540px 500px" });
+  if (has("pan")) { gsap.set($("pan"), { x: 0 }); gsap.set($("wall"), { x: 0 }); }
+  if (has("phone")) gsap.set($("phone"), { x: 76, y: 150, scale: 0.86, transformOrigin: "0 0" });
+  if (has("fg") && false) gsap.set($("fg"), { y: 0 });
+  const pan = (to, at, dur = 1.2) => {
+    tl.to($("pan"), { x: -to, duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("wall"), { x: to * (1 - PAR), duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("zoom"), { filter: "blur(6px)", duration: dur * 0.45, ease: "power1.in" }, at);
+    tl.to($("zoom"), { filter: "blur(0px)", duration: dur * 0.55, ease: "power1.out" }, at + dur * 0.45);
+  };
+  const hands = (to, at, dur = 0.6) => tl.to($("fg"), { y: to * 900, duration: dur, ease: to ? "power2.in" : "power3.out" }, at);
+  const zoom = (sc, at, dur = 1.2, ease = "sine.inOut") => tl.to($("zoom"), { scale: sc, duration: dur, ease }, at);
+  const origin = (x, y, at = 0) => tl.set($("zoom"), { transformOrigin: x + "px " + y + "px" }, at);
+  const typing = (at, dur) => { for (let k = 0, t = at; t < at + dur; k++, t += 0.12) { const h = $(k % 2 ? "hand-l" : "hand-r"); if (h) { tl.to(h, { y: -8, duration: 0.05 }, t); tl.to(h, { y: 0, duration: 0.06 }, t + 0.06); } const key = $("key-" + (1 + (k * 3) % 3) + "-" + ((k * 5 + 3) % 14)); if (key) { tl.to(key, { fill: "#14B8A6", duration: 0.03 }, t); tl.to(key, { fill: "#2E4566", duration: 0.08 }, t + 0.08); } } };
+  const press = (id, at, col = "#14B8A6") => { const k = $(id); if (k) { tl.to(k, { fill: col, duration: 0.03 }, at); tl.to(k, { fill: "#2E4566", duration: 0.2 }, at + 0.15); } };
+  const breathe = () => { if (has("hand-l")) { tl.to($("hand-l"), { y: -3, duration: 1.5, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor(D / 1.5) - 1) }, 0); } };
+  const pop = (el, at, from = 0.7) => tl.fromTo(el, { opacity: 0, scale: from }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, at);
+  const fadeIn = (el, at, dur = 0.4) => tl.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: dur, ease: "power3.out" }, at);
+  const show = (el, at) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power3.out" }, at);
+  const hide = (el, at, dur = 0.2) => tl.to(el, { opacity: 0, duration: dur, ease: "power2.in" }, at);
+  const txt = (el, at, t) => tl.set(el, { textContent: t }, at);
+  const blink = (el, from, to, per = 0.5) => { for (let t = from, k = 0; t < to; t += per, k++) tl.set(el, { opacity: k % 2 ? 1 : 0 }, t); };
+  const dots = (from, to) => { for (let t = from; t < to; t += 0.6) [0, 1, 2].forEach((k) => { tl.to($("d" + k), { y: -6, duration: 0.15, ease: "sine.out" }, t + k * 0.12); tl.to($("d" + k), { y: 0, duration: 0.15, ease: "sine.in" }, t + k * 0.12 + 0.15); }); };
+  const nod = (head, at, deg = 4) => tl.to($(head), { rotation: deg, y: 6, transformOrigin: "50% 90%", duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, at);
+  const look = (eyes, at, x, y = 0, dur = 0.3) => tl.to($(eyes), { x, y, duration: dur, ease: "power2.inOut" }, at);
+  const pulseAv = (from, to) => { if (!has("av")) return; for (let t = from; t < to - 0.3; t += 0.6) tl.fromTo($("av"), { scale: 1 }, { scale: 1.12, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, t); };
+  const blinkEyes = (eyes, at) => tl.to($(eyes), { scaleY: 0.1, transformOrigin: "50% 50%", duration: 0.06, yoyo: true, repeat: 1 }, at);
+  ["mai2", "quan", "tu"].forEach((k, i) => { tl.to($(k + "-b"), { y: -5, duration: 1.4 + i * 0.2, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor(D / (1.4 + i * 0.2)) - 1) }, i * 0.3); [0.9, 3.3, 5.6].forEach((t) => { if (t + i * 0.45 < D - 0.2) blinkEyes(k + "-eyes", t + i * 0.45); }); });
+  tl.fromTo($("tag"), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 2.14);
+  txt($("nm2"), 0, "Anh Tú · lập trình viên"); tl.set($("nm2"), { backgroundColor: "#14B8A6", color: "#0F1E33" }, 0);
+  tl.to($("quan-brows"), { y: 7, duration: 0.01 }, 0);
+  look("quan-eyes", 0, 12, 0); look("mai2-eyes", 0, 14, 0); look("tu-eyes", 0, -6, 4);
+  tl.set($("tu-open"), { opacity: 1 }, 0.04); tl.set($("tu-mouth"), { opacity: 0 }, 0.04); tl.set($("tu-open"), { opacity: 0 }, 0.12); tl.set($("tu-mouth"), { opacity: 1 }, 0.12);
+  tl.set($("tu-open"), { opacity: 1 }, 0.12); tl.set($("tu-mouth"), { opacity: 0 }, 0.12); tl.set($("tu-open"), { opacity: 0 }, 0.23); tl.set($("tu-mouth"), { opacity: 1 }, 0.23);
+  tl.set($("tu-open"), { opacity: 1 }, 0.36); tl.set($("tu-mouth"), { opacity: 0 }, 0.36); tl.set($("tu-open"), { opacity: 0 }, 0.44); tl.set($("tu-mouth"), { opacity: 1 }, 0.44);
+  tl.set($("tu-open"), { opacity: 1 }, 0.45); tl.set($("tu-mouth"), { opacity: 0 }, 0.45); tl.set($("tu-open"), { opacity: 0 }, 0.56); tl.set($("tu-mouth"), { opacity: 1 }, 0.56);
+  tl.set($("tu-open"), { opacity: 1 }, 0.64); tl.set($("tu-mouth"), { opacity: 0 }, 0.64); tl.set($("tu-open"), { opacity: 0 }, 0.76); tl.set($("tu-mouth"), { opacity: 1 }, 0.76);
+  tl.set($("tu-open"), { opacity: 1 }, 1.05); tl.set($("tu-mouth"), { opacity: 0 }, 1.05); tl.set($("tu-open"), { opacity: 0 }, 1.15); tl.set($("tu-mouth"), { opacity: 1 }, 1.15);
+  tl.set($("tu-open"), { opacity: 1 }, 1.22); tl.set($("tu-mouth"), { opacity: 0 }, 1.22); tl.set($("tu-open"), { opacity: 0 }, 1.38); tl.set($("tu-mouth"), { opacity: 1 }, 1.38);
+  tl.set($("tu-open"), { opacity: 1 }, 1.49); tl.set($("tu-mouth"), { opacity: 0 }, 1.49); tl.set($("tu-open"), { opacity: 0 }, 1.64); tl.set($("tu-mouth"), { opacity: 1 }, 1.64);
+  tl.set($("tu-open"), { opacity: 1 }, 1.74); tl.set($("tu-mouth"), { opacity: 0 }, 1.74); tl.set($("tu-open"), { opacity: 0 }, 1.84); tl.set($("tu-mouth"), { opacity: 1 }, 1.84);
+  tl.set($("tu-open"), { opacity: 1 }, 1.86); tl.set($("tu-mouth"), { opacity: 0 }, 1.86); tl.set($("tu-open"), { opacity: 0 }, 1.97); tl.set($("tu-mouth"), { opacity: 1 }, 1.97);
+  tl.set($("tu-open"), { opacity: 1 }, 2.04); tl.set($("tu-mouth"), { opacity: 0 }, 2.04); tl.set($("tu-open"), { opacity: 0 }, 2.22); tl.set($("tu-mouth"), { opacity: 1 }, 2.22);
+  tl.set($("tu-open"), { opacity: 1 }, 2.34); tl.set($("tu-mouth"), { opacity: 0 }, 2.34); tl.set($("tu-open"), { opacity: 0 }, 2.48); tl.set($("tu-mouth"), { opacity: 1 }, 2.48);
+  tl.set($("tu-open"), { opacity: 1 }, 2.58); tl.set($("tu-mouth"), { opacity: 0 }, 2.58); tl.set($("tu-open"), { opacity: 0 }, 2.77); tl.set($("tu-mouth"), { opacity: 1 }, 2.77);
+  tl.set($("tu-open"), { opacity: 1 }, 2.91); tl.set($("tu-mouth"), { opacity: 0 }, 2.91); tl.set($("tu-open"), { opacity: 0 }, 2.97); tl.set($("tu-mouth"), { opacity: 1 }, 2.97);
+  tl.set($("tu-open"), { opacity: 1 }, 3.07); tl.set($("tu-mouth"), { opacity: 0 }, 3.07); tl.set($("tu-open"), { opacity: 0 }, 3.17); tl.set($("tu-mouth"), { opacity: 1 }, 3.17);
+  tl.set($("tu-open"), { opacity: 1 }, 3.24); tl.set($("tu-mouth"), { opacity: 0 }, 3.24); tl.set($("tu-open"), { opacity: 0 }, 3.35); tl.set($("tu-mouth"), { opacity: 1 }, 3.35);
+  tl.set($("tu-open"), { opacity: 1 }, 3.42); tl.set($("tu-mouth"), { opacity: 0 }, 3.42); tl.set($("tu-open"), { opacity: 0 }, 3.52); tl.set($("tu-mouth"), { opacity: 1 }, 3.52);
+  tl.set($("tu-open"), { opacity: 1 }, 3.56); tl.set($("tu-mouth"), { opacity: 0 }, 3.56); tl.set($("tu-open"), { opacity: 0 }, 3.66); tl.set($("tu-mouth"), { opacity: 1 }, 3.66);
+  tl.set($("tu-open"), { opacity: 1 }, 3.81); tl.set($("tu-mouth"), { opacity: 0 }, 3.81); tl.set($("tu-open"), { opacity: 0 }, 3.91); tl.set($("tu-mouth"), { opacity: 1 }, 3.91);
+  tl.set($("tu-open"), { opacity: 1 }, 3.97); tl.set($("tu-mouth"), { opacity: 0 }, 3.97); tl.set($("tu-open"), { opacity: 0 }, 4.07); tl.set($("tu-mouth"), { opacity: 1 }, 4.07);
+  tl.set($("tu-open"), { opacity: 1 }, 4.07); tl.set($("tu-mouth"), { opacity: 0 }, 4.07); tl.set($("tu-open"), { opacity: 0 }, 4.32); tl.set($("tu-mouth"), { opacity: 1 }, 4.32);
+  tl.to($("tu-brows"), { y: -8, duration: 0.2, ease: "power2.out" }, 0.1); tl.to($("tu-brows"), { y: 0, duration: 0.3 }, 3.31);
+  nod("tu-head", 0.3, -4);
+  tl.to($("lap"), { rotation: -14, transformOrigin: "50% 100%", duration: 0.4, ease: "power2.inOut" }, 1.64);
+  tl.fromTo($("adm"), { opacity: 0, x: 420, y: 700, scale: 0.25 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, 1.89);
+  tl.to($("board"), { opacity: 0.35, duration: 0.3 }, 1.94);
+  look("quan-eyes", 2.04, 14, -10); look("mai2-eyes", 2.04, 16, -10);
+  tl.fromTo($("adm-sw"), { boxShadow: "0 0 0 0 rgba(20,184,166,0.7)" }, { boxShadow: "0 0 0 16px rgba(20,184,166,0)", duration: 0.6, repeat: 1 }, 2.54);
+  tl.to($("adm"), { opacity: 0, x: 420, y: 700, scale: 0.25, duration: 0.4, ease: "power2.in" }, 2.61);
+  tl.to($("lap"), { rotation: 0, duration: 0.4, ease: "power2.inOut" }, 2.71);
+  tl.to($("board"), { opacity: 1, duration: 0.3 }, 2.71);
+  tl.fromTo($("cC"), { opacity: 0, x: 500 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 2.91);
+  tl.to([$("cA"), $("cB")], { opacity: 0.4, duration: 0.4 }, 3.31);
+  tl.fromTo($("cC"), { boxShadow: "0 0 0 0 rgba(20,184,166,0.6)" }, { boxShadow: "0 0 0 18px rgba(20,184,166,0)", duration: 0.8 }, 3.41);
+  look("quan-eyes", 2.91, 0, -8); look("mai2-eyes", 2.91, 0, -8);
+  tl.to($("quan-brows"), { y: -2, duration: 0.3 }, 3.21);
+  tl.set($("quan-flat"), { opacity: 0 }, 3.51); tl.set($("quan-mouth"), { opacity: 1 }, 3.51);
+  tl.to({}, { duration: D }, 0);
+  window.__timelines["09-tu"] = tl;
+})();
+</script>
+</template>

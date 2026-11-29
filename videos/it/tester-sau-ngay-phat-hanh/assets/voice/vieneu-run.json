@@ -1,0 +1,99 @@
+{
+  "scenes": {
+    "01": {
+      "sceneId": "hook",
+      "voice": "Hải Đăng",
+      "ttsText": "Xanh hết rồi… sao khách không thấy nút đặt hàng?",
+      "file": "01.wav"
+    },
+    "02": {
+      "sceneId": "smoke",
+      "voice": "Hải Đăng",
+      "ttsText": "Mười lăm phút trước, mình vừa thử nhanh ứng dụng thật: đăng nhập, tìm món, đặt hàng… xanh hết.",
+      "file": "02.wav"
+    },
+    "03": {
+      "sceneId": "relief",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình thở phào, đang gõ dở: ổn hết rồi chị ơi… thì góp ý đầu tiên của khách hiện lên.",
+      "file": "03.wav"
+    },
+    "04": {
+      "sceneId": "feedback",
+      "voice": "Hải Đăng",
+      "ttsText": "Khách viết: Mẹ tôi tìm mãi không thấy nút đặt hàng. Bà chỉ muốn tự đặt một bát cháo.",
+      "file": "04.wav"
+    },
+    "05": {
+      "sceneId": "puzzle",
+      "voice": "Hải Đăng",
+      "ttsText": "Lạ thật. Năm máy thử của nhóm, máy nào cũng hiện nút. Mình phóng to ảnh khách gửi… sao chữ to thế này?",
+      "file": "05.wav"
+    },
+    "06": {
+      "sceneId": "insight",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình chợt nhớ bà nội, lúc nào cũng để chữ điện thoại to hết cỡ. Mình chỉnh thử y hệt…",
+      "file": "06.wav"
+    },
+    "07": {
+      "sceneId": "found",
+      "voice": "Hải Đăng",
+      "ttsText": "Đây rồi! Chữ to ra, nút đặt hàng bị đẩy khỏi màn hình, vuốt mãi cũng không tới.",
+      "file": "07.wav"
+    },
+    "08": {
+      "sceneId": "why",
+      "voice": "Hải Đăng",
+      "ttsText": "Nhưng khoan… sao năm máy thử không bắt được lỗi? Vì máy nào cũng để chữ mặc định, giống điện thoại bọn mình.",
+      "file": "08.wav"
+    },
+    "09": {
+      "sceneId": "mai",
+      "voice": "Trúc Ly",
+      "ttsText": "Người dùng thật khó đoán lắm, đừng đoán thay họ nhé em.",
+      "file": "09.wav"
+    },
+    "10": {
+      "sceneId": "report",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình báo lỗi, ghi rõ từng bước để gặp lại, rồi thêm bài kiểm tra mới: thử với chữ to nhất.",
+      "file": "10.wav"
+    },
+    "11": {
+      "sceneId": "confirm",
+      "voice": "Hải Đăng",
+      "ttsText": "Hai hôm sau có bản sửa. Mình thử lại, vẫn để chữ to nhất… nút đặt hàng hiện ra rồi!",
+      "file": "11.wav"
+    },
+    "12": {
+      "sceneId": "ba-noi",
+      "voice": "Hải Đăng",
+      "ttsText": "Bản sửa vừa phát hành, mình gọi điện nhờ bà nội đặt thử, rồi chỉ ngồi nhìn… Nút hiện rõ, bà bấm là xong!",
+      "file": "12.wav"
+    },
+    "13": {
+      "sceneId": "payoff",
+      "voice": "Hải Đăng",
+      "ttsText": "Rồi góp ý mới hiện lên. Mẹ tôi tự đặt được cháo rồi. Mình vui hơn cả hôm phát hành.",
+      "file": "13.wav"
+    },
+    "14": {
+      "sceneId": "takeaway",
+      "voice": "Hải Đăng",
+      "ttsText": "Phát hành chưa phải vạch đích. Góp ý của người dùng thật có thể thành bài kiểm tra mới.",
+      "file": "14.wav"
+    },
+    "15": {
+      "sceneId": "question",
+      "voice": "Hải Đăng",
+      "ttsText": "Nếu kiểm thử một ứng dụng, bạn sẽ nhờ ai trong nhà dùng thử?",
+      "file": "15.wav"
+    }
+  },
+  "provider": "VieNeu-TTS",
+  "sdkVersion": "3.8.3",
+  "voice": "Hải Đăng",
+  "storyboard": "content\\it\\tester-sau-ngay-phat-hanh\\storyboard.json",
+  "updatedAt": "2026-11-19T18:14:19+00:00"
+}

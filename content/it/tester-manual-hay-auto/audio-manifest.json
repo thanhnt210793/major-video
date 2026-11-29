@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      "type": "narration",
+      "files": "videos/it/tester-manual-hay-auto/assets/voice/01.wav … 14.wav",
+      "source": "VieNeu-TTS v3 Turbo, SDK 3.8.3; giọng mẫu Hải Đăng (người kể) và Trúc Ly (chị Mai, cảnh suggest và maintain)",
+      "sourceUrl": "https://github.com/pnnbao97/VieNeu-TTS",
+      "license": "Apache-2.0 (code and weights); preset-voice output allowed for commercial use per model card",
+      "attribution": "not required in the audio; credit the project if redistributing the model",
+      "notes": "Tạo trên máy, 0 USD; giọng mẫu, không nhân bản giọng. Bản gốc ở videos/it/tester-manual-hay-auto/voice-raw/; bản dùng trong video đã tăng lên -15 LUFS và giới hạn đỉnh -1.5 dB (tools/normalize-voice.sh)."
+    },
+    {
+      "type": "music",
+      "file": "assets/audio/music/room-tone-pad--inhouse-20261120.wav",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/bgm/bed.wav",
+      "description": "ambient room tone / quiet pad bed (filtered brown noise + A-major sine pad with slow tremolo)",
+      "source": "Generated in-house with ffmpeg 9.0.2 lavfi (anoisesrc + sine) on 2026-11-20; no third-party material",
+      "sourceUrl": "",
+      "license": "Channel-owned original, free to use (row in assets/LICENSES.md)",
+      "attribution": "None",
+      "notes": "Video copy baked by videos/it/tester-manual-hay-auto/tools/make-bed.mjs: -35 LUFS (about 21 dB under the narration), about -10 dB dips at 13.2-14.1, 30.9-32.1 and 61.3-62.3 s, 1.6 s fade-out at the end."
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/chair-swivel--freesound-125139.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/chair-swivel--freesound-125139.mp3",
+      "description": "sound effect (desk chair squeak, 0.56 s)",
+      "source": "connersaw8, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/connersaw8/sounds/125139/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/chair-swivel--freesound-125139.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/clock-tick--freesound-403001.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/clock-tick--freesound-403001.mp3",
+      "description": "sound effect (tick-tock loop, 2 s)",
+      "source": "KaosMakinesi, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/KaosMakinesi/sounds/403001/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/clock-tick--freesound-403001.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/error-beep--freesound-145287.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/error-beep--freesound-145287.mp3",
+      "description": "sound effect (software error buzz, 0.37 s)",
+      "source": "Kuru23, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Kuru23/sounds/145287/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/error-beep--freesound-145287.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/keyboard-typing--freesound-447909.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/keyboard-typing--freesound-447909.mp3",
+      "description": "sound effect (office keyboard typing, 3.8 s)",
+      "source": "Breviceps, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Breviceps/sounds/447909/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/keyboard-typing--freesound-447909.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/notification--freesound-740423.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/notification--freesound-740423.mp3",
+      "description": "sound effect (short synth message ping, 0.32 s)",
+      "source": "AnthonyRox, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/AnthonyRox/sounds/740423/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/notification--freesound-740423.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/kenney/soft-pop--kenney-interface-sounds-drop_002.ogg",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/soft-pop--kenney-interface-sounds-drop_002.ogg",
+      "description": "sound effect (Audio/drop_002.ogg, soft low UI blip 0.19 s)",
+      "source": "Kenney, Interface Sounds pack",
+      "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0 1.0 (`audio/sfx/kenney/License.txt`)",
+      "attribution": "None",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/soft-pop--kenney-interface-sounds-drop_002.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/kenney/success-chime--kenney-interface-sounds-confirmation_002.ogg",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/success-chime--kenney-interface-sounds-confirmation_002.ogg",
+      "description": "sound effect (Audio/confirmation_002.ogg, UI confirmation tone 0.54 s)",
+      "source": "Kenney, Interface Sounds pack",
+      "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0 1.0 (`audio/sfx/kenney/License.txt`)",
+      "attribution": "None",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/success-chime--kenney-interface-sounds-confirmation_002.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/tap--freesound-332713.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/tap--freesound-332713.mp3",
+      "description": "sound effect (phone screen tap, 0.11 s)",
+      "source": "vacuumfan7072, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/vacuumfan7072/sounds/332713/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/tap--freesound-332713.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/kenney/tap--kenney-interface-sounds-click_001.ogg",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/tap--kenney-interface-sounds-click_001.ogg",
+      "description": "sound effect (Audio/click_001.ogg, UI click 0.1 s)",
+      "source": "Kenney, Interface Sounds pack",
+      "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0 1.0 (`audio/sfx/kenney/License.txt`)",
+      "attribution": "None",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/tap--kenney-interface-sounds-click_001.wav"
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/tension-hit--freesound-719022.mp3",
+      "copiedTo": "videos/it/tester-manual-hay-auto/assets/sfx/tension-hit--freesound-719022.mp3",
+      "description": "sound effect (low thump with long trail, 1.8 s)",
+      "source": "Sadiquecat (edit of sirTmoney 640436, CC0), Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Sadiquecat/sounds/719022/",
+      "license": "CC0 1.0",
+      "attribution": "None (keep the source URL for any Content ID dispute)",
+      "notes": "Row copied from assets/LICENSES.md. The video uses a derivative: peak-normalised to -3 dBFS, 48 kHz mono WAV (CC0 allows modification).",
+      "usedFile": "videos/it/tester-manual-hay-auto/assets/sfx-norm/tension-hit--freesound-719022.wav"
+    }
+  ],
+  "music": "In-house ambient bed (see items). No third-party music.",
+  "cueMapping": {
+    "mouse-click": "tap--kenney-interface-sounds-click_001.ogg (kho chưa có tệp mouse-click riêng)",
+    "phone-tap": "tap--freesound-332713.mp3 (kho chưa có tệp phone-tap riêng)"
+  }
+}

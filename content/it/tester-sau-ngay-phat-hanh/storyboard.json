@@ -1,0 +1,459 @@
+{
+  "title": "POV: Kiểm thử phần mềm — sáng sau ngày phát hành, kiểm tra xanh hết mà khách không thấy nút Đặt hàng",
+  "status": "approved",
+  "language": "vi-VN",
+  "durationSeconds": 77.61,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "learningObjective": "Hiểu rằng công việc của người kiểm thử phần mềm không dừng ở ngày phát hành: sau đó họ vẫn kiểm tra ứng dụng trên hệ thống thật và lắng nghe người dùng, vì người dùng thật rất đa dạng và khó đoán, và điều họ gặp phải có thể trở thành những bài kiểm tra mới.",
+  "closingQuestion": "Nếu kiểm thử một ứng dụng, bạn sẽ nhờ ai trong nhà dùng thử?",
+  "format": "POV người kiểm thử phần mềm trẻ (\"mình\") ở công ty làm ứng dụng đặt đồ ăn chung chung, cùng bàn làm việc và chị Mai (trưởng nhóm kiểm thử) của loạt video IT. Tập \"sau ngày phát hành\" trong loạt năm tập về một ngày của người kiểm thử. Giọng ấm, nhẹ nhàng, có chút hài nhẹ ở cảnh thở phào; không chê ai, kể cả khách hàng.",
+  "hook": {
+    "pattern": "curiosity-question",
+    "promise": "Kiểm tra sau phát hành đều xanh, vậy sao khách lại không thấy nút Đặt hàng?",
+    "payoffSceneId": "found",
+    "alternatives": [
+      "result-first: Lỗi khó nhất hôm nay… mình tìm ra nhờ bà nội.",
+      "oddly-specific: Năm máy thử đều thấy nút… máy của khách thì không."
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 2.93,
+      "visual": "Khung đầu tiên (0,0 s) đã đầy đủ: trên bàn làm việc, màn hình máy tính hiện danh sách \"Kiểm tra sau phát hành\" chỉ gồm 5 dấu tích xanh lớn (không có chữ từng mục); ngay cạnh danh sách, trên cùng màn hình, là một thẻ góp ý của khách hàng nổi bật: \"Mẹ tôi tìm mãi không thấy nút Đặt hàng.\" Hai tay POV đặt trên bàn phím. Chữ trên màn hình đã có sẵn. 0,3–0,9 s: máy quay đẩy nhẹ vào thẻ góp ý (chuyển động duy nhất), thẻ sáng viền cam một lần cùng tiếng \"ting\".",
+      "narration": "Xanh hết rồi… sao khách không thấy nút Đặt hàng?",
+      "onScreenText": "Sáng sau ngày phát hành · 8:15",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "notification"
+      ],
+      "sound": "Một tiếng \"ting\" tin nhắn rõ đúng lúc thẻ góp ý sáng lên; nền văn phòng buổi sáng yên tĩnh. Giọng hơi lên ở cuối câu hỏi.",
+      "factIds": [
+        "fact-010"
+      ],
+      "ttsNarration": "Xanh hết rồi… sao khách không thấy nút đặt hàng?"
+    },
+    {
+      "id": "smoke",
+      "start": 2.93,
+      "duration": 4.84,
+      "visual": "Nhãn \"15 phút trước · 8:00\" trượt vào góc. Hai tay POV cầm điện thoại mở ứng dụng đặt đồ ăn thật (nhãn nhỏ \"Hệ thống thật · tài khoản thử của nhóm\"), lướt nhanh qua các màn: đăng nhập, tìm món, giỏ hàng có nút \"Đặt hàng\" màu xanh ngọc. Trên danh sách ở màn hình máy tính phía sau, năm dòng (đăng nhập, tìm món, giỏ hàng, đặt hàng, thông báo) lần lượt được tích xanh: 1/5 → 5/5.",
+      "narration": "Mười lăm phút trước, mình vừa thử nhanh ứng dụng thật: đăng nhập, tìm món, đặt hàng… xanh hết.",
+      "onScreenText": "Kiểm tra nhanh: 5/5",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "devices/desktop-monitor.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "tap",
+        "success-chime"
+      ],
+      "sound": "Tiếng chạm màn hình nhanh, đều theo từng màn; một tiếng \"ting\" trong trẻo khi hiện 5/5.",
+      "factIds": [
+        "fact-001",
+        "fact-002",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "relief",
+      "start": 7.77,
+      "duration": 5.13,
+      "visual": "Mình ngả lưng, cốc cà phê bốc khói bên bàn phím. Trên máy tính, cửa sổ nhắn tin với chị Mai đang gõ dở \"Ổn hết rồi chị ơi\" (con trỏ nhấp nháy). Bỗng góc màn hình bật lên ô \"Góp ý mới từ khách hàng\", chính là thẻ ở khung đầu tiên.",
+      "narration": "Mình thở phào, đang gõ dở \"Ổn hết rồi chị ơi\"… thì góp ý đầu tiên của khách hiện lên.",
+      "ttsNarration": "Mình thở phào, đang gõ dở: ổn hết rồi chị ơi… thì góp ý đầu tiên của khách hiện lên.",
+      "onScreenText": "Góp ý mới từ khách hàng",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "relief-sigh",
+        "keyboard-typing",
+        "notification"
+      ],
+      "sound": "Một tiếng thở phào ngắn, tiếng gõ phím lách cách vui vẻ; rồi tiếng \"ting\" của góp ý mới cắt ngang, tiếng gõ phím dừng hẳn.",
+      "factIds": [
+        "fact-010"
+      ]
+    },
+    {
+      "id": "feedback",
+      "start": 12.9,
+      "duration": 5.19,
+      "visual": "Máy quay đẩy vào thẻ góp ý trên màn hình máy tính, chữ to rõ, kèm một ảnh chụp màn hình nhỏ (mờ, chưa xem). Không có số sao, không có tên thật; chỉ ghi \"Khách hàng · 8:15\".",
+      "narration": "Khách viết: \"Mẹ tôi tìm mãi không thấy nút Đặt hàng. Bà chỉ muốn tự đặt một bát cháo.\"",
+      "ttsNarration": "Khách viết: Mẹ tôi tìm mãi không thấy nút đặt hàng. Bà chỉ muốn tự đặt một bát cháo.",
+      "onScreenText": "Góp ý của khách · 8:15",
+      "assets": [
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [],
+      "sound": "Yên lặng hẳn; giọng người kể chậm lại, nhẹ, như đang đọc thầm tin nhắn.",
+      "factIds": [
+        "fact-003",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "start": 18.09,
+      "duration": 6.17,
+      "visual": "Trên bàn xếp năm điện thoại thử của nhóm (nhãn \"Máy thử 1…5\"), ngón tay lần lượt chạm từng máy: máy nào cũng hiện nút \"Đặt hàng\", mỗi máy một dấu tích nhỏ. Rồi mình mở ảnh khách gửi kèm và phóng to: chữ trong ảnh to bất thường, màn hình dừng ở dòng \"Tổng tiền\", phía dưới không có nút nào.",
+      "narration": "Lạ thật. Năm máy thử của nhóm, máy nào cũng hiện nút. Mình phóng to ảnh khách gửi… sao chữ to thế này?",
+      "ttsNarration": "Lạ thật. Năm máy thử của nhóm, máy nào cũng hiện nút. Mình phóng to ảnh khách gửi… sao chữ to thế này?",
+      "onScreenText": "5 máy thử: có nút · Máy khách: không",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "tap",
+        "whoosh"
+      ],
+      "sound": "Năm tiếng chạm đều nhau; khi ảnh phóng to là một tiếng \"vút\" nhẹ; giọng đọc câu hỏi tò mò, không có ý cười.",
+      "factIds": [
+        "fact-010"
+      ]
+    },
+    {
+      "id": "insight",
+      "start": 24.26,
+      "duration": 5.42,
+      "visual": "Một bong bóng hồi tưởng vẽ nét ấm: chiếc điện thoại của bà nội mình, chữ to kín màn hình. Bong bóng tan, mình mở \"Cài đặt › Cỡ chữ\" trên máy thử và kéo thanh trượt sang tận cùng bên phải, nhãn \"200%\".",
+      "narration": "Mình chợt nhớ bà nội, lúc nào cũng để chữ điện thoại to hết cỡ. Mình chỉnh thử y hệt…",
+      "onScreenText": "Cài đặt › Cỡ chữ: to nhất",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "icons/idea-bulb.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "scroll-ticks"
+      ],
+      "sound": "Tiếng \"vút\" mềm khi bong bóng hồi tưởng hiện và tan; tiếng \"tạch tạch\" nhỏ khi kéo thanh cỡ chữ.",
+      "factIds": [
+        "fact-005",
+        "fact-009",
+        "fact-010"
+      ],
+      "ttsNarration": "Mình chợt nhớ bà nội, lúc nào cũng để chữ điện thoại to hết cỡ. Mình chỉnh thử y hệt…"
+    },
+    {
+      "id": "found",
+      "start": 29.68,
+      "duration": 5.09,
+      "visual": "Ứng dụng trên máy thử bây giờ chữ to giống hệt ảnh của khách. Ngón tay vuốt lên mãi, màn hình dừng ở \"Tổng tiền\"; nút \"Đặt hàng\" nằm dưới mép màn hình, chỉ còn lộ một viền nhỏ, được khoanh viền cam. Máy quay đẩy nhẹ vào chỗ nút bị khuất.",
+      "narration": "Đây rồi! Chữ to ra, nút Đặt hàng bị đẩy khỏi màn hình, vuốt mãi cũng không tới.",
+      "onScreenText": "Lỗi: chữ to nhất làm khuất nút Đặt hàng",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "tap",
+        "error-beep"
+      ],
+      "sound": "Tiếng vuốt màn hình lặp lại, rồi một tiếng báo lỗi ngắn, nhẹ khi viền cam khoanh chỗ nút bị khuất.",
+      "factIds": [
+        "fact-005",
+        "fact-006",
+        "fact-010"
+      ],
+      "ttsNarration": "Đây rồi! Chữ to ra, nút đặt hàng bị đẩy khỏi màn hình, vuốt mãi cũng không tới."
+    },
+    {
+      "id": "why",
+      "start": 34.77,
+      "duration": 6.17,
+      "visual": "Ngay sau khi tìm ra lỗi, mình quay lại năm máy thử xếp trên bàn. Lần lượt mở \"Cài đặt › Cỡ chữ\" trên từng máy: máy nào thanh trượt cũng nằm ở giữa, mỗi máy hiện một nhãn nhỏ \"Mặc định\". Năm nhãn \"Mặc định\" xếp thành hàng, cạnh đó là chiếc máy thử đang để chữ to nhất (viền cam). Câu hỏi giữa video: hiện chữ trước, nhãn trả lời hiện sau.",
+      "narration": "Nhưng khoan… sao năm máy thử không bắt được lỗi? Vì máy nào cũng để chữ mặc định, giống điện thoại bọn mình.",
+      "onScreenText": "5 máy thử · cỡ chữ: mặc định",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "tap",
+        "soft-pop"
+      ],
+      "sound": "Nhạc nền lắng xuống khi câu hỏi \"sao năm máy thử không bắt được?\" vang lên; năm tiếng chạm nhẹ khi mở cài đặt từng máy, mỗi nhãn \"Mặc định\" hiện kèm một tiếng \"póc\" nhỏ.",
+      "factIds": [
+        "fact-004",
+        "fact-003",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "mai",
+      "start": 40.94,
+      "duration": 3.63,
+      "visual": "Xoay ghế sang bàn bên: chị Mai (nhãn tên \"Chị Mai · trưởng nhóm kiểm thử\") nhìn hàng máy thử có nhãn \"Mặc định\" và chiếc máy chữ to, mỉm cười, gật đầu.",
+      "narration": "\"Người dùng thật khó đoán lắm, đừng đoán thay họ nhé em.\"",
+      "ttsNarration": "Người dùng thật khó đoán lắm, đừng đoán thay họ nhé em.",
+      "onScreenText": "Đừng đoán thay người dùng",
+      "voice": "Trúc Ly",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "characters/coworker-mai.svg"
+      ],
+      "sfx": [
+        "chair-swivel"
+      ],
+      "sound": "Tiếng ghế xoay nhẹ; giọng chị Mai (giọng nữ) điềm tĩnh, ấm.",
+      "factIds": [
+        "fact-003",
+        "fact-004",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "report",
+      "start": 44.57,
+      "duration": 5.21,
+      "visual": "Trên máy tính: phiếu báo lỗi \"Cỡ chữ to nhất: nút Đặt hàng bị khuất\" gồm các bước làm lại, ảnh của khách và ảnh trên máy thử, gửi cho anh Tú (nhãn \"Anh Tú · lập trình viên\"). Ngay sau đó, danh sách \"Kiểm tra trước khi phát hành\" có thêm một dòng mới sáng lên: \"Thử với chữ to nhất\".",
+      "narration": "Mình báo lỗi, ghi rõ từng bước để gặp lại, rồi thêm bài kiểm tra mới: \"thử với chữ to nhất\".",
+      "ttsNarration": "Mình báo lỗi, ghi rõ từng bước để gặp lại, rồi thêm bài kiểm tra mới: thử với chữ to nhất.",
+      "onScreenText": "Bài kiểm tra mới: chữ to nhất",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "notification",
+        "soft-pop"
+      ],
+      "sound": "Tiếng gõ phím ngắn; tiếng \"ting\" khi phiếu được gửi; tiếng \"póc\" nhẹ khi dòng kiểm tra mới hiện ra.",
+      "factIds": [
+        "fact-007",
+        "fact-008",
+        "fact-006",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "confirm",
+      "start": 49.78,
+      "duration": 5.41,
+      "visual": "Nhãn \"Hai hôm sau\" ở góc. Trên máy tính, tin nhắn của anh Tú (nhãn \"Anh Tú · lập trình viên\"): \"Bản sửa xong rồi em\". Hai tay POV cầm đúng chiếc máy thử vẫn để chữ to nhất, mở giỏ hàng: lần này nút \"Đặt hàng\" nằm gọn trong màn hình, ngay dưới \"Tổng tiền\". Ngón cái bấm, hiện \"Đặt hàng thành công\" (đơn của tài khoản thử). Phiếu báo lỗi trên máy tính chuyển sang \"Đã thử lại: đạt\" với dấu tích xanh.",
+      "narration": "Hai hôm sau có bản sửa. Mình thử lại, vẫn để chữ to nhất… nút Đặt hàng hiện ra rồi!",
+      "ttsNarration": "Hai hôm sau có bản sửa. Mình thử lại, vẫn để chữ to nhất… nút đặt hàng hiện ra rồi!",
+      "onScreenText": "Thử lại trên bản sửa: đạt",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "devices/desktop-monitor.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "notification",
+        "tap",
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" khi tin nhắn bản sửa tới; im lặng một nhịp lúc mở giỏ hàng như nín thở; tiếng chạm và một tiếng chuông trong trẻo khi nút hiện ra và đặt hàng thành công.",
+      "factIds": [
+        "fact-011",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "ba-noi",
+      "start": 55.19,
+      "duration": 6.75,
+      "visual": "Buổi tối, màn hình gọi điện có hình trên điện thoại của mình: bà nội (vẽ nét ấm, đeo kính, ngồi ở nhà) giơ điện thoại của chính bà lên camera, chữ vẫn to hết cỡ như mọi khi, nút \"Đặt hàng\" hiện rõ. Hai tay POV đặt điện thoại trên bàn, không chạm vào gì, chỉ nhìn. Bà tự chạm \"Đặt hàng\", hiện \"Đặt hàng thành công\", bà cười tít mắt. Nhãn nhỏ \"Bản sửa đã phát hành\".",
+      "narration": "Bản sửa vừa phát hành, mình gọi điện nhờ bà nội đặt thử, rồi chỉ ngồi nhìn… Nút hiện rõ, bà bấm là xong!",
+      "onScreenText": "Nhìn người dùng thật tự bấm",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "tap",
+        "success-chime"
+      ],
+      "sound": "Tiếng chuông gọi điện ngắn rồi bắt máy; một khoảng lặng nhỏ khi mình hồi hộp chờ, tay không chạm vào gì; một tiếng chạm và tiếng chuông ấm khi bà đặt được. Giọng người kể vui, trìu mến, không có ý cười bà.",
+      "factIds": [
+        "fact-004",
+        "fact-010"
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 61.94,
+      "duration": 5.81,
+      "visual": "Vừa tắt cuộc gọi với bà, điện thoại của mình rung: thông báo từ kênh góp ý của ứng dụng (nhãn \"Góp ý của khách\") trượt vào: \"Mẹ tôi tự đặt được cháo rồi. Cảm ơn nhóm!\" kèm hình trái tim nhỏ. Máy quay đẩy chậm vào thông báo, giữ lại một nhịp. Hai tay POV đặt điện thoại xuống bàn, bên ngoài cửa sổ trời đã tối.",
+      "narration": "Rồi góp ý mới hiện lên: \"Mẹ tôi tự đặt được cháo rồi.\" Mình vui hơn cả hôm phát hành.",
+      "ttsNarration": "Rồi góp ý mới hiện lên. Mẹ tôi tự đặt được cháo rồi. Mình vui hơn cả hôm phát hành.",
+      "onScreenText": "\"Mẹ tôi tự đặt được cháo rồi.\"",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "notification",
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" tin nhắn; một tiếng chuông nhẹ, ấm khi trái tim hiện ra; nhạc nền (nếu có) sáng lên một chút và giữ thêm một nhịp sau câu cuối.",
+      "factIds": [
+        "fact-010"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "start": 67.75,
+      "duration": 4.93,
+      "visual": "Hình vẽ đơn giản: một đường chạy có vạch \"Phát hành\" ở giữa chứ không ở cuối; sau vạch, các bong bóng góp ý của người dùng biến thành những dòng mới trong danh sách kiểm tra.",
+      "narration": "Phát hành chưa phải vạch đích. Góp ý của người dùng thật có thể thành bài kiểm tra mới.",
+      "onScreenText": "Người kiểm thử: phát hành xong vẫn còn việc",
+      "assets": [
+        "icons/arrow-curved.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh; tiếng \"póc\" nhẹ mỗi khi một bong bóng góp ý biến thành dòng kiểm tra.",
+      "factIds": [
+        "fact-001",
+        "fact-003",
+        "fact-008"
+      ]
+    },
+    {
+      "id": "question",
+      "start": 72.68,
+      "duration": 4.93,
+      "visual": "Quay lại bàn làm việc, danh sách kiểm tra có dòng \"Thử với chữ to nhất\" màu xanh; thẻ câu hỏi hiện giữa màn hình.",
+      "narration": "Nếu kiểm thử một ứng dụng, bạn sẽ nhờ ai trong nhà dùng thử?",
+      "onScreenText": "Bạn nhờ ai? Bình luận nhé!",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh, chỉ một tiếng \"póc\" nhẹ khi thẻ câu hỏi hiện ra.",
+      "factIds": []
+    }
+  ],
+  "research": [
+    {
+      "id": "fact-001",
+      "claim": "Phát hành xong chưa phải là hết kiểm thử: nhóm vẫn kiểm tra ứng dụng trên hệ thống thật (test in production) để xác nhận nó chạy đúng, vì môi trường thử không thay thế hoàn toàn được hệ thống thật với người dùng thật.",
+      "sourceUrl": "https://learn.microsoft.com/en-us/devops/deliver/shift-right-test-production",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Microsoft Learn, \"Shift right to test in production\" (cập nhật 04/09/2026): \"Testing in production uses real deployments to validate and measure an application's behavior and performance in the production environment.\"; \"Deploying to a QA or staging service can simulate a comparable environment, but there's no full substitute for the production environment.\"; \"Releasing to production is just half of delivering software.\"; \"Full deployment doesn't mean that testing is over.\" Trong video: cảnh smoke (thử nhanh trên ứng dụng thật) và câu \"Phát hành chưa phải vạch đích\"."
+    },
+    {
+      "id": "fact-002",
+      "claim": "Kiểm tra nhanh các chức năng chính (smoke test) là một nhóm bài kiểm tra ngắn bao quát các chức năng chính, chạy trước khi kiểm tra kỹ hơn. Sau khi triển khai, nhóm cũng có thể chạy lại các bài kiểm tra trên hệ thống thật để bắt sớm lỗi rõ ràng.",
+      "sourceUrl": "https://www.imbus.de/en/glossar/term/smoke-test",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Định nghĩa trong ISTQB Glossary v3.4 (chép lại tại imbus): \"A test suite that covers the main functionality of a component or system to determine whether it works properly before planned testing begins.\" Việc chạy một bộ kiểm tra như vậy trên hệ thống thật ngay sau khi phát hành dựa vào Microsoft Learn (fact-001): tầng triển khai đầu tiên chạy lại bộ kiểm tra chuẩn để \"validates that the behavior is the same in the production environment. This tier identifies obvious errors, such as misconfigurations, before they impact any customers.\" Ghép hai nguồn nên độ tin cậy medium. Video không dùng từ tiếng Anh \"smoke test\", chỉ nói \"thử nhanh\" / \"Kiểm tra nhanh các chức năng chính\". Nguồn trực tiếp: ISTQB CTFL v4.0.1 §5.1.3 nêu \"all smoke tests have passed\" là một ví dụ tiêu chí bắt đầu (https://r.jina.ai/https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf). Định nghĩa của imbus chép từ ISTQB Glossary v3.4 (2020); trang thuật ngữ ISTQB hiện tại (V4.8.2) trả về \"Term not found\" nên chưa đối chiếu được bản mới."
+    },
+    {
+      "id": "fact-003",
+      "claim": "Người dùng, mạng, trình duyệt và thiết bị rất đa dạng và khó đoán; kiểm thử không thể bao hết mọi tình huống, nên theo dõi hệ thống thật giúp phát hiện những tình huống nhóm chưa lường trước; góp ý của khách là một nguồn thông tin tương tự (suy ra, nguồn không nói trực tiếp).",
+      "sourceUrl": "https://martinfowler.com/articles/qa-in-production.html",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Rouan Wilsenach, \"QA in Production\" (martinfowler.com, 04/04/2017): \"Users, networks, browsers and devices are hugely diverse and highly unpredictable.\"; \"Tests simply cannot cover every scenario.\"; \"Tests can only help you with scenarios you already know about.\"; \"Good production monitoring can provide valuable feedback about scenarios you hadn't foreseen\". ISTQB CTFL v4.0.1 §1.3 nguyên tắc 2: \"Exhaustive testing is impossible. Testing everything is not feasible except in trivial cases\". Nguồn nói về theo dõi hệ thống (monitoring); góp ý trực tiếp của khách là một dạng phản hồi từ hệ thống thật — phần này là suy ra, video không nói đây là cách duy nhất. Phần ISTQB chỉ trích nguyên văn: \"Exhaustive testing is impossible\"."
+    },
+    {
+      "id": "fact-004",
+      "claim": "Người làm ra sản phẩm dễ mặc định người dùng giống mình; để biết người dùng thật dùng thế nào thì phải quan sát họ dùng, không nên đoán.",
+      "sourceUrl": "https://www.nngroup.com/articles/false-consensus/",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Raluca Budiu, \"You Are Not the User: The False-Consensus Effect\" (Nielsen Norman Group, 22/10/2017): \"Assuming that you are your user is a fallacy that is ingrained in the human mind.\"; \"we, designers, developers, and UX researchers assume that people who will use our interfaces are like us.\"; \"Know who your users are and how they respond to your designs by watching them use these designs.\"; \"Don't make assumptions.\" Bản 81 s: cảnh why (năm máy thử đều để cỡ chữ mặc định, \"giống điện thoại bọn mình\") minh hoạ việc mặc định người dùng giống mình; cảnh ba-noi (mình chỉ ngồi nhìn bà tự bấm) minh hoạ \"watching them use these designs\" ở mức một câu chuyện, không phải một buổi nghiên cứu người dùng bài bản."
+    },
+    {
+      "id": "fact-005",
+      "claim": "Trên Android mới (từ Android 14), người dùng có thể chỉnh cỡ chữ to lên tới 200% trong cài đặt; một số ứng dụng không theo cài đặt này.",
+      "sourceUrl": "https://support.google.com/accessibility/android/answer/11183305?hl=en",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Android Accessibility Help, \"Change text & display settings\": \"To change your preferred font size, move the slider left or right.\"; \"You can adjust font size up to 200%.\"; \"The font size setting doesn't apply to some apps.\" Video chỉ nói bà nội để chữ to hết cỡ (chi tiết truyện) và hiện nhãn \"200%\" trên thanh trượt; không nói bao nhiêu người dùng chỉnh chữ to. \"You can adjust font size up to 200%.\" / \"The font size setting doesn't apply to some apps.\" Flutter (https://docs.flutter.dev/release/breaking-changes/android-14-nonlinear-text-scaling-migration): \"Android 14 introduced nonlinear font scaling up to 200%.\" Video không nói tên Android; \"200%\" chỉ là nhãn trên máy thử trong truyện."
+    },
+    {
+      "id": "fact-006",
+      "claim": "Ứng dụng nên vẫn dùng được đầy đủ khi người dùng tăng cỡ chữ trong cài đặt của máy, tới mức tối đa hệ điều hành cho phép; nếu bố cục quá cứng, chữ hoặc nút có thể bị cắt, chồng lên nhau hoặc bị che khuất. Người kiểm thử nên thử ứng dụng với cỡ chữ lớn nhất.",
+      "sourceUrl": "https://support.google.com/accessibility/android/answer/12159181?hl=en",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Google, \"Text scaling – Android Accessibility Help\": \"Increase the Accessibility \"Font size\" to its largest setting.\" / \"All the text is displayed correctly.\" / \"the increased size may cause parts of the text to become cropped, cut, or obscured\". W3C WCAG2ICT (Group Note, 11/12/2025, https://www.w3.org/TR/wcag2ict-22/): tiêu chí 1.4.4 \"problematic to apply directly\" cho phần mềm, được viết lại thành \"text can be resized without loss of content or functionality\" … \"up to the text sizing capabilities of the platform.\" Từ ngữ cho web (https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html), lỗi F69: \"causes the text, image or controls to be clipped, truncated or obscured\". Video không nêu tên tiêu chuẩn."
+    },
+    {
+      "id": "fact-007",
+      "claim": "Một báo lỗi tốt cho người sửa đủ thông tin để xử lý, thường gồm mô tả lỗi, các bước làm lại, kết quả mong đợi và thực tế, ảnh chụp màn hình và môi trường xảy ra lỗi.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL v4.0.1 §5.5 (https://r.jina.ai/https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf): \"Provide those responsible for handling and resolving reported defects with sufficient information to resolve the issue\"; các mục trong phiếu: \"Identification of the test object and test environment\", \"Description of the failure to enable reproduction and resolution including the test steps that detected the anomaly, and any relevant test logs, database dumps, screenshots, or recordings\", \"Expected results and actual results\"."
+    },
+    {
+      "id": "fact-008",
+      "claim": "Bộ kiểm thử hồi quy thường lớn dần qua mỗi lần phát hành; điều nhóm học được từ hệ thống thật có thể được thêm thành bài kiểm tra mới (suy ra).",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.2.3: \"Regression test suites are run many times and generally the number of regression test cases will increase with each iteration or release\" (đã kiểm chứng ở it/tester-manual-hay-auto fact-002). Martin Fowler/Wilsenach (fact-003): \"Tests can only help you with scenarios you already know about.\" — tình huống mới biết thì mới thêm được bài kiểm tra. Vế \"mỗi lỗi mới có thể thành bài kiểm tra mới\" là suy ra từ hai nguồn, nên medium."
+    },
+    {
+      "id": "fact-009",
+      "claim": "Dù có nhiều kiểm thử tự động, vẫn cần kiểm thử bằng tay, nhất là từ góc nhìn người dùng; sự tò mò là một kỹ năng quan trọng của người kiểm thử.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.1.4: \"manual testing – especially from the user's perspective – will still be needed.\" §1.5.1 (kỹ năng người kiểm thử): \"Thoroughness, carefulness, curiosity, attention to details, being methodical\". Trong video: cảnh insight, mình đặt mình vào vị trí bà nội để thử."
+    },
+    {
+      "id": "fact-010",
+      "claim": "Nhân vật \"mình\" (người kiểm thử trẻ), chị Mai (trưởng nhóm kiểm thử), anh Tú (lập trình viên), ứng dụng đặt đồ ăn, giờ 8:00 và 8:15, năm mục kiểm tra nhanh, năm máy thử của nhóm (đều để cỡ chữ mặc định), góp ý \"Mẹ tôi tìm mãi không thấy nút Đặt hàng… bát cháo\" qua kênh góp ý của ứng dụng, ảnh khách gửi, bà nội của \"mình\" để chữ to hết cỡ, lỗi nút Đặt hàng bị đẩy khỏi màn hình khi chữ to nhất, dòng kiểm tra mới, \"hai hôm sau\" có bản sửa, việc thử lại với chữ to nhất, cuộc gọi nhờ bà nội đặt thử sau khi bản sửa phát hành, và góp ý cảm ơn của khách là tình huống hư cấu để dẫn chuyện.",
+      "sourceUrl": "",
+      "accessedAt": "2026-11-19",
+      "status": "simulation",
+      "confidence": "high",
+      "notes": "Lỗi nút bị khuất khi chữ to là lỗi minh hoạ do kịch bản đặt ra, không gắn với ứng dụng thật nào. Video không nói người lớn tuổi nào cũng chỉnh chữ to, cũng không nói đây là cách duy nhất người kiểm thử nhận góp ý. Việc máy thử của nhóm để cài đặt mặc định là chi tiết truyện, không nói các nhóm kiểm thử thật đều làm vậy. Bà nội được thể hiện là người tự dùng được ứng dụng (tự bấm, tự đặt), không bị chế giễu; bà dùng ứng dụng thật sau khi bản sửa đã phát hành, không dùng bản thử nội bộ. Thứ tự sửa → thử lại → phát hành là một cách làm hợp lý để minh hoạ, không phải quy trình bắt buộc duy nhất."
+    },
+    {
+      "id": "fact-011",
+      "claim": "Khi có bản sửa, người kiểm thử thử lại (kiểm thử xác nhận, confirmation testing) để xác nhận lỗi ban đầu đã được sửa, ví dụ chạy lại đúng các bước từng làm lỗi hiện ra và xem lỗi còn xảy ra không.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.2.3 (đọc qua https://r.jina.ai/https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf, 19/11/2026): \"Confirmation testing confirms that an original defect has been successfully fixed.\"; \"executing all tests that previously have failed due to the defect\"; khi ít thời gian, có thể \"restricted to simply exercising the test steps that should reproduce the failure caused by the defect\". Cùng định nghĩa đã dùng ở it/tester-loi-he-thong-that fact-002. Trong video: cảnh confirm, \"Mình thử lại đúng máy chữ to nhất\". Video không dùng thuật ngữ tiếng Anh."
+    }
+  ]
+}

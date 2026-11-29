@@ -1,0 +1,131 @@
+<template>
+<style>
+
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Regular.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Medium.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Bold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-style:normal;font-display:block;src:url("assets/fonts/JetBrainsMono-Variable.ttf") format("truetype");}
+#root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;font-family:"Be Vietnam Pro";color:#F5EFE4;}
+.f14-ground{position:absolute;inset:0;background:#0F1E33;}
+.f14-zoom{position:absolute;inset:0;}
+.f14-pan{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f14-wall{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f14-fg{position:absolute;inset:0;}
+.f14-screen{position:absolute;left:68px;top:258px;width:944px;height:724px;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#152B47,#0D1B2E);}
+.f14-sbar{position:absolute;left:0;right:0;top:0;height:50px;padding:0 22px;display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:600;color:#B8C4D3;background:rgba(7,13,23,0.6);}
+.f14-hdr{position:absolute;left:26px;right:26px;top:66px;height:60px;display:flex;align-items:center;justify-content:space-between;}
+.f14-hdr b{font-size:32px;font-weight:800;color:#F5EFE4;}
+.f14-pill{font-size:30px;font-weight:800;color:#0F1E33;background:#14B8A6;padding:4px 20px;border-radius:100px;white-space:nowrap;}
+.f14-row{position:absolute;left:0;right:0;display:flex;align-items:center;gap:18px;padding:0 20px;border-bottom:2px solid rgba(245,239,228,0.06);color:#F5EFE4;font-weight:700;white-space:nowrap;}
+.f14-row.hl{background:rgba(242,169,59,0.14);}
+.f14-ok{font-size:26px;font-weight:800;color:#0F1E33;background:#3FB68B;padding:2px 14px;border-radius:100px;}
+.f14-tag{position:absolute;left:60px;right:60px;top:110px;margin:0 auto;width:fit-content;max-width:960px;text-align:center;font-size:44px;line-height:1.22;font-weight:800;padding:14px 34px;border-radius:30px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;box-shadow:0 10px 30px rgba(0,0,0,0.35);}
+.f14-chat{position:absolute;border-radius:24px;background:#1B2E4A;border:3px solid rgba(245,239,228,0.18);padding:18px 24px 22px;box-shadow:0 18px 40px rgba(0,0,0,0.5);}
+.f14-card{position:absolute;border-radius:20px;background:#1B2E4A;border:3px solid #14B8A6;padding:18px 24px;}
+.f14-cur{position:absolute;left:0;top:0;width:44px;height:58px;}
+.f14-sticker{position:absolute;padding:14px 30px;border-radius:16px;font-size:40px;font-weight:800;box-shadow:0 14px 30px rgba(0,0,0,0.45);white-space:nowrap;}
+
+
+</style>
+<div id="root" data-composition-id="14-takeaway" data-width="1080" data-height="1920" data-duration="5.2">
+  <div id="f14-ground" class="f14-ground clip" data-start="0" data-duration="5.2" data-track-index="0"></div>
+<div id="f14-zoom" class="f14-zoom clip" data-start="0" data-duration="5.2" data-track-index="1">
+    <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#1B2E4A 0%,#0F1E33 75%);"></div>
+    <div style="position:absolute;left:90px;top:1044px;font-size:36px;font-weight:800;color:#14B8A6;">Bài kiểm tra</div>
+    <div id="f14-b0" style="position:absolute;left:95px;top:790px;width:150px;height:150px;"><svg width="150" height="150" viewBox="0 0 40 40"><ellipse cx="20" cy="22" rx="11" ry="13" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><circle cx="20" cy="9" r="5.5" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><path d="M20 12 V35" stroke="#C98620" stroke-width="1.5"/><path d="M9 17 L3 13 M9 24 L2 24 M9 30 L3 35 M31 17 L37 13 M31 24 L38 24 M31 30 L37 35 M17 5 L14 1 M23 5 L26 1" stroke="#C98620" stroke-width="2" stroke-linecap="round"/></svg></div><div id="f14-b1" style="position:absolute;left:265px;top:790px;width:150px;height:150px;"><svg width="150" height="150" viewBox="0 0 40 40"><ellipse cx="20" cy="22" rx="11" ry="13" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><circle cx="20" cy="9" r="5.5" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><path d="M20 12 V35" stroke="#C98620" stroke-width="1.5"/><path d="M9 17 L3 13 M9 24 L2 24 M9 30 L3 35 M31 17 L37 13 M31 24 L38 24 M31 30 L37 35 M17 5 L14 1 M23 5 L26 1" stroke="#C98620" stroke-width="2" stroke-linecap="round"/></svg></div><div id="f14-b2" style="position:absolute;left:425px;top:790px;width:150px;height:150px;"><svg width="150" height="150" viewBox="0 0 40 40"><ellipse cx="20" cy="22" rx="11" ry="13" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><circle cx="20" cy="9" r="5.5" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><path d="M20 12 V35" stroke="#C98620" stroke-width="1.5"/><path d="M9 17 L3 13 M9 24 L2 24 M9 30 L3 35 M31 17 L37 13 M31 24 L38 24 M31 30 L37 35 M17 5 L14 1 M23 5 L26 1" stroke="#C98620" stroke-width="2" stroke-linecap="round"/></svg></div><div id="f14-b3" style="position:absolute;left:785px;top:790px;width:150px;height:150px;"><svg width="150" height="150" viewBox="0 0 40 40"><ellipse cx="20" cy="22" rx="11" ry="13" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><circle cx="20" cy="9" r="5.5" fill="#F2A93B" stroke="#C98620" stroke-width="1.5"/><path d="M20 12 V35" stroke="#C98620" stroke-width="1.5"/><path d="M9 17 L3 13 M9 24 L2 24 M9 30 L3 35 M31 17 L37 13 M31 24 L38 24 M31 30 L37 35 M17 5 L14 1 M23 5 L26 1" stroke="#C98620" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;"><path d="M90 860 Q 90 963 90 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M190 860 Q 190 963 190 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M290 860 Q 290 963 290 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M390 860 Q 390 963 390 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M490 860 Q 490 963 490 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M590 860 Q 590 963 590 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M690 860 Q 690 963 690 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M790 860 Q 790 963 790 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M890 860 Q 890 963 890 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M990 860 Q 990 963 990 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M90 860 L100 860.57 L110 861.13 L120 861.68 L130 862.21 L140 862.73 L150 863.24 L160 863.73 L170 864.21 L180 864.68 L190 865.14 L200 865.58 L210 866.01 L220 866.43 L230 866.83 L240 867.22 L250 867.6 L260 867.97 L270 868.32 L280 868.66 L290 868.99 L300 869.3 L310 869.6 L320 869.89 L330 870.17 L340 870.43 L350 870.68 L360 870.92 L370 871.14 L380 871.36 L390 871.56 L400 871.74 L410 871.92 L420 872.08 L430 872.22 L440 872.36 L450 872.48 L460 872.59 L470 872.69 L480 872.77 L490 872.84 L500 872.9 L510 872.94 L520 872.97 L530 872.99 L540 873 L550 872.99 L560 872.97 L570 872.94 L580 872.9 L590 872.84" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round" /><path d="M690 871.56 L700 871.36 L710 871.14 L720 870.92 L730 870.68 L740 870.43 L750 870.17 L760 869.89 L770 869.6 L780 869.3 L790 868.99 L800 868.66 L810 868.32 L820 867.97 L830 867.6 L840 867.22 L850 866.83 L860 866.43 L870 866.01 L880 865.58 L890 865.14 L900 864.68 L910 864.21 L920 863.73 L930 863.24 L940 862.73 L950 862.21 L960 861.68 L970 861.13 L980 860.57 L990 860" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round" /><path d="M90 945 L100 945.57 L110 946.13 L120 946.68 L130 947.21 L140 947.73 L150 948.24 L160 948.73 L170 949.21 L180 949.68 L190 950.14 L200 950.58 L210 951.01 L220 951.43 L230 951.83 L240 952.22 L250 952.6 L260 952.97 L270 953.32 L280 953.66 L290 953.99 L300 954.3 L310 954.6 L320 954.89 L330 955.17 L340 955.43 L350 955.68 L360 955.92 L370 956.14 L380 956.36 L390 956.56 L400 956.74 L410 956.92 L420 957.08 L430 957.22 L440 957.36 L450 957.48 L460 957.59 L470 957.69 L480 957.77 L490 957.84 L500 957.9 L510 957.94 L520 957.97 L530 957.99 L540 958 L550 957.99 L560 957.97 L570 957.94 L580 957.9 L590 957.84" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round" /><path d="M690 956.56 L700 956.36 L710 956.14 L720 955.92 L730 955.68 L740 955.43 L750 955.17 L760 954.89 L770 954.6 L780 954.3 L790 953.99 L800 953.66 L810 953.32 L820 952.97 L830 952.6 L840 952.22 L850 951.83 L860 951.43 L870 951.01 L880 950.58 L890 950.14 L900 949.68 L910 949.21 L920 948.73 L930 948.24 L940 947.73 L950 947.21 L960 946.68 L970 946.13 L980 945.57 L990 945" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round" /><path d="M90 1030 L100 1030.57 L110 1031.13 L120 1031.68 L130 1032.21 L140 1032.73 L150 1033.24 L160 1033.73 L170 1034.21 L180 1034.68 L190 1035.14 L200 1035.58 L210 1036.01 L220 1036.43 L230 1036.83 L240 1037.22 L250 1037.6 L260 1037.97 L270 1038.32 L280 1038.66 L290 1038.99 L300 1039.3 L310 1039.6 L320 1039.89 L330 1040.17 L340 1040.43 L350 1040.68 L360 1040.92 L370 1041.14 L380 1041.36 L390 1041.56 L400 1041.74 L410 1041.92 L420 1042.08 L430 1042.22 L440 1042.36 L450 1042.48 L460 1042.59 L470 1042.69 L480 1042.77 L490 1042.84 L500 1042.9 L510 1042.94 L520 1042.97 L530 1042.99 L540 1043 L550 1042.99 L560 1042.97 L570 1042.94 L580 1042.9 L590 1042.84" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round" /><path d="M690 1041.56 L700 1041.36 L710 1041.14 L720 1040.92 L730 1040.68 L740 1040.43 L750 1040.17 L760 1039.89 L770 1039.6 L780 1039.3 L790 1038.99 L800 1038.66 L810 1038.32 L820 1037.97 L830 1037.6 L840 1037.22 L850 1036.83 L860 1036.43 L870 1036.01 L880 1035.58 L890 1035.14 L900 1034.68 L910 1034.21 L920 1033.73 L930 1033.24 L940 1032.73 L950 1032.21 L960 1031.68 L970 1031.13 L980 1030.57 L990 1030" stroke="#14B8A6" stroke-width="8" fill="none" stroke-linecap="round" />
+      <rect id="f14-glow" x="576" y="925" width="128" height="125" rx="16" fill="#14B8A6" opacity="0"/>
+      <path id="f14-new" d="M586 957.36 L 694 957.36 M586 872.36 L 694 872.36" stroke="#5EEAD4" stroke-width="16" fill="none" stroke-linecap="round" opacity="0"/></svg>
+    <div id="f14-newl" style="position:absolute;left:450px;top:1040px;padding:8px 20px;border-radius:100px;background:#14B8A6;color:#0F1E33;font-size:32px;font-weight:800;white-space:nowrap;opacity:0;">+ dữ liệu có biểu tượng</div>
+    <div id="f14-chili" style="position:absolute;left:575px;top:760px;width:130px;height:130px;"><svg width="130" height="130" viewBox="0 0 40 40" style="flex:none;display:inline-block;vertical-align:middle;"><path d="M31 9 C 35 16 31 27 21 33 C 15 36.5 8 37 4.5 34.5 C 10 33 16 29 20.5 23 C 24.5 17.5 26 12.5 26.5 9 Z" fill="#E5534B" stroke="#B83A33" stroke-width="1.5" stroke-linejoin="round"/><path d="M27 13 C 27 17 25 21 22 24" stroke="#FF8A80" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M24.5 10 Q 28.5 5.5 33 9.5 Q 29 8.5 24.5 10 Z" fill="#3FB68B" stroke="#2C8C68" stroke-width="1.2"/><path d="M29 7.5 C 29.5 4.5 31.5 3 34 3.2" stroke="#2C8C68" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+    <div id="f14-chili2" style="position:absolute;left:575px;top:760px;width:130px;height:130px;opacity:0;"><svg width="130" height="130" viewBox="0 0 40 40" style="flex:none;display:inline-block;vertical-align:middle;"><path d="M31 9 C 35 16 31 27 21 33 C 15 36.5 8 37 4.5 34.5 C 10 33 16 29 20.5 23 C 24.5 17.5 26 12.5 26.5 9 Z" fill="#E5534B" stroke="#B83A33" stroke-width="1.5" stroke-linejoin="round"/><path d="M27 13 C 27 17 25 21 22 24" stroke="#FF8A80" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M24.5 10 Q 28.5 5.5 33 9.5 Q 29 8.5 24.5 10 Z" fill="#3FB68B" stroke="#2C8C68" stroke-width="1.2"/><path d="M29 7.5 C 29.5 4.5 31.5 3 34 3.2" stroke="#2C8C68" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+    <div id="f14-c0" style="position:absolute;width:190px;height:270px;border-radius:30px;background:#070D17;border:3px solid rgba(245,239,228,0.2);padding:12px;left:122px;top:1250px;"><div style="width:100%;height:100%;border-radius:18px;background:#F5EFE4;display:flex;align-items:center;justify-content:center;"><svg width="80" height="80" viewBox="0 0 24 24" style="flex:none;display:inline-block;vertical-align:middle;"><circle cx="12" cy="12" r="11" fill="#3FB68B"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#0F1E33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div id="f14-c1" style="position:absolute;width:190px;height:270px;border-radius:30px;background:#070D17;border:3px solid rgba(245,239,228,0.2);padding:12px;left:337px;top:1250px;"><div style="width:100%;height:100%;border-radius:18px;background:#F5EFE4;display:flex;align-items:center;justify-content:center;"><svg width="80" height="80" viewBox="0 0 24 24" style="flex:none;display:inline-block;vertical-align:middle;"><circle cx="12" cy="12" r="11" fill="#3FB68B"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#0F1E33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div id="f14-c2" style="position:absolute;width:190px;height:270px;border-radius:30px;background:#070D17;border:3px solid rgba(245,239,228,0.2);padding:12px;left:552px;top:1250px;"><div style="width:100%;height:100%;border-radius:18px;background:#F5EFE4;display:flex;align-items:center;justify-content:center;"><svg width="80" height="80" viewBox="0 0 24 24" style="flex:none;display:inline-block;vertical-align:middle;"><circle cx="12" cy="12" r="11" fill="#3FB68B"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#0F1E33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div id="f14-c3" style="position:absolute;width:190px;height:270px;border-radius:30px;background:#070D17;border:3px solid rgba(245,239,228,0.2);padding:12px;left:767px;top:1250px;"><div style="width:100%;height:100%;border-radius:18px;background:#F5EFE4;display:flex;align-items:center;justify-content:center;"><svg width="80" height="80" viewBox="0 0 24 24" style="flex:none;display:inline-block;vertical-align:middle;"><circle cx="12" cy="12" r="11" fill="#3FB68B"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#0F1E33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+    <div id="f14-cx" style="position:absolute;width:190px;height:270px;border-radius:30px;background:#070D17;border:3px solid #E5534B;padding:12px;left:552px;top:1250px;opacity:0;"><div style="width:100%;height:100%;border-radius:18px;background:#FFF3F1;display:flex;align-items:center;justify-content:center;"><svg width="80" height="80" viewBox="0 0 24 24" style="flex:none;display:inline-block;vertical-align:middle;"><circle cx="12" cy="12" r="11" fill="#E5534B"/><path d="M8 8l8 8M16 8l-8 8" stroke="#F5EFE4" stroke-width="2.6" stroke-linecap="round"/></svg></div></div>
+    <div style="position:absolute;left:0;right:0;top:1536px;text-align:center;font-size:40px;font-weight:800;color:#B8C4D3;">Khách thật</div></div>
+  <div id="f14-ov" class="f14-fg clip" data-layout-allow-overlap data-start="0" data-duration="5.2" data-track-index="3"><div id="f14-alarm" style="position:absolute;inset:0;box-shadow:inset 0 0 120px 40px rgba(229,83,75,0.8);opacity:0;"></div><div id="f14-tag" class="f14-tag" style="opacity:0;top:150px;font-size:54px;padding:20px 40px;max-width:960px;opacity:1;">Đánh dấu “đạt” chưa có nghĩa<br> là hết lỗi</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function () {
+  const P = "f14-";
+  const $ = (s) => document.getElementById(P + s);
+  const tl = gsap.timeline({ paused: true });
+  const D = 5.2;
+  const PAR = 0.55;
+  const PH = {"s":0.78,"tx":119,"ty":133};
+  const has = (s) => !!$(s);
+  gsap.set($("zoom"), { scale: 1, transformOrigin: "540px 900px" });
+  if (has("pan")) { gsap.set($("pan"), { x: 0 }); gsap.set($("wall"), { x: 0 }); }
+  if (has("fg") && false) gsap.set($("fg"), { y: 0 });
+  // helpers (channel motion language: assets/style.json motion)
+  const pan = (to, at, dur = 1.2) => {
+    tl.to($("pan"), { x: -to, duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("wall"), { x: to * (1 - PAR), duration: dur, ease: "sine.inOut" }, at);
+  };
+  const hands = (to, at, dur = 0.6) => tl.to($("fg"), { y: to * 900, duration: dur, ease: to ? "power2.in" : "power3.out" }, at);
+  const zoom = (sc, at, dur = 1.2, ease = "sine.inOut") => tl.to($("zoom"), { scale: sc, duration: dur, ease }, at);
+  const typing = (at, dur) => { for (let k = 0, t = at; t < at + dur; k++, t += 0.12) { const h = $(k % 2 ? "hand-l" : "hand-r"); if (h) { tl.to(h, { y: -16, rotation: k % 2 ? 2 : -2, svgOrigin: k % 2 ? "330 1600" : "750 1600", duration: 0.05 }, t); tl.to(h, { y: 0, rotation: 0, svgOrigin: k % 2 ? "330 1600" : "750 1600", duration: 0.06 }, t + 0.06); } const key = $("key-" + (1 + (k * 3) % 3) + "-" + ((k * 5 + 3) % 14)); if (key) { tl.to(key, { fill: "#14B8A6", duration: 0.03 }, t); tl.to(key, { fill: "#2E4566", duration: 0.08 }, t + 0.08); } } };
+  const breathe = (from = 0, to = D) => { if (has("hand-l")) { const n = Math.max(1, Math.floor((to - from) / 1.5) - 1); tl.to($("hand-l"), { y: -3, duration: 1.5, ease: "sine.inOut", yoyo: true, repeat: n }, from); } };
+  const pop = (el, at, from = 0.7) => tl.fromTo(el, { opacity: 0, scale: from }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, at);
+  const fadeIn = (el, at, dur = 0.4) => tl.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: dur, ease: "power3.out" }, at);
+  const show = (el, at, dur = 0.2) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: dur, ease: "power3.out" }, at);
+  const hide = (el, at, dur = 0.2) => tl.to(el, { opacity: 0, duration: dur, ease: "power2.in" }, at);
+  const txt = (el, at, t) => tl.set(el, { textContent: t === "" ? "​" : t }, at); // never an empty string: GSAP will not revert to "" when seeking back
+  const curTo = (x, y, at, dur = 0.4) => tl.to($("cur"), { x, y, duration: dur, ease: "power2.inOut" }, at);
+  const click = (at) => { tl.to($("cur"), { scale: 0.85, duration: 0.06, transformOrigin: "0 0" }, at); tl.to($("cur"), { scale: 1, duration: 0.1 }, at + 0.06); };
+  const flash = (at, peak = 0.9, dur = 0.6) => { tl.fromTo($("alarm"), { opacity: 0 }, { opacity: peak, duration: 0.1, ease: "power2.out" }, at); tl.to($("alarm"), { opacity: 0, duration: dur, ease: "power2.in" }, at + 0.1); };
+  // phone hand: fingertip to local screen point (lx, ly)
+  const fx = (lx) => PH.tx + PH.s * (196 + lx), fy = (ly) => PH.ty + PH.s * (176 + ly);
+  const fingerTo = (lx, ly, at, dur = 0.22) => tl.to($("rh"), { x: fx(lx), y: fy(ly), duration: dur, ease: "power2.inOut" }, at);
+  const handIn = (lx, ly, at, dur = 0.5) => tl.fromTo($("rh"), { opacity: 1, x: fx(lx) + 120, y: fy(ly) + 1500 }, { opacity: 1, x: fx(lx), y: fy(ly), duration: dur, ease: "power3.out" }, at);
+  const handAt = (lx, ly, at) => tl.set($("rh"), { opacity: 1, x: fx(lx), y: fy(ly) }, at);
+  const handOut = (at, dur = 0.45) => tl.to($("rh"), { y: "+=1200", x: "+=120", duration: dur, ease: "power2.in" }, at);
+  const press = (lx, ly, at, ripple = true) => { tl.to($("rh"), { y: fy(ly) + 9, duration: 0.06, ease: "power1.out" }, at); tl.to($("rh"), { y: fy(ly), duration: 0.09, ease: "power1.in" }, at + 0.06); if (ripple) { tl.set($("ripple"), { left: lx, top: ly }, at); tl.fromTo($("ripple"), { opacity: 0.9, scale: 0.4 }, { opacity: 0, scale: 1.4, duration: 0.35, ease: "power2.out" }, at); } };
+  const tap = (lx, ly, at, ripple = true) => { fingerTo(lx, ly, at - 0.22); press(lx, ly, at, ripple); };
+  const KEYS = ["qwertyuiop","asdfghjkl","zxcvbnm"];
+  const keyPos = (ch) => { for (let r = 0; r < 3; r++) { const i = KEYS[r].indexOf(ch); if (i >= 0) return { x: 44 + r * 30 + i * 66, y: 1000 + 60 + r * 86 }; } return { x: 344, y: 1000 + 318 }; };
+  // type str into field id ("note" | "addr") from at, per character, finger hopping across keys
+  const type = (id, str, at, step = 0.085, from = "") => {
+    tl.set($(id + "-ph"), { opacity: 0 }, at);
+    let k = 0;
+    for (const ch of str) {
+      const t = at + k * step; k++;
+      const p = keyPos(ch.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace("đ", "d"));
+      // hop → down → up, back to back, never overlapping the next key's hop
+      tl.to($("rh"), { x: fx(p.x), y: fy(p.y), duration: step * 0.45, ease: "power2.inOut" }, t - step * 0.5);
+      tl.to($("rh"), { y: fy(p.y) + 7, duration: step * 0.22, ease: "power1.out" }, t - step * 0.05);
+      tl.to($("rh"), { y: fy(p.y), duration: step * 0.22, ease: "power1.in" }, t + step * 0.17);
+      txt($(id + "-t"), t + 0.02, from + str.slice(0, k));
+    }
+    return at + k * step;
+  };
+  const caret = (id, from, to) => { for (let t = from, k = 0; t < to; t += 0.4, k++) tl.set($(id + "-c"), { opacity: k % 2 ? 0 : 1 }, t); tl.set($(id + "-c"), { opacity: 0 }, to); };
+
+  tl.to($("b0"), { y: -14, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.1);
+  tl.fromTo($("b1"), { y: -1120, rotation: 24 }, { y: 0, rotation: 0, duration: 0.63, ease: "power2.in" }, 0.12); tl.to($("b1"), { y: -22, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, 0.75);
+  tl.fromTo($("b2"), { y: -1240, rotation: -24 }, { y: 0, rotation: 0, duration: 0.71, ease: "power2.in" }, 0.24); tl.to($("b2"), { y: -22, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1 }, 0.95);
+  tl.to($("b3"), { y: -14, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.4);
+  tl.fromTo($("chili"), { y: -1860, rotation: -20 }, { y: 0, rotation: 0, duration: 0.55, ease: "power2.in" }, 0.9);
+  tl.to($("chili"), { y: 550, rotation: 50, duration: 0.35, ease: "power1.in" }, 1.45);
+  tl.to($("chili"), { opacity: 0, duration: 0.08 }, 1.8);
+  tl.set($("c2"), { opacity: 0 }, 1.8); tl.set($("cx"), { opacity: 1 }, 1.8);
+  tl.fromTo($("cx"), { x: -10 }, { x: 10, duration: 0.05, repeat: 5, yoyo: true, ease: "none" }, 1.8); tl.set($("cx"), { x: 0 }, 2.1);
+  flash(1.8, 0.55, 0.5);
+  zoom(1.06, 1.45, 1.2, "sine.inOut");
+  tl.fromTo($("new"), { opacity: 1, strokeDasharray: 420, strokeDashoffset: 420 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut" }, 2.8);
+  tl.fromTo($("glow"), { opacity: 0 }, { opacity: 0.35, duration: 0.2, yoyo: true, repeat: 1 }, 3.2);
+  tl.to($("cx"), { opacity: 0, duration: 0.3 }, 3); tl.set($("c2"), { opacity: 1 }, 3);
+  tl.fromTo($("chili2"), { opacity: 1, y: -1860, rotation: 20 }, { y: 0, rotation: 0, duration: 0.55, ease: "power2.in" }, 3.25);
+  tl.to($("chili2"), { y: -26, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1 }, 3.8);
+  pop($("newl"), 3.1, 0.8);
+  tl.to($("c0"), { y: -16, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1 }, 4.1);
+  tl.to($("c1"), { y: -16, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1 }, 4.17);
+  tl.to($("c2"), { y: -16, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1 }, 4.24);
+  tl.to($("c3"), { y: -16, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1 }, 4.31);
+  tl.to({}, { duration: D }, 0);
+  window.__timelines["14-takeaway"] = tl;
+})();
+</script>
+</template>

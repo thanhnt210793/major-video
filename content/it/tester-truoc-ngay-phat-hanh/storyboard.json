@@ -1,0 +1,455 @@
+{
+  "title": "POV: Kiểm thử phần mềm — Trước ngày phát hành, gõ \"ổn\" hay nói \"khoan đã\"?",
+  "status": "approved",
+  "language": "vi-VN",
+  "durationSeconds": 75.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "learningObjective": "Thấy người kiểm thử làm gì trước ngày phát hành: kiểm tra lại phần cũ lẫn phần mới, và khi thấy lỗi vào phút chót thì nói rõ rủi ro (ai bị ảnh hưởng, có hay xảy ra không, nặng cỡ nào) để nhóm quyết định khi đã nắm rõ, chứ không im lặng cho êm hay một mình chặn cả bản cập nhật.",
+  "closingQuestion": "Nếu là bạn, bạn gõ “ổn ạ”… hay gõ “khoan đã”?",
+  "format": "POV người kiểm thử trẻ tại văn phòng, tập \"Trước ngày phát hành\" trong loạt năm video \"một ngày của người kiểm thử\". Dùng lại bối cảnh bàn làm việc, chị Mai (trưởng nhóm kiểm thử), anh Quân (trưởng nhóm lập trình) và anh Tú (lập trình viên) của các video IT trước. Ứng dụng đặt đồ ăn chung chung, không tên thật. Giọng ấm, căng nhẹ ở giữa, có chút hài (\"bỏ kèo\"). Mọi việc xong trước giờ về, không tăng ca. Bản 75–90 s có cú ngoặt thứ hai ở giữa (khoảng 32.6–52.0 s): anh Quân gọi họp nhanh, cả bàn cân hai đường đều dở, rồi anh Tú mở ra đường thứ ba.",
+  "hook": {
+    "pattern": "wrong-move",
+    "promise": "Mình sắp gõ \"ổn\" cho bản phát hành sáng mai dù vừa thấy một lỗi — mình có gửi không, lỗi đó là gì, và cả nhóm sẽ làm gì?",
+    "payoffSceneId": "decide",
+    "alternatives": [
+      "relatable: Bỏ kèo trà sữa rồi… mà vẫn bị trừ tiền?",
+      "countdown: Một trăm mười tám ô xanh… còn một ô đỏ."
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 3,
+      "visual": "Khung đầu tiên (0,0 s): màn hình máy tính mở khung chat nhóm; tin nhắn mới nhất của anh Quân (nhãn \"Anh Quân · trưởng nhóm lập trình\"): \"Bản cuối ổn chưa em? 9:00 sáng mai lên nhé!\"; ô soạn tin của mình đã gõ sẵn \"Ổn ạ\", con trỏ nhấp nháy, nút Gửi sáng; nhãn \"16:30\" ở góc trên; hai tay POV đặt trên bàn phím, ngón phải lơ lửng trên phím Enter. Chữ \"Nhưng mình vừa thấy một lỗi…\" là phần nổi nhất, có sẵn từ 0,0 s. 0,3–0,9 s: máy quay đẩy nhẹ vào ô soạn tin \"Ổn ạ\" (chuyển động duy nhất).",
+      "narration": "Chỉ cần gõ hai chữ “ổn ạ”… là sáng mai phát hành.",
+      "ttsNarration": "Chỉ cần gõ hai chữ, ổn ạ… là sáng mai phát hành.",
+      "onScreenText": "Nhưng mình vừa thấy một lỗi trừ tiền…",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "heartbeat"
+      ],
+      "sound": "Một tiếng tim \"thụp\" trầm đúng lúc máy quay đẩy vào chữ \"Ổn ạ\"; nền văn phòng yên, không nhạc dạo đầu.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "chieu-nay",
+      "start": 3,
+      "duration": 4.4,
+      "visual": "Nhãn giờ quay ngược từ \"16:30\" về \"15:00\". Màn hình hiện danh sách kiểm tra trước phát hành: khối \"Phần cũ\" với các ô lần lượt chuyển xanh, bộ đếm chạy tới \"118/118 đạt\"; bên dưới khối \"Mới: Chia tiền nhóm\" còn trống, có biểu tượng ly trà sữa nhỏ.",
+      "narration": "Phần cũ kiểm tra lại: xanh hết. Còn tính năng mới: rủ bạn đặt trà sữa, chia tiền.",
+      "onScreenText": "Kiểm thử (tester) · Phần cũ: 118/118 đạt",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "mouse-click",
+        "soft-pop"
+      ],
+      "sound": "Tiếng chuột \"cạch cạch\" đều theo từng ô chuyển xanh; một tiếng \"póc\" nhẹ khi khối \"Chia tiền nhóm\" hiện ra.",
+      "factIds": [
+        "fact-001",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "bug",
+      "start": 7.4,
+      "duration": 5.3,
+      "visual": "Cầm điện thoại thử (nhãn nhỏ góc màn hình \"Bản thử · tiền thử\"). Nhóm \"Trà sữa\" có bốn hình đại diện, mỗi người \"25.000đ\". Một hình đại diện mờ đi với dòng \"Lan đã rời nhóm\"; ngay sau đó màn hình của Lan hiện dòng đỏ \"Đã trừ 25.000đ\". Máy quay đẩy nhẹ vào dòng đỏ.",
+      "narration": "Bốn bạn, mỗi người 25 nghìn. Một bạn bỏ kèo phút chót… mà vẫn bị trừ tiền!",
+      "ttsNarration": "Bốn bạn, mỗi người hai mươi lăm nghìn. Một bạn bỏ kèo phút chót… mà vẫn bị trừ tiền!",
+      "onScreenText": "Đã rời nhóm · vẫn bị trừ 25.000đ",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "phone-tap",
+        "error-beep"
+      ],
+      "sound": "Tiếng chạm màn hình nhẹ; tiếng \"bíp\" báo lỗi ngắn đúng lúc dòng \"Đã trừ 25.000đ\" hiện ra.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "hesitate",
+      "start": 12.7,
+      "duration": 5,
+      "visual": "Nhãn giờ trở lại \"16:30\". Khung chat nhóm hiện liên tục các tin vui: \"Xanh hết rồi!\", \"Mai lên thôi!\" kèm hình pháo giấy vẽ tay. Ô soạn tin: mình gõ \"Ổn ạ\", ngón tay dừng trên Enter… rồi bấm xoá từng chữ. Bên cạnh, hình chị Mai ở bàn bên liếc nhẹ sang (chỉ thấy một phần, mờ).",
+      "narration": "Mình gõ “ổn ạ”… rồi xoá. Lỗi hiếm thôi mà? Nói ra, cả nhóm lại phải chờ.",
+      "ttsNarration": "Mình gõ ổn ạ… rồi xoá. Lỗi hiếm thôi mà? Nói ra, cả nhóm lại phải chờ.",
+      "onScreenText": "Nói… hay im?",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "characters/coworker-mai.svg"
+      ],
+      "sfx": [
+        "notification",
+        "keyboard-typing",
+        "heartbeat"
+      ],
+      "sound": "Tiếng tin nhắn \"ting ting\" vui tai dồn dập; tiếng gõ phím, rồi tiếng xoá \"tách, tách\" chậm; dưới giọng là tiếng tim đập nhỏ, đều.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "speak-up",
+      "start": 17.7,
+      "duration": 5,
+      "visual": "Hai tay rời bàn phím, kéo một tờ giấy ghi chú lại gần. Ba dòng viết tay hiện lần lượt, mỗi dòng một câu trả lời: \"Ai bị? Người rời nhóm phút chót\", \"Hay gặp không? Ít người rời phút chót — nhưng ai rời cũng bị (5/5)\", \"Nặng cỡ nào? Mất tiền thật\". Dòng cuối được gạch chân màu cam.",
+      "narration": "Nhưng nếu im, khách thật sẽ mất tiền. Mình ghi rõ: ai bị, hay gặp không, nặng cỡ nào.",
+      "onScreenText": "Ai bị? Hay gặp không? Nặng cỡ nào?",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "pencil-scribble"
+      ],
+      "sound": "Tiếng tim đập lắng xuống; tiếng bút viết \"sột soạt\" theo từng dòng; nhịp chậm, tập trung.",
+      "factIds": [
+        "fact-002",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "send",
+      "start": 22.7,
+      "duration": 4.6,
+      "visual": "Quay lại khung chat: tin nhắn của mình hiện thành một thẻ gọn: \"Lỗi: rời nhóm phút chót vẫn bị trừ tiền · Ít gặp · Khách sẽ mất tiền thật · Thử 5 lần, lỗi cả 5\". Ngón tay bấm Enter. Các tin vui ngừng hẳn; dòng \"Anh Quân đang soạn tin…\" hiện ra.",
+      "narration": "Mình gửi: “Rời nhóm phút chót vẫn bị trừ tiền. Ít gặp, nhưng mất tiền thật.”",
+      "ttsNarration": "Mình gửi. Rời nhóm phút chót vẫn bị trừ tiền. Ít gặp, nhưng mất tiền thật.",
+      "onScreenText": "Đã gửi… cả nhóm im bặt",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "message-send"
+      ],
+      "sound": "Tiếng Enter \"cạch\" rõ, tiếng \"vút\" gửi tin; rồi im bặt, chỉ còn tiếng đồng hồ tích tắc nhỏ khi dòng \"đang soạn tin…\" nhấp nháy.",
+      "factIds": [
+        "fact-002",
+        "fact-003",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "wait",
+      "start": 27.3,
+      "duration": 5.7,
+      "visual": "Nhãn giờ \"16:34\". Khung chat đứng yên, không còn tin vui nào. Dòng \"Anh Quân đang soạn tin…\" nhấp nháy, tắt, rồi lại hiện. Hai tay POV rời bàn phím, đặt hờ trên bàn. Cuối cảnh, tin của anh Quân bật lên: \"Họp nhanh 5 phút nhé.\" Máy quay đẩy nhẹ vào tin này.",
+      "narration": "Một phút… hai phút… Rồi anh Quân nhắn: “Họp nhanh năm phút nhé.”",
+      "ttsNarration": "Một phút… hai phút… Rồi anh Quân nhắn. Họp nhanh năm phút nhé.",
+      "onScreenText": "Mình làm hỏng ngày vui rồi sao?",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "clock-tick",
+        "notification",
+        "tension-hit"
+      ],
+      "sound": "Gần như im lặng, chỉ còn tiếng đồng hồ tích tắc chậm; một tiếng \"ting\" duy nhất khi tin \"Họp nhanh 5 phút nhé\" hiện ra, kèm một nhịp trầm ngắn. Giọng người kể vào trễ khoảng 0,8 giây, sau vài tiếng tích tắc, để có khoảng lặng thật.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "weigh",
+      "start": 33,
+      "duration": 6,
+      "visual": "Bàn họp nhỏ cạnh chỗ ngồi: anh Quân (nhãn \"Anh Quân · trưởng nhóm lập trình\"), chị Mai, anh Tú cùng nhìn tấm bảng. Hai thẻ lần lượt hiện trên bảng, mỗi thẻ kèm cái giá viết tay bên dưới: \"Hoãn cả bản cập nhật\" → \"Phần đã xong cũng phải chờ\"; \"Cứ lên, kèm lỗi\" → \"Người rời nhóm vẫn bị trừ tiền\". Cuối cảnh, mọi người cùng im, ánh nhìn đổ về hai thẻ.",
+      "narration": "Sửa phải mất hai ngày. Hoãn cả bản cập nhật thì phần đã xong cũng phải chờ. Cứ lên thì khách có thể mất tiền.",
+      "onScreenText": "Đường nào cũng phải đánh đổi",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "characters/coworker-mai.svg",
+        "characters/lead-quan.svg (mới, cần vẽ)",
+        "characters/dev-tu.svg (mới, cần vẽ)"
+      ],
+      "sfx": [
+        "soft-pop",
+        "tension-drone"
+      ],
+      "sound": "Mỗi thẻ hiện kèm một tiếng \"póc\" nhẹ; dưới giọng là một nốt trầm kéo dài, nhỏ, tắt hẳn khi cả bàn im lặng.",
+      "factIds": [
+        "fact-004",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "tu",
+      "start": 39,
+      "duration": 5,
+      "visual": "Anh Tú (nhãn \"Anh Tú · lập trình viên\") xoay máy tính xách tay về phía mọi người: trang quản lý có dòng \"Chia tiền nhóm\" và một công tắc đang ở \"Bật\". Thẻ thứ ba trượt vào cạnh hai thẻ cũ: \"Lên đúng giờ, tắt riêng Chia tiền nhóm\". Thẻ này sáng lên, hai thẻ kia mờ đi.",
+      "narration": "“Còn đường thứ ba: phần chia tiền anh có làm sẵn công tắc. Tắt riêng nó, các phần khác vẫn lên.”",
+      "ttsNarration": "Còn đường thứ ba. Phần chia tiền anh có làm sẵn công tắc. Tắt riêng nó, các phần khác vẫn lên.",
+      "onScreenText": "Công tắc làm sẵn: tắt riêng một phần, khỏi sửa code",
+      "voice": "Quốc Tuấn",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "characters/dev-tu.svg (mới, cần vẽ)",
+        "characters/lead-quan.svg (mới, cần vẽ)",
+        "characters/coworker-mai.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "soft-pop"
+      ],
+      "sound": "Giọng anh Tú (giọng nam, khác người kể và anh Quân) thoải mái, hơi hào hứng; tiếng \"vút\" khi thẻ thứ ba trượt vào, nốt trầm của cảnh trước tan hẳn.",
+      "factIds": [
+        "fact-004",
+        "fact-005",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "decide",
+      "start": 44,
+      "duration": 4.6,
+      "visual": "Vẫn ở bàn họp: anh Quân quay sang mình, gật đầu. Thẻ thứ ba \"Lên đúng giờ, tắt riêng Chia tiền nhóm\" được đánh dấu tick; anh Tú gạt công tắc cạnh \"Chia tiền nhóm\" sang \"Tắt\".",
+      "narration": "“Cảm ơn em báo rõ. Sáng mai cứ lên, tạm tắt phần chia tiền nhé.”",
+      "ttsNarration": "Cảm ơn em báo rõ. Sáng mai cứ lên, tạm tắt phần chia tiền nhé.",
+      "onScreenText": "Chốt: 9:00 lên đúng giờ · Chia tiền nhóm: Tắt",
+      "voice": "Thái Sơn",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "characters/lead-quan.svg (mới, cần vẽ)",
+        "characters/dev-tu.svg (mới, cần vẽ)",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "switch-click"
+      ],
+      "sound": "Giọng anh Quân (giọng nam, khác người kể) bình tĩnh, rõ ràng; tiếng \"tách\" của công tắc đúng lúc gạt sang \"Tắt\".",
+      "factIds": [
+        "fact-003",
+        "fact-004",
+        "fact-005",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "mai",
+      "start": 48.6,
+      "duration": 5.5,
+      "visual": "Xoay ghế về bàn mình: chị Mai (nhãn \"Chị Mai · trưởng nhóm kiểm thử\") quay sang, cười, chỉ nhẹ vào ô soạn tin lúc nãy. Khi chị nói \"bật đèn\", một bóng đèn vẽ tay bật sáng phía trên bàn, ánh sáng ấm lan ra cả nhóm.",
+      "narration": "“Chị thấy em gõ rồi xoá đấy. Ở nhóm mình, kiểm thử không chặn cửa, mà bật đèn cho cả nhóm cùng thấy.”",
+      "ttsNarration": "Chị thấy em gõ rồi xoá đấy. Ở nhóm mình, kiểm thử không chặn cửa, mà bật đèn cho cả nhóm cùng thấy.",
+      "onScreenText": "Chị Mai: “Bật đèn cho cả nhóm thấy”",
+      "voice": "Trúc Ly",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "characters/coworker-mai.svg",
+        "icons/idea-bulb.svg"
+      ],
+      "sfx": [
+        "chair-swivel",
+        "soft-pop"
+      ],
+      "sound": "Tiếng ghế xoay nhẹ; giọng chị Mai (giọng nữ) ấm, hơi trêu; tiếng \"póc\" nhẹ khi bóng đèn bật sáng.",
+      "factIds": [
+        "fact-003",
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "next-day",
+      "start": 54.1,
+      "duration": 4,
+      "visual": "Nhãn \"9:00 · sáng hôm sau\". Điện thoại thử hiện thông báo \"Đã cập nhật\"; mình mở thử nhanh: các mục cũ hiện lần lượt với dấu tick; nút \"Chia tiền nhóm\" xám đi với nhãn \"Sắp có\" và hình ly trà sữa vẽ tay vẫy tay chào.",
+      "narration": "Sáng hôm sau, lên đúng giờ. Chia tiền nhóm… xin “bỏ kèo” vài hôm.",
+      "ttsNarration": "Sáng hôm sau, lên đúng giờ. Chia tiền nhóm… xin bỏ kèo vài hôm.",
+      "onScreenText": "Mở thử: phần cũ chạy ổn · Chia tiền: “Sắp có”",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "success-chime",
+        "comedic-sting"
+      ],
+      "sound": "Tiếng \"ting\" trong trẻo khi hiện \"Đã cập nhật\"; đoạn nhạc ngắn \"tèn ten\" vui vẻ đúng chữ \"bỏ kèo\".",
+      "factIds": [
+        "fact-005",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "confirm",
+      "start": 58.1,
+      "duration": 7.2,
+      "visual": "Nhãn \"Vài hôm sau\". Điện thoại thử (nhãn \"Bản thử · tiền thử\") mở lại đúng nhóm \"Trà sữa\" bốn người; hình đại diện của Lan mờ đi với dòng \"Lan đã rời nhóm\"; lần này hiện dòng xanh \"Không trừ tiền\".Rồi màn hình chuyển sang trang quản lý: công tắc \"Chia tiền nhóm\" gạt từ \"Tắt\" sang \"Bật\"; ly trà sữa vẽ tay nhảy lên vui vẻ. Công tắc \"Chia tiền nhóm\" được gạt sang Bật trên máy tính của anh Tú, không phải trên điện thoại thử của mình; dòng nhỏ \"Phần cũ: 118/118 đạt\" chỉ hiện mờ ở góc.",
+      "narration": "Vài hôm sau, bản sửa được đưa lên. Mình thử lại đúng cảnh Lan rời nhóm… không bị trừ nữa. Lúc đó nhóm mới bật công tắc.",
+      "onScreenText": "Thử lại 5/5: không bị trừ · Chia tiền nhóm: Bật",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "phone-tap",
+        "success-chime",
+        "switch-click"
+      ],
+      "sound": "Tiếng chạm màn hình nhẹ; tiếng \"ting\" trong trẻo khi hiện dòng xanh \"Không trừ tiền\"; tiếng \"tách\" của công tắc đúng lúc gạt sang \"Bật\".",
+      "factIds": [
+        "fact-008",
+        "fact-001",
+        "fact-009",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "start": 65.3,
+      "duration": 6.2,
+      "visual": "Ba thẻ trượt vào thành một hàng, nối bằng mũi tên cong: \"Tìm lỗi\" → \"Nói rõ rủi ro\" → \"Nhóm quyết khi đã rõ\". Bóng đèn của cảnh trước nằm trên thẻ giữa, vẫn sáng.",
+      "narration": "Trước ngày phát hành, người kiểm thử không chỉ tìm lỗi. Mình nói rõ rủi ro, để nhóm quyết định khi đã nắm rõ.",
+      "onScreenText": "Tìm lỗi → nói rõ rủi ro → nhóm quyết khi đã rõ",
+      "assets": [
+        "icons/arrow-curved.svg",
+        "icons/idea-bulb.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh; mỗi thẻ hiện kèm một tiếng \"póc\" rất nhẹ.",
+      "factIds": [
+        "fact-002",
+        "fact-003",
+        "fact-004"
+      ]
+    },
+    {
+      "id": "question",
+      "start": 71.5,
+      "duration": 3.9,
+      "visual": "Quay lại khung chat lúc 16:30, ô soạn tin trống, con trỏ nhấp nháy; thẻ câu hỏi hiện giữa màn hình với hai nút vẽ: \"Ổn ạ\" và \"Khoan đã\".",
+      "narration": "Nếu là bạn, bạn gõ “ổn ạ”… hay gõ “khoan đã”?",
+      "ttsNarration": "Nếu là bạn, bạn gõ ổn ạ… hay gõ khoan đã?",
+      "onScreenText": "Bạn chọn nút nào? Bình luận nhé!",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh, chỉ một tiếng \"póc\" nhẹ khi thẻ câu hỏi hiện ra.",
+      "factIds": []
+    }
+  ],
+  "research": [
+    {
+      "id": "fact-001",
+      "claim": "Kiểm thử hồi quy (regression testing) là kiểm tra lại sau mỗi thay đổi phần mềm (kể cả sau khi sửa lỗi) để xác nhận thay đổi đó không gây ra vấn đề, kể cả ở những phần không bị sửa.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Chép lại từ content/it/tester-manual-hay-auto (fact-001). ISTQB CTFL Syllabus v4.0.1 §2.2.3: \"Regression testing confirms that no adverse consequences have been caused by a change, including a fix that has already been confirmation tested.\" Những hậu quả này \"could affect the same component where the change was made, other components in the same system, or even other connected systems.\" Trong video thể hiện bằng câu \"kiểm tra lại phần cũ: xanh hết\" và bộ đếm \"Phần cũ: 118/118 đạt\" (con số 118 là chi tiết truyện, xem fact-007). Bản kéo dài: dòng \"Phần cũ: 118/118 đạt\" hiện lại ở cảnh confirm (kiểm tra lại sau khi sửa lỗi), chỉ trên hình, không đọc."
+    },
+    {
+      "id": "fact-002",
+      "claim": "Rủi ro được đánh giá theo hai yếu tố: khả năng xảy ra (có hay gặp không) và mức ảnh hưởng (nặng cỡ nào); hai yếu tố này cho biết mức rủi ro. Người kiểm thử đưa rủi ro và lỗi chưa sửa vào thông tin báo cho nhóm.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Đọc bản chữ qua https://r.jina.ai/ ngày 14/11/2026. ISTQB CTFL Syllabus v4.0.1 §5.2.1: rủi ro có hai thuộc tính, likelihood và impact; \"These two factors express the risk level, which is a measure for the risk.\" §1.4.3: \"Risk register is a list of risks together with risk likelihood, risk impact and information about risk mitigation.\" §5.3.2: báo cáo tiến độ gồm \"New and changed risks within testing period\"; báo cáo hoàn thành gồm \"Unmitigated risks, defects not fixed.\" §5.5: báo cáo lỗi gồm \"Severity of the defect (degree of impact) on the interests of stakeholders or requirements. §5.2.3: \"In the quantitative approach the risk level is calculated as the multiplication of risk likelihood and risk impact.\" / \"In the qualitative approach the risk level can be determined using a risk matrix.\" Video không dùng dấu nhân vì phép nhân chỉ là một trong hai cách đánh giá, không phải định nghĩa."
+    },
+    {
+      "id": "fact-003",
+      "claim": "Một mục tiêu của kiểm thử là cung cấp thông tin cho những người liên quan để họ ra quyết định khi đã nắm rõ; kiểm thử góp phần vào các quyết định như có phát hành hay không.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §1.1.1 (mục tiêu kiểm thử): \"Providing information to stakeholders to allow them to make informed decisions\" và \"Reducing the risk level of inadequate software quality\". §1.2.1: các số đo kiểm thử \"are used as part of a larger project management activity, contributing to decisions to move to the next phase of the SDLC, such as the release decision.\" Câu \"Tụi mình không đứng chặn cửa. Tụi mình bật đèn\" là lời của nhân vật chị Mai, diễn đạt ý \"đưa thông tin để cả nhóm quyết\"; nguồn không nói người kiểm thử ở mọi công ty đều không có quyền chặn phát hành (có nơi giao cho bộ phận kiểm thử ký duyệt — chưa có nguồn, không dùng trong video), nên video không nói điều đó như một quy tắc chung của nghề."
+    },
+    {
+      "id": "fact-004",
+      "claim": "Khi biết một rủi ro, nhóm có nhiều cách xử lý hợp lệ (giảm rủi ro, ví dụ bằng kiểm thử, chấp nhận rủi ro, chuyển rủi ro, hoặc chuẩn bị phương án dự phòng); những người liên quan có thể xem xét và chấp nhận rủi ro để phát hành.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §5.2.4 (Product Risk Control): các cách phản ứng gồm \"risk mitigation by testing, risk acceptance, risk transfer, or a contingency plan.\" và \"Risk mitigation involves implementing the actions proposed in risk assessment to reduce the risk level.\" §5.1.3: có thể kết thúc kiểm thử \"if the stakeholders have reviewed and accepted the risk to go live without further testing\"; \"Running out of time or budget can also be viewed as valid exit criteria.\" Mở lại ngày 19/11/2026 qua r.jina.ai, hai câu trích trên vẫn đúng nguyên văn. Hai lựa chọn ở cảnh weigh (hoãn cả bản, cứ lên kèm lỗi) và lựa chọn thứ ba ở cảnh tu (tạm tắt) là chi tiết truyện minh hoạ các cách này; nguồn không liệt kê đúng ba lựa chọn ấy, nên độ tin cậy medium."
+    },
+    {
+      "id": "fact-005",
+      "claim": "Công tắc tính năng (feature toggle/feature flag) cho phép nhóm đổi cách phần mềm hoạt động, ví dụ tắt nhanh một tính năng mới trên hệ thống thật, mà không phải sửa code; phần chưa sẵn sàng có thể được phát hành ở trạng thái tắt.",
+      "sourceUrl": "https://martinfowler.com/articles/feature-toggles.html",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Pete Hodgson, \"Feature Toggles (aka Feature Flags)\", martinfowler.com, 09/10/2017: feature toggles \"are a powerful technique, allowing teams to modify system behavior without changing code.\" \"Release Toggles allow incomplete and un-tested codepaths to be shipped to production\" (ở dạng code chưa bật). Về Ops Toggle: \"We might introduce an Ops Toggle when rolling out a new feature which has unclear performance implications\", để người vận hành tắt nhanh khi cần. Video chỉ nói \"tạm tắt riêng phần chia tiền\" và \"tắt mà không sửa code\"; không nói mọi ứng dụng đều có công tắc này. Mở lại ngày 19/11/2026: câu \"allowing teams to modify system behavior without changing code\" và câu về Release Toggles vẫn có; về Ops Toggle: \"so that system operators can disable or degrade that feature quickly in production if needed\". Dùng cho lời anh Tú ở cảnh tu (\"làm sẵn công tắc, tắt riêng nó\") và chữ \"không cần sửa code\"."
+    },
+    {
+      "id": "fact-006",
+      "claim": "Theo cách làm cả nhóm, mọi thành viên đều có trách nhiệm với chất lượng; người kiểm thử làm việc sát với các thành viên khác để đạt chất lượng mong muốn.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §1.5.2 (Whole Team Approach): \"any team member with the necessary knowledge and skills can perform any task, and everyone is responsible for quality.\" và \"Testers work closely with other team members to ensure that the desired quality levels are achieved.\" §1.2.2: QA \"is the responsibility of everyone on a project.\" Dùng cho ý \"để cả nhóm thấy rõ\" và \"cả nhóm cùng quyết\": người kiểm thử không gánh một mình quyết định chất lượng."
+    },
+    {
+      "id": "fact-007",
+      "claim": "Nhân vật \"mình\" (người kiểm thử trẻ), chị Mai (trưởng nhóm kiểm thử), anh Quân (trưởng nhóm lập trình), anh Tú (lập trình viên), ứng dụng đặt đồ ăn, tính năng \"Chia tiền nhóm\", nhóm trà sữa bốn người, bạn Lan rời nhóm phút chót mà vẫn bị trừ 25.000đ, việc thử lại 5/5 lần, 118 ô kiểm tra phần cũ, các giờ 15:00/16:30/16:34/9:00, tin nhắn \"Ổn ạ\" gõ rồi xoá, hai phút chờ và tin \"Họp nhanh 5 phút nhé\", hai lựa chọn hoãn cả bản / cứ lên kèm lỗi cùng cái giá của chúng, công tắc anh Tú làm sẵn, thời gian sửa hai ngày, quyết định tạm tắt tính năng, việc chị Mai thấy mình gõ rồi xoá, lần mở thử sáng phát hành, bản sửa tới sau vài hôm, lần thử lại không còn bị trừ tiền và việc bật công tắc sau đó là tình huống hư cấu để dẫn chuyện, và câu “không đứng chặn cửa, bật đèn” là cách làm của nhóm trong truyện (lời chị Mai), không phải quy định chung của nghề.",
+      "sourceUrl": "",
+      "accessedAt": "2026-11-19",
+      "status": "simulation",
+      "confidence": "high",
+      "notes": "Lỗi \"rời nhóm vẫn bị trừ tiền\" là lỗi minh hoạ, xảy ra trên bản thử với tiền thử, không gắn với ứng dụng thật nào. Video không ngụ ý người kiểm thử phải ở lại muộn: mọi việc xong trước giờ về. Quyết định cuối do cả nhóm đưa ra trong câu chuyện này; video không trình bày đó là cách duy nhất (có nhóm sẽ hoãn cả bản cập nhật). Không có ai bị trách hay chê; anh Quân cảm ơn, chị Mai động viên. Bản kéo dài (19/11/2026): việc \"thử lại rồi mới bật\" là cách nhóm trong truyện chọn; video không nói mọi nhóm đều làm đúng thứ tự này. Cuộc họp diễn ra trước giờ về (từ 16:34), không tăng ca."
+    },
+    {
+      "id": "fact-008",
+      "claim": "Sau khi lỗi được sửa, cần kiểm thử xác nhận để chắc lỗi gốc đã được sửa; một cách làm là chạy lại các bài kiểm tra/bước đã làm lộ lỗi.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.2.3: \"Confirmation testing confirms that an original defect has been successfully fixed.\" Một cách làm là \"executing all tests that previously have failed due to the defect\" (mở lại qua r.jina.ai ngày 19/11/2026). Trong video là cảnh confirm: \"thử lại đúng cảnh Lan rời nhóm phút chót… không bị trừ nữa\" và bộ đếm \"Thử lại 5/5\"; việc bật lại sau vài hôm là chi tiết truyện (fact-007). §2.2.3 cũng nói khi thiếu thời gian, kiểm thử xác nhận \"might be restricted to simply exercising the test steps that should reproduce the failure\"."
+    },
+    {
+      "id": "fact-009",
+      "claim": "Với công tắc tính năng, nhóm có thể đưa phần mới lên hệ thống thật ở trạng thái tắt, rồi bật lên sau khi đã đủ tin rằng tính năng không gây hại.",
+      "sourceUrl": "https://martinfowler.com/articles/feature-toggles.html",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Pete Hodgson, \"Feature Toggles (aka Feature Flags)\", martinfowler.com (09/10/2017), https://martinfowler.com/articles/feature-toggles.html. Mục Release Toggles: \"Release Toggles allow incomplete and un-tested codepaths to be shipped to production as latent code which may never be turned on.\"; \"The toggling decision for a Release Toggle is typically very static\" và việc đổi quyết định đó \"by rolling out a new release with a toggle configuration change\" \"is usually perfectly acceptable\" — tức là bật/tắt thường đi kèm một lần phát hành mới; một trang bật/tắt trực tiếp chỉ là một cách làm. Mục Canary releasing (sự tự tin đến từ việc theo dõi một nhóm nhỏ khoảng 1% người dùng): \"Once the team are confident that the new feature has no ill effects\" \"they modify their Toggle Configuration to turn it on for the entire user base.\" Công tắc trong truyện là chi tiết minh hoạ."
+    }
+  ]
+}

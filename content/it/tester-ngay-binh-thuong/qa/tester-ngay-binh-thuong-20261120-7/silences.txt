@@ -1,0 +1,4 @@
+frame= 1036 fps=0.0 q=-0.0 size=N/A time=00:00:35.34 bitrate=N/A speed=68.9x elapsed=0:00:00.51    [Parsed_silencedetect_0 @ 000001e66793a000] silence_start: 39.118187
+[Parsed_silencedetect_0 @ 000001e66793a000] silence_end: 40.205833 | silence_duration: 1.087646
+frame= 2099 fps=2041 q=-0.0 size=N/A time=00:01:10.78 bitrate=N/A speed=68.8x elapsed=0:00:01.02    [Parsed_silencedetect_0 @ 000001e66793a000] silence_start: 72.291583
+[Parsed_silencedetect_0 @ 000001e66793a000] silence_end: 73.533333 | silence_duration: 1.24175

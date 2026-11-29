@@ -1,0 +1,13 @@
+frame=  930 fps=0.0 q=-0.0 size=N/A time=00:00:31.70 bitrate=N/A speed=60.7x elapsed=0:00:00.52    frame= 1953 fps=1889 q=-0.0 size=N/A time=00:01:05.80 bitrate=N/A speed=63.7x elapsed=0:00:01.03    [Parsed_ebur128_0 @ 000002213df30b00] Summary:
+
+  Integrated loudness:
+    I:         -13.5 LUFS
+    Threshold: -24.2 LUFS
+
+  Loudness range:
+    LRA:         2.7 LU
+    Threshold: -34.2 LUFS
+    LRA low:   -15.6 LUFS
+    LRA high:  -12.9 LUFS
+
+  True peak:

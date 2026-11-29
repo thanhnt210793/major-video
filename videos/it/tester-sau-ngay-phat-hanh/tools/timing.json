@@ -1,0 +1,125 @@
+{
+  "total": 77.61,
+  "scenes": [
+    {
+      "n": 1,
+      "id": "hook",
+      "start": 0,
+      "duration": 2.93,
+      "voiceStart": 0.05,
+      "voiceEnd": 2.53
+    },
+    {
+      "n": 2,
+      "id": "smoke",
+      "start": 2.93,
+      "duration": 4.84,
+      "voiceStart": 3.08,
+      "voiceEnd": 7.32
+    },
+    {
+      "n": 3,
+      "id": "relief",
+      "start": 7.77,
+      "duration": 5.13,
+      "voiceStart": 7.92,
+      "voiceEnd": 12.4
+    },
+    {
+      "n": 4,
+      "id": "feedback",
+      "start": 12.9,
+      "duration": 5.19,
+      "voiceStart": 13.05,
+      "voiceEnd": 17.29
+    },
+    {
+      "n": 5,
+      "id": "puzzle",
+      "start": 18.09,
+      "duration": 6.17,
+      "voiceStart": 18.24,
+      "voiceEnd": 23.76
+    },
+    {
+      "n": 6,
+      "id": "insight",
+      "start": 24.26,
+      "duration": 5.42,
+      "voiceStart": 24.41,
+      "voiceEnd": 29.13
+    },
+    {
+      "n": 7,
+      "id": "found",
+      "start": 29.68,
+      "duration": 5.09,
+      "voiceStart": 29.83,
+      "voiceEnd": 34.07
+    },
+    {
+      "n": 8,
+      "id": "why",
+      "start": 34.77,
+      "duration": 6.17,
+      "voiceStart": 34.92,
+      "voiceEnd": 40.44
+    },
+    {
+      "n": 9,
+      "id": "mai",
+      "start": 40.94,
+      "duration": 3.63,
+      "voiceStart": 41.09,
+      "voiceEnd": 43.97
+    },
+    {
+      "n": 10,
+      "id": "report",
+      "start": 44.57,
+      "duration": 5.21,
+      "voiceStart": 44.72,
+      "voiceEnd": 49.28
+    },
+    {
+      "n": 11,
+      "id": "confirm",
+      "start": 49.78,
+      "duration": 5.41,
+      "voiceStart": 49.93,
+      "voiceEnd": 54.49
+    },
+    {
+      "n": 12,
+      "id": "ba-noi",
+      "start": 55.19,
+      "duration": 6.75,
+      "voiceStart": 55.34,
+      "voiceEnd": 61.34
+    },
+    {
+      "n": 13,
+      "id": "payoff",
+      "start": 61.94,
+      "duration": 5.81,
+      "voiceStart": 62.09,
+      "voiceEnd": 66.65
+    },
+    {
+      "n": 14,
+      "id": "takeaway",
+      "start": 67.75,
+      "duration": 4.93,
+      "voiceStart": 67.9,
+      "voiceEnd": 71.98
+    },
+    {
+      "n": 15,
+      "id": "question",
+      "start": 72.68,
+      "duration": 4.93,
+      "voiceStart": 72.83,
+      "voiceEnd": 76.11
+    }
+  ]
+}

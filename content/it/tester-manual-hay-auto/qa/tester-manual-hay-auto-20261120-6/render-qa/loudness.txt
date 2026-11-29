@@ -1,0 +1,16 @@
+frame=  923 fps=0.0 q=-0.0 size=N/A time=00:00:31.50 bitrate=N/A speed=61.9x elapsed=0:00:00.50    frame= 1991 fps=1948 q=-0.0 size=N/A time=00:01:06.60 bitrate=N/A speed=65.2x elapsed=0:00:01.02    [Parsed_ebur128_0 @ 000002658f5c1140] Summary:
+
+  Integrated loudness:
+    I:         -13.5 LUFS
+    Threshold: -23.9 LUFS
+
+  Loudness range:
+    LRA:         2.8 LU
+    Threshold: -34.2 LUFS
+    LRA low:   -15.7 LUFS
+    LRA high:  -13.0 LUFS
+
+  True peak:
+    Peak:       -1.6 dBFS
+[out#0/null @ 000002658d56a280] video:958KiB audio:14456KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2313 fps=1947 q=-0.0 Lsize=N/A time=00:01:17.10 bitrate=N/A speed=64.9x elapsed=0:00:01.18    

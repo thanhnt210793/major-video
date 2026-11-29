@@ -1,0 +1,15 @@
+01-hook 1.47
+02-smoke 5.35
+03-relief 10.33
+04-feedback 15.50
+05-puzzle 21.18
+06-insight 26.97
+07-found 32.23
+08-why 37.86
+09-mai 42.75
+10-report 47.17
+11-confirm 52.48
+12-ba-noi 58.56
+13-payoff 64.84
+14-takeaway 70.22
+15-question 75.15

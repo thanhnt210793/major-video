@@ -1,0 +1,93 @@
+{
+  "scenes": {
+    "01": {
+      "sceneId": "hook",
+      "voice": "Hải Đăng",
+      "ttsText": "Năm mươi bước y hệt… lần thứ một trăm.",
+      "file": "01.wav"
+    },
+    "02": {
+      "sceneId": "routine",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình làm kiểm thử phần mềm. Trước mỗi bản cập nhật, mình tự tay bấm lại từng bước, xem phần cũ còn chạy đúng không.",
+      "file": "02.wav"
+    },
+    "03": {
+      "sceneId": "slip",
+      "voice": "Hải Đăng",
+      "ttsText": "Bước ba mươi bảy… mình đánh dấu đạt theo thói quen, rồi khựng lại. Mình đã nhìn kỹ chưa nhỉ?",
+      "file": "03.wav"
+    },
+    "04": {
+      "sceneId": "suggest",
+      "voice": "Trúc Ly",
+      "ttsText": "Bước nào lặp lại y hệt, em viết cốt cho máy chạy thay. Còn mắt em, để dành tìm lỗi mới.",
+      "file": "04.wav"
+    },
+    "05": {
+      "sceneId": "learn",
+      "voice": "Hải Đăng",
+      "ttsText": "Hai tuần liền, mình biến từng bước bấm tay thành dòng lệnh… chạy hỏng thì sửa, sửa xong lại chạy.",
+      "file": "05.wav"
+    },
+    "06": {
+      "sceneId": "automate",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình bấm chạy. Cả năm mươi bước xong trong ba phút… và máy báo đỏ. Đúng bước ba mươi bảy, chỗ hôm trước mình đánh dấu đạt!",
+      "file": "06.wav"
+    },
+    "07": {
+      "sceneId": "turn",
+      "voice": "Hải Đăng",
+      "ttsText": "Một tuần sau, máy báo đỏ cả loạt. Mười hai bước! Ứng dụng hỏng hết rồi sao?",
+      "file": "07.wav"
+    },
+    "08": {
+      "sceneId": "check",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình bấm tay thử lại: ứng dụng vẫn chạy đúng! Hoá ra nút thanh toán đã đổi tên thành đặt hàng, còn cốt vẫn tìm chữ cũ.",
+      "file": "08.wav"
+    },
+    "09": {
+      "sceneId": "maintain",
+      "voice": "Trúc Ly",
+      "ttsText": "Máy chỉ làm đúng điều em dặn. Ứng dụng đổi thì cốt kiểm thử cũng phải sửa theo.",
+      "file": "09.wav"
+    },
+    "10": {
+      "sceneId": "explore",
+      "voice": "Hải Đăng",
+      "ttsText": "Máy lo phần lặp lại, mình thử những điều chưa có trong danh sách: tên có dấu thật dài, mạng chập chờn, bấm nút hai lần thật nhanh…",
+      "file": "10.wav"
+    },
+    "11": {
+      "sceneId": "found",
+      "voice": "Hải Đăng",
+      "ttsText": "Bấm đặt hàng hai lần liền… ra hai đơn, trừ tiền hai lần. Danh sách năm mươi bước không hề có bước này.",
+      "file": "11.wav"
+    },
+    "12": {
+      "sceneId": "report",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình báo lỗi cho nhóm, rồi thêm bước này để máy kiểm tra từ lần sau.",
+      "file": "12.wav"
+    },
+    "13": {
+      "sceneId": "takeaway",
+      "voice": "Hải Đăng",
+      "ttsText": "Vậy ai hơn ai? Máy giỏi lặp lại, không mệt. Người giỏi hỏi: nếu làm khác đi thì sao? Cần cả hai.",
+      "file": "13.wav"
+    },
+    "14": {
+      "sceneId": "question",
+      "voice": "Hải Đăng",
+      "ttsText": "Bạn thích tự tay tìm lỗi, hay viết cốt cho máy?",
+      "file": "14.wav"
+    }
+  },
+  "provider": "VieNeu-TTS",
+  "sdkVersion": "3.8.3",
+  "voice": "Hải Đăng",
+  "storyboard": "content\\it\\tester-manual-hay-auto\\storyboard.json",
+  "updatedAt": "2026-11-19T17:03:22+00:00"
+}

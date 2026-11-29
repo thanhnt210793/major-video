@@ -1,0 +1,14 @@
+50 bước y hệt… lần thứ 100.
+Mình làm kiểm thử phần mềm. Trước mỗi bản cập nhật, mình tự tay bấm lại từng bước, xem phần cũ còn chạy đúng không.
+Bước 37… mình đánh dấu "đạt" theo thói quen, rồi khựng lại: mình đã nhìn kỹ chưa nhỉ?
+"Bước nào lặp lại y hệt, em viết code cho máy chạy thay. Còn mắt em, để dành tìm lỗi mới."
+Hai tuần liền, mình biến từng bước bấm tay thành dòng lệnh… chạy hỏng thì sửa, sửa xong lại chạy.
+Mình bấm chạy. Cả 50 bước xong trong ba phút… và máy báo đỏ: đúng bước 37, chỗ hôm trước mình đánh dấu "đạt"!
+Một tuần sau, máy báo đỏ cả loạt: 12 bước! Ứng dụng hỏng hết rồi sao?
+Mình bấm tay thử lại: ứng dụng vẫn chạy đúng! Hoá ra nút "Thanh toán" đã đổi tên thành "Đặt hàng", còn code vẫn tìm chữ cũ.
+"Máy chỉ làm đúng điều em dặn. Ứng dụng đổi thì code kiểm thử cũng phải sửa theo."
+Máy lo phần lặp lại, mình thử những điều chưa có trong danh sách: tên có dấu thật dài, mạng chập chờn, bấm nút hai lần thật nhanh…
+Bấm "Đặt hàng" hai lần liền… ra hai đơn, trừ tiền hai lần. Danh sách 50 bước không hề có bước này.
+Mình báo lỗi cho nhóm, rồi thêm bước này để máy kiểm tra từ lần sau.
+Vậy ai hơn ai? Máy giỏi lặp lại, không mệt. Người giỏi hỏi: nếu làm khác đi thì sao? Cần cả hai.
+Bạn thích tự tay tìm lỗi, hay viết code cho máy?

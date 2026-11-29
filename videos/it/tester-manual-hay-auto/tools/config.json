@@ -1,0 +1,71 @@
+{
+  "pad": {
+    "hook": 0.5,
+    "routine": 0.45,
+    "slip": 0.9,
+    "suggest": 0.5,
+    "learn": 0.55,
+    "automate": 0.9,
+    "turn": 0.75,
+    "check": 0.5,
+    "maintain": 0.8,
+    "explore": 0.45,
+    "found": 0.85,
+    "report": 0.6,
+    "takeaway": 0.8,
+    "question": 1.4
+  },
+  "capTop": 1240,
+  "vol": {
+    "click": 0.35,
+    "clickSoft": 0.22,
+    "tap": 0.6,
+    "hit": 0.5,
+    "swivel": 0.6,
+    "typing": 0.45,
+    "tick": 0.3,
+    "err": 0.35,
+    "chime": 0.35,
+    "notif": 0.35,
+    "pop": 0.4
+  },
+  "capMax": 6,
+  "compounds": [
+    "kiểm thử",
+    "phần mềm",
+    "bấm tay",
+    "tự tay",
+    "ứng dụng",
+    "danh sách",
+    "đánh dấu",
+    "dòng lệnh",
+    "thanh toán",
+    "đặt hàng",
+    "cập nhật",
+    "thói quen",
+    "kiểm tra",
+    "lặp lại",
+    "hôm trước",
+    "báo đỏ",
+    "chập chờn",
+    "trừ tiền",
+    "tìm lỗi",
+    "báo lỗi",
+    "từng bước"
+  ],
+  "bed": {
+    "lufs": -35,
+    "srcLufs": -26,
+    "dipScenes": [
+      "slip",
+      "automate",
+      "found"
+    ],
+    "dipDepth": 0.7,
+    "fadeOut": 1.6
+  },
+  "capDy": {
+    "10": 110,
+    "11": 110
+  }
+}

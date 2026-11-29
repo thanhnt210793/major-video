@@ -1,0 +1,14 @@
+  Integrated loudness:
+    I:         -13.8 LUFS
+    Threshold: -24.6 LUFS
+
+  Loudness range:
+    LRA:         2.5 LU
+    Threshold: -34.5 LUFS
+    LRA low:   -15.9 LUFS
+    LRA high:  -13.4 LUFS
+
+  True peak:
+    Peak:       -1.5 dBFS
+[out#0/null @ 000001c8f36bea80] video:964KiB audio:14556KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2329 fps=0.0 q=-0.0 Lsize=N/A time=00:01:17.63 bitrate=N/A speed=78.6x elapsed=0:00:00.98    

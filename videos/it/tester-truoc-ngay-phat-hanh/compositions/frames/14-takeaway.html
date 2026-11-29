@@ -1,0 +1,171 @@
+<template>
+<style>
+
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Regular.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Medium.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Bold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-style:normal;font-display:block;src:url("assets/fonts/JetBrainsMono-Variable.ttf") format("truetype");}
+#root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;font-family:"Be Vietnam Pro";color:#F5EFE4;}
+.f14-ground{position:absolute;inset:0;background:#0F1E33;}
+.f14-zoom{position:absolute;inset:0;}
+.f14-pan{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f14-wall{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f14-fg{position:absolute;inset:0;}
+.f14-screen{position:absolute;left:68px;top:258px;width:944px;height:724px;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#152B47,#0D1B2E);}
+.f14-sbar{position:absolute;left:0;right:0;top:0;height:50px;padding:0 22px;display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;color:#B8C4D3;background:rgba(7,13,23,0.6);}
+.f14-sbar .clk{font-size:30px;font-weight:800;color:#F5EFE4;}
+.f14-tag{position:absolute;left:60px;right:60px;top:126px;margin:0 auto;width:fit-content;max-width:960px;text-align:center;font-size:44px;line-height:1.22;font-weight:800;padding:14px 34px;border-radius:30px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;box-shadow:0 10px 30px rgba(0,0,0,0.35);}
+.f14-card{position:absolute;border-radius:20px;background:#1B2E4A;border:3px solid #14B8A6;padding:18px 24px;}
+.f14-pill{position:absolute;font-weight:800;border-radius:100px;white-space:nowrap;}
+.f14-who{position:absolute;left:24px;font-size:28px;font-weight:700;color:#14B8A6;}
+.f14-bub{position:absolute;left:24px;max-width:800px;padding:14px 24px;border-radius:8px 26px 26px 26px;background:#24395A;font-size:36px;font-weight:600;line-height:1.28;color:#F5EFE4;}
+.f14-bub.me{left:auto;right:24px;border-radius:26px 8px 26px 26px;background:#14B8A6;color:#0F1E33;}
+.f14-comp{position:absolute;left:18px;right:18px;bottom:18px;height:100px;display:flex;gap:16px;}
+.f14-inp{flex:1;border-radius:20px;background:#0A1322;border:3px solid rgba(245,239,228,0.18);display:flex;align-items:center;padding:0 24px;font-size:44px;font-weight:700;color:#F5EFE4;white-space:nowrap;overflow:hidden;}
+.f14-caret{display:inline-block;width:4px;height:48px;background:#14B8A6;margin-left:4px;}
+.f14-send{width:150px;border-radius:20px;background:#14B8A6;color:#0F1E33;font-size:36px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.f14-dots{display:inline-flex;gap:8px;margin-left:10px;vertical-align:middle;}
+.f14-dots i{width:12px;height:12px;border-radius:50%;background:#B8C4D3;display:inline-block;}
+.f14-pscr{position:absolute;left:196px;top:176px;width:688px;height:1388px;border-radius:74px;overflow:hidden;background:#F5EFE4;color:#0F1E33;}
+.f14-av{width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800;color:#F5EFE4;flex:none;}
+.f14-mrow{position:absolute;left:40px;right:40px;height:120px;display:flex;align-items:center;gap:24px;font-size:40px;font-weight:700;border-bottom:3px solid #E2DACB;}
+.f14-mrow .amt{margin-left:auto;font-weight:800;}
+.f14-name{position:absolute;top:1120px;transform:translateX(-50%);white-space:nowrap;padding:4px 18px !important;text-align:center;font-size:28px;font-weight:800;color:#F5EFE4;background:rgba(15,30,51,0.82);border-radius:100px;padding:4px 0;}
+.f14-board{position:absolute;left:60px;top:262px;width:960px;height:470px;border-radius:22px;background:#EDE6D8;border:12px solid #2C4262;box-shadow:0 18px 40px rgba(0,0,0,0.45);}
+.f14-note{position:absolute;border-radius:10px;background:#FFFDF7;color:#0F1E33;box-shadow:0 8px 18px rgba(0,0,0,0.22);padding:20px 24px 18px;}
+.f14-note .band{position:absolute;left:0;right:0;top:0;height:14px;border-radius:10px 10px 0 0;}
+.f14-note .t{font-size:34px;font-weight:800;line-height:1.2;margin-top:8px;}
+.f14-note .c{font-size:28px;font-weight:700;line-height:1.25;color:#B23A33;margin-top:12px;}
+.f14-sw{position:relative;width:132px;height:68px;border-radius:40px;background:#3FB68B;flex:none;}
+.f14-sw i{position:absolute;top:7px;left:71px;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,0.3);}
+.f14-lbl{position:absolute;font-size:32px;font-weight:800;padding:8px 22px;border-radius:100px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;white-space:nowrap;}
+
+
+</style>
+<div id="root" data-composition-id="14-takeaway" data-width="1080" data-height="1920" data-duration="6.2">
+  <div id="f14-ground" class="f14-ground clip" data-start="0" data-duration="6.2" data-track-index="0"></div>
+<div id="f14-zoom" class="f14-zoom clip" data-start="0" data-duration="6.2" data-track-index="1"><div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#1B2E4A 0%,#0F1E33 70%);"></div>
+      <div id="f14-hd" style="position:absolute;left:0;right:0;top:120px;text-align:center;font-size:54px;font-weight:800;color:#B8C4D3;opacity:0;">Trước ngày phát hành</div>
+      <div id="f14-k1" class="f14-card" style="left:80px;width:920px;top:230px;height:236px;border-color:#14B8A6;border-width:6px;display:flex;align-items:center;gap:34px;padding:0 44px;opacity:0;"><span style="flex:none;width:116px;height:116px;border-radius:50%;background:#14B8A6;color:#0F1E33;font-size:64px;font-weight:800;display:flex;align-items:center;justify-content:center;">1</span><span style="font-size:62px;font-weight:800;line-height:1.15;white-space:nowrap;">Tìm lỗi</span></div>
+      <div id="f14-a1" style="position:absolute;left:480px;top:466px;width:120px;height:120px;opacity:0;transform:rotate(180deg);"><svg style="position:absolute;left:0;top:-20px;" xmlns="http://www.w3.org/2000/svg" id="f14-arrow" width="120" height="160" viewBox="0 0 120 160"><path d="M60 150 C 40 100 50 50 70 14" stroke="#F2A93B" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M50 30 L72 8 L84 40" stroke="#F2A93B" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div id="f14-k2" class="f14-card" style="left:80px;width:920px;top:586px;height:236px;border-color:#F2A93B;border-width:6px;display:flex;align-items:center;gap:34px;padding:0 44px;opacity:0;"><span style="flex:none;width:116px;height:116px;border-radius:50%;background:#F2A93B;color:#0F1E33;font-size:64px;font-weight:800;display:flex;align-items:center;justify-content:center;">2</span><span style="font-size:62px;font-weight:800;line-height:1.15;white-space:nowrap;">Nói rõ rủi ro</span></div>
+      <div id="f14-a2" style="position:absolute;left:480px;top:822px;width:120px;height:120px;opacity:0;transform:rotate(180deg);"><svg style="position:absolute;left:0;top:-20px;" xmlns="http://www.w3.org/2000/svg" id="f14-arrow" width="120" height="160" viewBox="0 0 120 160"><path d="M60 150 C 40 100 50 50 70 14" stroke="#F2A93B" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M50 30 L72 8 L84 40" stroke="#F2A93B" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div id="f14-k3" class="f14-card" style="left:80px;width:920px;top:942px;height:236px;border-color:#3FB68B;border-width:6px;display:flex;align-items:center;gap:34px;padding:0 44px;opacity:0;"><span style="flex:none;width:116px;height:116px;border-radius:50%;background:#3FB68B;color:#0F1E33;font-size:64px;font-weight:800;display:flex;align-items:center;justify-content:center;">3</span><span style="font-size:62px;font-weight:800;line-height:1.15;white-space:nowrap;">Nhóm quyết khi đã rõ</span></div>
+      <div id="f14-bulbw" style="position:absolute;left:820px;top:500px;width:300px;height:320px;transform:scale(0.7);transform-origin:0 0;opacity:0;"><svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" id="f14-bulb" width="300" height="320" viewBox="-40 -50 300 320">
+        <circle cx="110" cy="100" r="96" fill="#F2A93B" fill-opacity="0.22"/><path d="M110 30 a62 62 0 0 0 -36 112 c 10 8 12 18 12 30 h48 c 0 -12 2 -22 12 -30 A62 62 0 0 0 110 30z" fill="#F2A93B" stroke="#C97A1E" stroke-width="5"/>
+        <rect x="84" y="182" width="52" height="16" rx="6" fill="#B8C4D3"/><rect x="88" y="204" width="44" height="14" rx="6" fill="#B8C4D3"/>
+        <path d="M13 44 L-10 31" stroke="#F2A93B" stroke-width="9" stroke-linecap="round"/><path d="M54 3 L41 -20" stroke="#F2A93B" stroke-width="9" stroke-linecap="round"/><path d="M110 -12 L110 -38" stroke="#F2A93B" stroke-width="9" stroke-linecap="round"/><path d="M166 3 L179 -20" stroke="#F2A93B" stroke-width="9" stroke-linecap="round"/><path d="M207 44 L230 31" stroke="#F2A93B" stroke-width="9" stroke-linecap="round"/>
+      </svg></div>
+      <svg id="f14-team" width="1080" height="440" viewBox="0 1440 1080 440" style="position:absolute;left:0;top:1440px;opacity:0;"><g id="f14-mai2" transform="translate(250 1610) scale(0.62)"><g id="f14-mai2-b"><g transform="translate(-1860 -712)">
+    <path d="M1690 1180 C 1700 980 1760 900 1860 890 C 1960 900 2020 980 2030 1180 Z" fill="#F5EFE4" stroke="#8796A9" stroke-opacity="0.35" stroke-width="5"/>
+    <path d="M1810 892 L1860 960 L1910 892" stroke="#B8C4D3" stroke-width="6" fill="none" stroke-linejoin="round"/><path d="M1772 880 C 1772 940 1948 940 1948 880" stroke="#14B8A6" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <g id="f14-mai2-head">
+      <rect x="1838" y="790" width="44" height="70" rx="18" fill="#D9A07A"/>
+      <path d="M1738 700 C 1738 560 1982 560 1982 700 L1982 800 C 1960 815 1930 790 1925 760 L1795 760 C 1790 790 1760 815 1738 800 Z" fill="#2A2320"/>
+      <ellipse cx="1860" cy="712" rx="104" ry="112" fill="#D9A07A" stroke="#BF845F" stroke-width="3"/>
+      <path d="M1752 680 C 1760 600 1820 580 1880 590 C 1940 600 1972 640 1968 700 C 1930 650 1860 640 1800 660 C 1780 668 1764 676 1752 680 Z" fill="#2A2320"/>
+      <g id="f14-mai2-eyes"><ellipse cx="1822" cy="716" rx="11" ry="14" fill="#1A1412"/><ellipse cx="1898" cy="716" rx="11" ry="14" fill="#1A1412"/></g>
+      
+      <path id="f14-mai2-brows" d="M1806 684 q16 -10 32 0 M1882 684 q16 -10 32 0" stroke="#1A1412" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="1800" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="1920" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/>
+      <path id="f14-mai2-mouth" d="M1834 770 q26 18 52 0" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="f14-mai2-flat" d="M1838 776 h44" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+      <ellipse id="f14-mai2-open" cx="1860" cy="776" rx="20" ry="14" fill="#7A3B2E" opacity="0"/>
+    </g>
+    
+    
+  </g></g></g><g id="f14-quan" transform="translate(540 1596) scale(0.66)"><g id="f14-quan-b"><g transform="translate(-1860 -712)">
+    <path d="M1690 1180 C 1700 980 1760 900 1860 890 C 1960 900 2020 980 2030 1180 Z" fill="#3B5C86" stroke="#0A1424" stroke-opacity="0.35" stroke-width="5"/>
+    <path d="M1812 892 L1860 950 L1908 892 L1890 884 L1860 920 L1830 884 Z" fill="#F5EFE4"/>
+    <g id="f14-quan-head">
+      <rect x="1838" y="790" width="44" height="70" rx="18" fill="#C98E68"/>
+      
+      <ellipse cx="1860" cy="712" rx="104" ry="112" fill="#C98E68" stroke="#A9714F" stroke-width="3"/>
+      <path d="M1750 700 C 1736 610 1796 578 1862 578 C 1934 578 1986 612 1970 700 C 1960 664 1936 640 1900 636 C 1862 650 1808 646 1782 636 C 1764 650 1756 672 1750 700 Z" fill="#1E1A18"/>
+      <g id="f14-quan-eyes"><ellipse cx="1822" cy="716" rx="11" ry="14" fill="#1A1412"/><ellipse cx="1898" cy="716" rx="11" ry="14" fill="#1A1412"/></g>
+      <g stroke="#1A1412" stroke-width="5" fill="#F5EFE4" fill-opacity="0.12"><rect x="1792" y="692" width="60" height="48" rx="16"/><rect x="1868" y="692" width="60" height="48" rx="16"/><path d="M1852 712 h16" fill="none"/></g>
+      <path id="f14-quan-brows" d="M1806 684 q16 -10 32 0 M1882 684 q16 -10 32 0" stroke="#1A1412" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="1800" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="1920" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/>
+      <path id="f14-quan-mouth" d="M1834 770 q26 18 52 0" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="f14-quan-flat" d="M1838 776 h44" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+      <ellipse id="f14-quan-open" cx="1860" cy="776" rx="20" ry="14" fill="#7A3B2E" opacity="0"/>
+    </g>
+    
+    
+  </g></g></g><g id="f14-tu" transform="translate(830 1610) scale(0.62)"><g id="f14-tu-b"><g transform="translate(-1860 -712)">
+    <path d="M1690 1180 C 1700 980 1760 900 1860 890 C 1960 900 2020 980 2030 1180 Z" fill="#0E7C70" stroke="#0A1424" stroke-opacity="0.35" stroke-width="5"/>
+    <path d="M1772 900 C 1790 960 1930 960 1948 900" stroke="#0A5E55" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M1836 940 v70 M1884 940 v70" stroke="#F5EFE4" stroke-width="6" stroke-linecap="round"/>
+    <g id="f14-tu-head">
+      <rect x="1838" y="790" width="44" height="70" rx="18" fill="#E3B08A"/>
+      
+      <ellipse cx="1860" cy="712" rx="104" ry="112" fill="#E3B08A" stroke="#C8916B" stroke-width="3"/>
+      <path d="M1748 696 L1752 628 L1784 646 L1792 592 L1830 628 L1856 576 L1884 624 L1918 590 L1928 640 L1966 618 L1970 696 C 1946 660 1900 646 1860 650 C 1818 650 1776 664 1748 696 Z" fill="#2A2320"/>
+      <g id="f14-tu-eyes"><ellipse cx="1822" cy="716" rx="11" ry="14" fill="#1A1412"/><ellipse cx="1898" cy="716" rx="11" ry="14" fill="#1A1412"/></g>
+      
+      <path id="f14-tu-brows" d="M1806 684 q16 -10 32 0 M1882 684 q16 -10 32 0" stroke="#1A1412" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="1800" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="1920" cy="756" rx="16" ry="9" fill="#E5534B" fill-opacity="0.25"/>
+      <path id="f14-tu-mouth" d="M1834 770 q26 18 52 0" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path id="f14-tu-flat" d="M1838 776 h44" stroke="#7A3B2E" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+      <ellipse id="f14-tu-open" cx="1860" cy="776" rx="20" ry="14" fill="#7A3B2E" opacity="0"/>
+    </g>
+    
+    
+  </g></g></g></svg></div>
+  <div id="f14-ov" class="f14-fg clip" data-layout-allow-overlap data-start="0" data-duration="6.2" data-track-index="3"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function () {
+  const P = "f14-";
+  const $ = (s) => document.getElementById(P + s);
+  const tl = gsap.timeline({ paused: true });
+  const D = 6.2;
+  const PAR = 0.55;
+  const has = (s) => !!$(s);
+  gsap.set($("zoom"), { scale: 1, transformOrigin: "540px 700px" });
+  if (has("pan")) { gsap.set($("pan"), { x: 0 }); gsap.set($("wall"), { x: 0 }); }
+  if (has("phone")) gsap.set($("phone"), { x: 76, y: 150, scale: 0.86, transformOrigin: "0 0" });
+  if (has("fg") && false) gsap.set($("fg"), { y: 0 });
+  const pan = (to, at, dur = 1.2) => {
+    tl.to($("pan"), { x: -to, duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("wall"), { x: to * (1 - PAR), duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("zoom"), { filter: "blur(6px)", duration: dur * 0.45, ease: "power1.in" }, at);
+    tl.to($("zoom"), { filter: "blur(0px)", duration: dur * 0.55, ease: "power1.out" }, at + dur * 0.45);
+  };
+  const hands = (to, at, dur = 0.6) => tl.to($("fg"), { y: to * 900, duration: dur, ease: to ? "power2.in" : "power3.out" }, at);
+  const zoom = (sc, at, dur = 1.2, ease = "sine.inOut") => tl.to($("zoom"), { scale: sc, duration: dur, ease }, at);
+  const origin = (x, y, at = 0) => tl.set($("zoom"), { transformOrigin: x + "px " + y + "px" }, at);
+  const typing = (at, dur) => { for (let k = 0, t = at; t < at + dur; k++, t += 0.12) { const h = $(k % 2 ? "hand-l" : "hand-r"); if (h) { tl.to(h, { y: -8, duration: 0.05 }, t); tl.to(h, { y: 0, duration: 0.06 }, t + 0.06); } const key = $("key-" + (1 + (k * 3) % 3) + "-" + ((k * 5 + 3) % 14)); if (key) { tl.to(key, { fill: "#14B8A6", duration: 0.03 }, t); tl.to(key, { fill: "#2E4566", duration: 0.08 }, t + 0.08); } } };
+  const press = (id, at, col = "#14B8A6") => { const k = $(id); if (k) { tl.to(k, { fill: col, duration: 0.03 }, at); tl.to(k, { fill: "#2E4566", duration: 0.2 }, at + 0.15); } };
+  const breathe = () => { if (has("hand-l")) { tl.to($("hand-l"), { y: -3, duration: 1.5, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor(D / 1.5) - 1) }, 0); } };
+  const pop = (el, at, from = 0.7) => tl.fromTo(el, { opacity: 0, scale: from }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, at);
+  const fadeIn = (el, at, dur = 0.4) => tl.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: dur, ease: "power3.out" }, at);
+  const show = (el, at) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power3.out" }, at);
+  const hide = (el, at, dur = 0.2) => tl.to(el, { opacity: 0, duration: dur, ease: "power2.in" }, at);
+  const txt = (el, at, t) => tl.set(el, { textContent: t }, at);
+  const blink = (el, from, to, per = 0.5) => { for (let t = from, k = 0; t < to; t += per, k++) tl.set(el, { opacity: k % 2 ? 1 : 0 }, t); };
+  const dots = (from, to) => { for (let t = from; t < to; t += 0.6) [0, 1, 2].forEach((k) => { tl.to($("d" + k), { y: -6, duration: 0.15, ease: "sine.out" }, t + k * 0.12); tl.to($("d" + k), { y: 0, duration: 0.15, ease: "sine.in" }, t + k * 0.12 + 0.15); }); };
+  const nod = (head, at, deg = 4) => tl.to($(head), { rotation: deg, y: 6, transformOrigin: "50% 90%", duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, at);
+  const look = (eyes, at, x, y = 0, dur = 0.3) => tl.to($(eyes), { x, y, duration: dur, ease: "power2.inOut" }, at);
+  const pulseAv = (from, to) => { if (!has("av")) return; for (let t = from; t < to - 0.3; t += 0.6) tl.fromTo($("av"), { scale: 1 }, { scale: 1.12, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, t); };
+  const blinkEyes = (eyes, at) => tl.to($(eyes), { scaleY: 0.1, transformOrigin: "50% 50%", duration: 0.06, yoyo: true, repeat: 1 }, at);
+
+
+  fadeIn($("hd"), 0.05, 0.3);
+  tl.fromTo($("k1"), { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 0.2);
+  tl.fromTo($("k1"), { boxShadow: "0 0 0 0 rgba(20,184,166,0.6)" }, { boxShadow: "0 0 0 16px rgba(20,184,166,0)", duration: 0.7 }, 1.91);
+  show($("a1"), 2.42);
+  tl.fromTo($("k2"), { opacity: 0, x: 80 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 2.57);
+  tl.fromTo($("bulbw"), { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 0.7, duration: 0.4, ease: "back.out(1.6)" }, 2.92);
+  show($("a2"), 3.18);
+  tl.fromTo($("k3"), { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 3.33);
+  tl.fromTo($("team"), { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 3.58);
+  nod("mai2-head", 4.23, 3); nod("quan-head", 4.35, 3); nod("tu-head", 4.47, 3);
+  zoom(1.03, 4.03, 1.6, "sine.inOut");
+  tl.to({}, { duration: D }, 0);
+  window.__timelines["14-takeaway"] = tl;
+})();
+</script>
+</template>

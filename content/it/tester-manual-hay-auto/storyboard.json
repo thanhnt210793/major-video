@@ -1,0 +1,404 @@
+{
+  "title": "POV: Kiểm thử phần mềm — 50 bước lặp lại lần thứ 100, bằng tay hay tự động?",
+  "status": "approved",
+  "language": "vi-VN",
+  "durationSeconds": 76.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "learningObjective": "Hiểu người kiểm thử phần mềm làm gì, và vì sao kiểm thử bằng tay với kiểm thử tự động không bên nào hơn bên nào: máy lo phần lặp lại, người lo phần khám phá và suy xét, nên một nhóm cần cả hai, và code kiểm thử cũng cần được bảo trì khi ứng dụng thay đổi.",
+  "closingQuestion": "Bạn thích tự tay tìm lỗi, hay viết code cho máy?",
+  "format": "POV một người kiểm thử phần mềm mới vào nghề tại văn phòng, dùng lại bối cảnh bàn làm việc và chị Mai (nay là trưởng nhóm kiểm thử) của các video IT trước. Giọng nghiêm túc, rõ ràng, không hài.",
+  "hook": {
+    "pattern": "oddly-specific",
+    "promise": "Lặp lại 50 bước bằng tay đến lần thứ 100 thì sao — và giữa kiểm thử bằng tay với tự động, ai hơn ai?",
+    "payoffSceneId": "takeaway",
+    "alternatives": [
+      "curiosity-question: 50 bước đều đạt… sao vẫn lọt lỗi này?",
+      "wrong-move: Đánh dấu \"đạt\"… mà mình chưa nhìn kỹ."
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 2.7,
+      "visual": "Khung đầu tiên (0,0 s): màn hình máy tính đã mở danh sách \"Kiểm tra trước khi phát hành\" gồm các ô đánh dấu, dòng trên cùng \"Bước 1/50\"; góc phải có huy hiệu lớn màu cam \"Lần thứ 100\"; hai tay POV đặt trên bàn phím và chuột; chữ trên màn hình đã có sẵn. 0,3–0,9 s: máy quay đẩy nhẹ vào huy hiệu \"Lần thứ 100\" (chuyển động duy nhất), huy hiệu bật sáng một lần (không nảy, vì là con số) cùng tiếng \"cạch\" của chuột.",
+      "narration": "50 bước y hệt… lần thứ 100.",
+      "ttsNarration": "Năm mươi bước y hệt… lần thứ một trăm.",
+      "onScreenText": "Kiểm thử bằng tay hay tự động: ai hơn?",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "mouse-click"
+      ],
+      "sound": "Một tiếng \"cạch\" chuột rõ đúng lúc huy hiệu \"Lần thứ 100\" bật sáng; nền yên tĩnh của văn phòng.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "routine",
+      "start": 2.7,
+      "duration": 6.3,
+      "visual": "Con trỏ chuột đi lần lượt qua các bước trên trang thử của một ứng dụng bán hàng chung chung: đăng nhập, tìm sản phẩm, thêm vào giỏ, thanh toán; mỗi bước xong thì ô tương ứng trong danh sách được đánh dấu xanh. Bộ đếm \"Bước 4/50\" → \"Bước 12/50\" chạy nhanh.",
+      "narration": "Mình làm kiểm thử phần mềm. Trước mỗi bản cập nhật, mình tự tay bấm lại từng bước, xem phần cũ còn chạy đúng không.",
+      "onScreenText": "Có thay đổi → kiểm tra lại phần cũ",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "mouse-click"
+      ],
+      "sound": "Tiếng chuột \"cạch cạch\" đều đặn theo từng bước, hơi đơn điệu.",
+      "factIds": [
+        "fact-001",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "slip",
+      "start": 9,
+      "duration": 5.1,
+      "visual": "Bộ đếm dừng ở \"Bước 37/50\". Con trỏ bấm vào ô đánh dấu \"Đạt\" rất nhanh, rồi khựng lại; máy quay đẩy chậm vào màn hình của bước 37, nơi giá tiền hiện ra chỉ một thoáng trước khi ô đã được đánh dấu. Hai tay POV dừng trên chuột. Sau câu hỏi, giữ yên khung hình chừng nửa giây, chỉ con trỏ còn nhấp nháy.",
+      "narration": "Bước 37… mình đánh dấu \"đạt\" theo thói quen, rồi khựng lại: mình đã nhìn kỹ chưa nhỉ?",
+      "ttsNarration": "Bước ba mươi bảy… mình đánh dấu đạt theo thói quen, rồi khựng lại. Mình đã nhìn kỹ chưa nhỉ?",
+      "onScreenText": "Đánh dấu theo thói quen",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "mouse-click",
+        "tension-hit"
+      ],
+      "sound": "Tiếng \"cạch\" rồi im bặt; một tiếng trầm ngắn khi mình giật mình.",
+      "factIds": [
+        "fact-002",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "suggest",
+      "start": 14.1,
+      "duration": 5.3,
+      "visual": "Xoay ghế sang bàn bên: chị Mai (nhãn tên \"Chị Mai · trưởng nhóm kiểm thử\") nhìn sang màn hình của mình, gật đầu, chỉ vào danh sách 50 bước. Khi chị nói, các bước lặp lại trong danh sách sáng lên màu xanh ngọc.",
+      "narration": "\"Bước nào lặp lại y hệt, em viết code cho máy chạy thay. Còn mắt em, để dành tìm lỗi mới.\"",
+      "ttsNarration": "Bước nào lặp lại y hệt, em viết cốt cho máy chạy thay. Còn mắt em, để dành tìm lỗi mới.",
+      "onScreenText": "Kiểm thử tự động: viết code để máy chạy lại các bước",
+      "voice": "Trúc Ly",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "characters/coworker-mai.svg"
+      ],
+      "sfx": [
+        "chair-swivel"
+      ],
+      "sound": "Tiếng ghế xoay nhẹ; giọng chị Mai (giọng nữ) điềm tĩnh, rõ ràng.",
+      "factIds": [
+        "fact-002",
+        "fact-005",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "learn",
+      "start": 19.4,
+      "duration": 5.4,
+      "visual": "Góc màn hình có tờ lịch nhỏ lật từ \"Ngày 1\" đến \"Ngày 14\". Trình soạn code mở bên trái danh sách 50 bước: mỗi bước bấm tay được viết thành vài dòng lệnh, các dòng hiện dần theo tiếng gõ. Giữa chừng có một lần chạy thử hiện dòng chữ màu vàng cam, mình sửa một dòng, chạy lại thì dòng đó chuyển xanh. Hai tay POV gõ phím, nhịp đều, không vội.",
+      "narration": "Hai tuần liền, mình biến từng bước bấm tay thành dòng lệnh… chạy hỏng thì sửa, sửa xong lại chạy.",
+      "onScreenText": "Tự động hoá: phải bỏ công trước",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "clock-tick"
+      ],
+      "sound": "Tiếng gõ phím đều, xen tiếng tích tắc nhẹ khi tờ lịch lật; không có tiếng báo lỗi to, chỉ là công việc kiên nhẫn.",
+      "factIds": [
+        "fact-005",
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "automate",
+      "start": 24.8,
+      "duration": 7.3,
+      "visual": "Tờ lịch ở góc dừng ở \"Ngày 14\". Mình bấm chạy: bên phải, một trình duyệt tự bấm qua các bước rất nhanh, không có tay người; bộ đếm chạy 1→50, đồng hồ nhỏ ghi \"3 phút\". Mọi dòng xanh, trừ một dòng đỏ: \"Bước 37 · Giá mong đợi 120.000đ · Thực tế 210.000đ\". Máy quay đẩy nhẹ vào dòng đỏ, rồi một khung nhỏ hiện lại ô \"Đạt\" mình đã đánh dấu ở bước 37 hôm trước. Giữ yên khung hình chừng nửa giây.",
+      "narration": "Mình bấm chạy. Cả 50 bước xong trong ba phút… và máy báo đỏ: đúng bước 37, chỗ hôm trước mình đánh dấu \"đạt\"!",
+      "ttsNarration": "Mình bấm chạy. Cả năm mươi bước xong trong ba phút… và máy báo đỏ. Đúng bước ba mươi bảy, chỗ hôm trước mình đánh dấu đạt!",
+      "onScreenText": "Bước 37: giá hiện sai",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "mouse-click",
+        "error-beep"
+      ],
+      "sound": "Một tiếng \"cạch\" khi bấm chạy, rồi tiếng các bước tự chạy lướt nhanh; đến dòng đỏ thì một tiếng báo lỗi ngắn và mọi thứ khựng lại.",
+      "factIds": [
+        "fact-002",
+        "fact-005",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "turn",
+      "start": 32.1,
+      "duration": 5.1,
+      "visual": "Sáng sớm, màn hình kết quả tự động: hàng loạt dòng chuyển đỏ cùng lúc, bộ đếm \"12 bước báo đỏ\" màu cam. Máy quay đẩy nhanh một nhịp vào bộ đếm, rồi dừng. Hai tay POV rời bàn phím.",
+      "narration": "Một tuần sau, máy báo đỏ cả loạt: 12 bước! Ứng dụng hỏng hết rồi sao?",
+      "ttsNarration": "Một tuần sau, máy báo đỏ cả loạt. Mười hai bước! Ứng dụng hỏng hết rồi sao?",
+      "onScreenText": "Một tuần sau: 12 bước đỏ cùng lúc",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "error-beep",
+        "tension-hit"
+      ],
+      "sound": "Vài tiếng báo lỗi dồn liền nhau, rồi một tiếng trầm ngắn; sau đó im hẳn.",
+      "factIds": [
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "check",
+      "start": 37.2,
+      "duration": 7,
+      "visual": "Mình tự tay bấm lại trên trang thử: đăng nhập, thêm vào giỏ, thanh toán, mọi thứ chạy đúng, đơn hàng tạo bình thường. Rồi màn hình chia đôi: bên trái ảnh trang cũ với nút \"Thanh toán\", bên phải trang mới với cùng nút ấy giờ ghi \"Đặt hàng\"; trong code, một dòng có chữ \"Thanh toán\" được tô vàng.",
+      "narration": "Mình bấm tay thử lại: ứng dụng vẫn chạy đúng! Hoá ra nút \"Thanh toán\" đã đổi tên thành \"Đặt hàng\", còn code vẫn tìm chữ cũ.",
+      "ttsNarration": "Mình bấm tay thử lại: ứng dụng vẫn chạy đúng! Hoá ra nút thanh toán đã đổi tên thành đặt hàng, còn cốt vẫn tìm chữ cũ.",
+      "onScreenText": "Ứng dụng đúng, code kiểm thử đã cũ",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "mouse-click"
+      ],
+      "sound": "Tiếng chuột \"cạch\" chậm rãi theo từng bước bấm tay; yên tĩnh, tập trung.",
+      "factIds": [
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "maintain",
+      "start": 44.2,
+      "duration": 4.7,
+      "visual": "Chị Mai ghé sang, nhìn màn hình, gật đầu. Mình sửa đúng một dòng: \"Thanh toán\" → \"Đặt hàng\", bấm chạy lại; 12 dòng đỏ lần lượt chuyển xanh, bộ đếm về \"50/50\". Hàng loạt dòng đỏ chỉ chuyển xanh sau khi chị Mai nói xong câu đầu, để mỗi lúc chỉ có một điểm nhấn.",
+      "narration": "\"Máy chỉ làm đúng điều em dặn. Ứng dụng đổi thì code kiểm thử cũng phải sửa theo.\"",
+      "ttsNarration": "Máy chỉ làm đúng điều em dặn. Ứng dụng đổi thì cốt kiểm thử cũng phải sửa theo.",
+      "onScreenText": "Code kiểm thử cũng cần bảo trì",
+      "voice": "Trúc Ly",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "characters/coworker-mai.svg",
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "success-chime"
+      ],
+      "sound": "Giọng chị Mai điềm tĩnh; vài tiếng gõ phím ngắn khi sửa dòng code, rồi một tiếng \"ting\" nhẹ khi các dòng chuyển xanh.",
+      "factIds": [
+        "fact-003",
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "explore",
+      "start": 48.9,
+      "duration": 7.4,
+      "visual": "Mình cầm điện thoại thử (nhãn nhỏ góc màn hình \"Bản thử\") của ứng dụng bán hàng: nhập một cái tên có dấu thật dài, bật chế độ mạng chập chờn (biểu tượng sóng yếu), rồi đưa ngón tay lên nút \"Đặt hàng\". Bên cạnh, một tờ ghi chú nhỏ viết tay \"Nếu… thì sao?\" với ba dòng ý tưởng được gạch lần lượt.",
+      "narration": "Máy lo phần lặp lại, mình thử những điều chưa có trong danh sách: tên có dấu thật dài, mạng chập chờn, bấm nút hai lần thật nhanh…",
+      "onScreenText": "Kiểm thử khám phá: vừa nghĩ vừa thử",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "phone-tap"
+      ],
+      "sound": "Tiếng chạm màn hình điện thoại nhẹ, đều; nhịp chậm, tập trung.",
+      "factIds": [
+        "fact-002",
+        "fact-003",
+        "fact-004",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "found",
+      "start": 56.3,
+      "duration": 6,
+      "visual": "Ngón tay chạm \"Đặt hàng\" hai lần thật nhanh. Màn hình \"Đơn hàng của tôi\" hiện hai đơn giống hệt nhau, cùng giờ, cùng số tiền, mỗi đơn đều ghi \"Đã trừ tiền\"; nhãn \"Bản thử\" vẫn hiện ở góc, cho thấy đây là tiền thử, không phải khách thật. Hai đơn được khoanh viền cam. Máy quay đẩy nhẹ vào hai đơn. Giữ yên khung hình chừng nửa giây sau câu cuối.",
+      "narration": "Bấm \"Đặt hàng\" hai lần liền… ra hai đơn, trừ tiền hai lần. Danh sách 50 bước không hề có bước này.",
+      "ttsNarration": "Bấm đặt hàng hai lần liền… ra hai đơn, trừ tiền hai lần. Danh sách năm mươi bước không hề có bước này.",
+      "onScreenText": "Bấm 2 lần → 2 đơn hàng",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "phone-tap",
+        "error-beep"
+      ],
+      "sound": "Hai tiếng chạm liền nhau; một tiếng báo lỗi ngắn khi đơn thứ hai hiện ra.",
+      "factIds": [
+        "fact-004",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "report",
+      "start": 62.3,
+      "duration": 4.2,
+      "visual": "Quay về máy tính: phiếu báo lỗi \"Bấm Đặt hàng 2 lần tạo 2 đơn\" được gửi cho nhóm; ngay sau đó, trong danh sách kiểm tra tự động xuất hiện thêm dòng \"Bước 51: bấm Đặt hàng 2 lần → chỉ 1 đơn\", bộ đếm đổi thành \"51 bước\".",
+      "narration": "Mình báo lỗi cho nhóm, rồi thêm bước này để máy kiểm tra từ lần sau.",
+      "onScreenText": "Lỗi mới → thêm bước 51 cho máy",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "notification"
+      ],
+      "sound": "Tiếng gõ phím ngắn; tiếng \"ting\" khi phiếu báo lỗi được gửi đi.",
+      "factIds": [
+        "fact-001",
+        "fact-002",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "start": 66.5,
+      "duration": 6.4,
+      "visual": "Màn hình chia đôi bằng hình vẽ đơn giản: bên trái biểu tượng trình duyệt tự chạy với nhãn \"Máy: lặp lại, không mệt\", bên dưới dòng nhỏ \"làm đúng điều được dặn\"; bên phải bàn tay cầm điện thoại với nhãn \"Người: hỏi 'nếu… thì sao?'\". Hai nửa trượt lại gần, khớp với nhau như hai mảnh ghép.",
+      "narration": "Vậy ai hơn ai? Máy giỏi lặp lại, không mệt. Người giỏi hỏi: nếu làm khác đi thì sao? Cần cả hai.",
+      "onScreenText": "Không ai hơn ai: cần cả hai",
+      "assets": [
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh; một tiếng \"póc\" nhẹ khi hai mảnh ghép khớp vào nhau.",
+      "factIds": [
+        "fact-002",
+        "fact-003",
+        "fact-004",
+        "fact-006"
+      ]
+    },
+    {
+      "id": "question",
+      "start": 72.9,
+      "duration": 3.9,
+      "visual": "Quay lại bàn làm việc, màn hình hiện bộ kiểm tra tự động đang chạy xanh; thẻ câu hỏi hiện giữa màn hình.",
+      "narration": "Bạn thích tự tay tìm lỗi, hay viết code cho máy?",
+      "ttsNarration": "Bạn thích tự tay tìm lỗi, hay viết cốt cho máy?",
+      "onScreenText": "Bạn chọn kiểu nào? Bình luận nhé!",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh, chỉ một tiếng \"póc\" nhẹ khi thẻ câu hỏi hiện ra.",
+      "factIds": []
+    }
+  ],
+  "research": [
+    {
+      "id": "fact-001",
+      "claim": "Kiểm thử hồi quy (regression testing) là kiểm tra lại sau mỗi thay đổi phần mềm (kể cả sau khi sửa lỗi) để xác nhận thay đổi đó không gây ra vấn đề, kể cả ở những phần không bị sửa.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 (15/09/2024) §2.2.3: \"Regression testing confirms that no adverse consequences have been caused by a change, including a fix that has already been confirmation tested.\" Những hậu quả này \"could affect the same component where the change was made, other components in the same system, or even other connected systems.\" Định nghĩa trong ISTQB Glossary v3.4 (chép lại tại https://www.imbus.de/en/glossar/term/regression-testing): \"A type of change-related testing to detect whether defects have been introduced or uncovered in unchanged areas of the software.\" Trong video thể hiện bằng câu \"xem chức năng cũ còn chạy đúng không\" và chữ \"Sửa cái mới → kiểm tra lại cái cũ\"."
+    },
+    {
+      "id": "fact-002",
+      "claim": "Bộ kiểm thử hồi quy được chạy lại nhiều lần và lớn dần qua mỗi lần phát hành, nên rất nên tự động hoá; tự động hoá giúp giảm việc lặp lại bằng tay, tránh những sai sót đơn giản của con người nhờ chạy lần nào cũng như nhau, và cho người kiểm thử thêm thời gian để nghĩ ra những phép thử mới, sâu hơn.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.2.3: \"Regression test suites are run many times and generally the number of regression test cases will increase with each iteration or release, so regression testing is a strong candidate for automation.\" §6.2 (lợi ích): \"Time saved by reducing repetitive manual work (e.g., execute regression tests, re-enter the same test data, compare expected results vs actual results…\" và \"More time for testers to design new, deeper and more effective tests\". Nguồn nói \"tiết kiệm thời gian\", không nói \"rẻ\" — video không nói tự động hoá là rẻ hay miễn phí công sức. §6.2 (lợi ích) còn có: \"Prevention of simple human errors through greater consistency and repeatability (e.g., … tests are executed by a tool in the same order with the same frequency)\" — đây là nguồn cho cảnh slip và câu \"Máy giỏi lặp lại, không mệt\". §6.2 cũng nêu rủi ro \"Inaccurate estimations of time, costs, effort required to introduce a tool, maintain test scripts…\" — phần bảo trì được thể hiện ở các cảnh learn, turn, check, maintain, nguồn ở fact-006."
+    },
+    {
+      "id": "fact-003",
+      "claim": "Kiểm thử tự động không thay thế hoàn toàn kiểm thử của con người: dù tự động hoá nhiều, vẫn cần kiểm thử bằng tay, nhất là từ góc nhìn người dùng; dựa vào công cụ quá mức là bỏ qua tư duy phản biện của con người.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.1.4: \"Although DevOps comes with a high level of automated testing, manual testing – especially from the user's perspective – will still be needed.\" §6.2 (rủi ro): \"Using a test tool when manual testing is more appropriate.\" và \"Relying on a tool too much, e.g., ignoring the need of human critical thinking.\" Nguồn thứ hai: Martin Fowler, \"Exploratory Testing\" (18/11/2019), https://martinfowler.com/bliki/ExploratoryTesting.html: \"Even the best automated testing is inherently scripted testing - and that alone is not good enough.\""
+    },
+    {
+      "id": "fact-004",
+      "claim": "Kiểm thử khám phá (exploratory testing) là vừa nghĩ ra, vừa thực hiện, vừa đánh giá phép thử trong lúc người kiểm thử tìm hiểu sản phẩm; nó bổ sung cho các cách kiểm thử có kịch bản và giúp tìm ra những hành vi không có trong kịch bản nào.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §4.4.2: \"In exploratory testing, tests are simultaneously designed, executed, and evaluated while the tester learns about the test object.\" và \"Exploratory testing is also useful to complement other more formal test techniques… more effective if the tester is experienced, has domain knowledge and has a high degree of essential skills, like analytical skills, curiosity and creativeness\". Martin Fowler (https://martinfowler.com/bliki/ExploratoryTesting.html): \"Exploratory testing seeks to test the boundaries of the net, finding new behaviors that aren't in any of the scripts.\" Không có nguồn nào nói khám phá tìm được bao nhiêu lỗi — video không đưa con số."
+    },
+    {
+      "id": "fact-005",
+      "claim": "Kiểm thử tự động là viết kịch bản kiểm thử (code) để công cụ tự điều khiển phần mềm, ví dụ các công cụ như Selenium hay Playwright tự điều khiển trình duyệt web.",
+      "sourceUrl": "https://www.selenium.dev/documentation/",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Selenium docs: \"Selenium is an umbrella project for a range of tools and libraries that enable and support the automation of web browsers.\" và \"WebDriver drives a browser natively\". ISTQB CTFL Syllabus v4.0.1 §1.4.1: \"Manual and automated test scripts are created.\" Martin Fowler, \"Test Pyramid\" (https://martinfowler.com/bliki/TestPyramid.html): \"test automation meant tests that drove an application through its user-interface\". Playwright (https://playwright.dev/docs/intro): \"Playwright Test is an end-to-end test framework for modern web apps.\" Việc \"máy làm lại các bước người bấm tay\" là suy ra từ các nguồn này; độ tin cậy medium. Video không nêu tên công cụ."
+    },
+    {
+      "id": "fact-006",
+      "claim": "Kiểm thử tự động phải bỏ công để làm và để duy trì: kịch bản kiểm thử cần được bảo trì; các bài kiểm thử chạy qua giao diện dễ vỡ, một thay đổi của ứng dụng có thể làm hỏng nhiều bài kiểm thử cùng lúc và phải sửa lại; và một kết quả báo lỗi có thể hoá ra không phải lỗi thật của phần mềm.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §6.2: \"Each new tool will require effort to achieve real and lasting benefits (e.g., for tool introduction, maintenance and training).\" Rủi ro trong §6.2: \"Inaccurate estimations of time, costs, effort required to introduce a tool, maintain test scripts and change the existing manual test process.\" §2.1.4: \"Test automation requires additional resources and may be difficult to establish and maintain\". §5.5: \"the reported anomalies may turn out to be real defects or something else (e.g., false –positive result, change request)\". Nguồn thứ hai: Martin Fowler, \"Test Pyramid\" (1/5/2012), https://martinfowler.com/bliki/TestPyramid.html: \"Most importantly such tests are very brittle. An enhancement to the system can easily end up breaking lots of such tests, which then have to be re-recorded.\" và \"tests that run end-to-end through the UI are: brittle, expensive to write, and time consuming to run.\" Câu \"Máy chỉ làm đúng điều em dặn\" dựa thêm vào fact-003 (Fowler: \"Even the best automated testing is inherently scripted testing\"). Ví dụ đổi tên nút \"Thanh toán\" thành \"Đặt hàng\" làm 12 bước báo đỏ là chi tiết truyện (fact-007); video không đưa con số chung nào về chi phí hay thời gian bảo trì. Playwright docs (https://playwright.dev/docs/locators): \"Locate the element by its role of `button` with name \"Sign in\".\" và \"Find an element by the text it contains.\" — kiểm thử tìm nút theo chữ hiển thị, nên đổi chữ nút có thể làm kiểm thử báo đỏ dù ứng dụng vẫn đúng."
+    },
+    {
+      "id": "fact-007",
+      "claim": "Nhân vật \"mình\" (người kiểm thử mới vào nghề), chị Mai (trưởng nhóm kiểm thử), ứng dụng bán hàng, danh sách 50 bước, lần kiểm tra thứ 100, bước 37, việc đánh dấu theo thói quen, hai tuần học và viết code (tờ lịch Ngày 1 → Ngày 14), thời gian chạy vài phút (3 phút), việc máy báo đỏ ở bước 37 vì giá hiện sai (120.000đ thành 210.000đ), một tuần sau 12 bước báo đỏ vì nút \"Thanh toán\" đổi tên thành \"Đặt hàng\" trong khi ứng dụng vẫn đúng, việc sửa một dòng code cho khớp, các ý tưởng thử (tên có dấu dài, mạng chập chờn, bấm hai lần), lỗi bấm \"Đặt hàng\" hai lần tạo hai đơn và trừ tiền hai lần, và bước 51 là tình huống hư cấu để dẫn chuyện.",
+      "sourceUrl": "",
+      "accessedAt": "2026-11-14",
+      "status": "simulation",
+      "confidence": "high",
+      "notes": "Lỗi bấm hai lần tạo đơn trùng và việc đổi tên nút làm kiểm thử tự động báo đỏ là các tình huống minh hoạ do kịch bản đặt ra, không gắn với ứng dụng thật nào. Thời gian hai tuần, ba phút, một tuần và con số 12 bước chỉ là chi tiết truyện, không phải số liệu chung về nghề."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+01-hook 1.80
+02-standup 6.60
+03-ask 13.50
+04-answer 19.80
+05-guess 24.30
+06-checks 29.70
+07-routine 35.90
+08-found 41.90
+09-pushback 46.45
+10-doubt 50.90
+11-report 56.85
+12-repro 61.80
+13-fix 67.50
+14-takeaway 74.80
+15-question 80.30

@@ -1,0 +1,152 @@
+{
+  "pauses": {
+    "12": [
+      [
+        2.15,
+        0.35
+      ]
+    ],
+    "13": [
+      [
+        3.84,
+        0.3
+      ]
+    ],
+    "15": [
+      [
+        1.57,
+        0.2
+      ]
+    ],
+    "01": [
+      [
+        1.39,
+        0.15
+      ]
+    ],
+    "03": [
+      [
+        3.28,
+        0.2
+      ]
+    ],
+    "04": [
+      [
+        0.89,
+        0.4
+      ]
+    ],
+    "06": [
+      [
+        0.64,
+        0.3
+      ]
+    ],
+    "07": [
+      [
+        0.98,
+        0.6
+      ],
+      [
+        2,
+        0.5
+      ]
+    ],
+    "08": [
+      [
+        1.4,
+        0.2
+      ]
+    ]
+  },
+  "voiceDelay": {
+    "wait": 0.9
+  },
+  "pad": {
+    "hook": 0.3,
+    "chieu-nay": 0.3,
+    "bug": 0.6,
+    "hesitate": 0.3,
+    "speak-up": 0.35,
+    "send": 0.3,
+    "wait": 0.45,
+    "weigh": 0.35,
+    "tu": 0.3,
+    "decide": 0.4,
+    "mai": 0.5,
+    "next-day": 0.45,
+    "confirm": 0.4,
+    "takeaway": 0.5,
+    "question": 1
+  },
+  "capTop": 1240,
+  "capMax": 6,
+  "vol": {
+    "click": 0.35,
+    "clickSoft": 0.22,
+    "tap": 0.6,
+    "hit": 0.5,
+    "heart": 0.55,
+    "swivel": 0.6,
+    "typing": 0.45,
+    "tick": 0.3,
+    "err": 0.35,
+    "chime": 0.35,
+    "notif": 0.35,
+    "pop": 0.4,
+    "pen": 0.45,
+    "whoosh": 0.35,
+    "drone": 0.18,
+    "switch": 0.5,
+    "spring": 0.35,
+    "clock": 0.8
+  },
+  "compounds": [
+    "kiểm tra",
+    "kiểm thử",
+    "tính năng",
+    "trà sữa",
+    "chia tiền",
+    "phút chót",
+    "bỏ kèo",
+    "trừ tiền",
+    "mất tiền",
+    "cả nhóm",
+    "cập nhật",
+    "công tắc",
+    "phát hành",
+    "rủi ro",
+    "quyết định",
+    "nắm rõ",
+    "tìm lỗi",
+    "hôm sau",
+    "đúng giờ",
+    "rời nhóm",
+    "hai ngày",
+    "đã xong",
+    "bật đèn",
+    "chặn cửa",
+    "khoan đã",
+    "ổn ạ",
+    "sáng mai",
+    "anh quân",
+    "khách thật",
+    "tiền thật",
+    "hai chữ",
+    "chữ ổn",
+    "bản sửa",
+    "đưa lên",
+    "làm sẵn",
+    "đường thứ",
+    "thứ ba",
+    "anh tú",
+    "chị mai"
+  ],
+  "bed": {
+    "src": "../../../assets/audio/music/room-tone-pad--inhouse-20261120.wav",
+    "lufs": -36,
+    "dipDepth": 0.75,
+    "fadeOut": 1,
+    "fadeIn": 0
+  }
+}

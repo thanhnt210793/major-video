@@ -1,0 +1,99 @@
+{
+  "scenes": {
+    "01": {
+      "sceneId": "hook",
+      "voice": "Hải Đăng",
+      "ttsText": "Chỉ cần gõ hai chữ, ổn ạ… là sáng mai phát hành.",
+      "file": "01.wav"
+    },
+    "02": {
+      "sceneId": "chieu-nay",
+      "voice": "Hải Đăng",
+      "ttsText": "Phần cũ kiểm tra lại: xanh hết. Còn tính năng mới: rủ bạn đặt trà sữa, chia tiền.",
+      "file": "02.wav"
+    },
+    "03": {
+      "sceneId": "bug",
+      "voice": "Hải Đăng",
+      "ttsText": "Bốn bạn, mỗi người hai mươi lăm nghìn. Một bạn bỏ kèo phút chót… mà vẫn bị trừ tiền!",
+      "file": "03.wav"
+    },
+    "04": {
+      "sceneId": "hesitate",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình gõ ổn ạ… rồi xoá. Lỗi hiếm thôi mà? Nói ra, cả nhóm lại phải chờ.",
+      "file": "04.wav"
+    },
+    "05": {
+      "sceneId": "speak-up",
+      "voice": "Hải Đăng",
+      "ttsText": "Nhưng nếu im, khách thật sẽ mất tiền. Mình ghi rõ: ai bị, hay gặp không, nặng cỡ nào.",
+      "file": "05.wav"
+    },
+    "06": {
+      "sceneId": "send",
+      "voice": "Hải Đăng",
+      "ttsText": "Mình gửi. Rời nhóm phút chót vẫn bị trừ tiền. Ít gặp, nhưng mất tiền thật.",
+      "file": "06.wav"
+    },
+    "07": {
+      "sceneId": "wait",
+      "voice": "Hải Đăng",
+      "ttsText": "Một phút… hai phút… Rồi anh Quân nhắn. Họp nhanh năm phút nhé.",
+      "file": "07.wav"
+    },
+    "08": {
+      "sceneId": "weigh",
+      "voice": "Hải Đăng",
+      "ttsText": "Sửa phải mất hai ngày. Hoãn cả bản cập nhật thì phần đã xong cũng phải chờ. Cứ lên thì khách có thể mất tiền.",
+      "file": "08.wav"
+    },
+    "09": {
+      "sceneId": "tu",
+      "voice": "Quốc Tuấn",
+      "ttsText": "Còn đường thứ ba. Phần chia tiền anh có làm sẵn công tắc. Tắt riêng nó, các phần khác vẫn lên.",
+      "file": "09.wav"
+    },
+    "10": {
+      "sceneId": "decide",
+      "voice": "Thái Sơn",
+      "ttsText": "Cảm ơn em báo rõ. Sáng mai cứ lên, tạm tắt phần chia tiền nhé.",
+      "file": "10.wav"
+    },
+    "11": {
+      "sceneId": "mai",
+      "voice": "Trúc Ly",
+      "ttsText": "Chị thấy em gõ rồi xoá đấy. Ở nhóm mình, kiểm thử không chặn cửa, mà bật đèn cho cả nhóm cùng thấy.",
+      "file": "11.wav"
+    },
+    "12": {
+      "sceneId": "next-day",
+      "voice": "Hải Đăng",
+      "ttsText": "Sáng hôm sau, lên đúng giờ. Chia tiền nhóm… xin bỏ kèo vài hôm.",
+      "file": "12.wav"
+    },
+    "13": {
+      "sceneId": "confirm",
+      "voice": "Hải Đăng",
+      "ttsText": "Vài hôm sau, bản sửa được đưa lên. Mình thử lại đúng cảnh Lan rời nhóm… không bị trừ nữa. Lúc đó nhóm mới bật công tắc.",
+      "file": "13.wav"
+    },
+    "14": {
+      "sceneId": "takeaway",
+      "voice": "Hải Đăng",
+      "ttsText": "Trước ngày phát hành, người kiểm thử không chỉ tìm lỗi. Mình nói rõ rủi ro, để nhóm quyết định khi đã nắm rõ.",
+      "file": "14.wav"
+    },
+    "15": {
+      "sceneId": "question",
+      "voice": "Hải Đăng",
+      "ttsText": "Nếu là bạn, bạn gõ ổn ạ… hay gõ khoan đã?",
+      "file": "15.wav"
+    }
+  },
+  "provider": "VieNeu-TTS",
+  "sdkVersion": "3.8.3",
+  "voice": "Hải Đăng",
+  "storyboard": "content\\it\\tester-truoc-ngay-phat-hanh\\storyboard.json",
+  "updatedAt": "2026-11-19T17:59:55+00:00"
+}

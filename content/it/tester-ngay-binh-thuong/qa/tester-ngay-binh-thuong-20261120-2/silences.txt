@@ -1,0 +1,4 @@
+[Parsed_silencedetect_0 @ 0000016d6279e540] silence_start: 39.358271
+[Parsed_silencedetect_0 @ 0000016d6279e540] silence_end: 40.445833 | silence_duration: 1.087562
+frame= 1253 fps=0.0 q=-0.0 size=N/A time=00:00:42.64 bitrate=N/A speed=81.8x elapsed=0:00:00.52    [Parsed_silencedetect_0 @ 0000016d6279e540] silence_start: 72.940729
+[Parsed_silencedetect_0 @ 0000016d6279e540] silence_end: 74.166667 | silence_duration: 1.225937

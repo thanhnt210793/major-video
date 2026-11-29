@@ -1,0 +1,228 @@
+{
+  "items": [
+    {
+      "type": "narration",
+      "files": "videos/it/tester-ngay-binh-thuong/assets/voice/01.wav … 15.wav (+ assets/voice-norm/ = same clips, static gain to −13.5 LUFS)",
+      "source": "VieNeu-TTS v3 Turbo, SDK 3.8.3; giọng mẫu Hải Đăng (cảnh 10, 11, 13, 14, 15, 1, 2, 3, 5, 6, 7, 8); Quốc Tuấn (cảnh 12, 9); Trúc Ly (cảnh 4)",
+      "sourceUrl": "https://github.com/pnnbao97/VieNeu-TTS",
+      "license": "Apache-2.0 (mã nguồn và trọng số); theo model card v3 Turbo, âm thanh từ giọng mẫu được dùng cho nội dung thương mại",
+      "attribution": "Không bắt buộc trong âm thanh",
+      "notes": "Tạo trên máy, 0 USD; chỉ giọng mẫu, không nhân bản giọng."
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/soft-pop--freesound-447910.mp3",
+      "description": "sound effect (cartoon \"plop\" pop, 0.24 s)",
+      "source": "Breviceps, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Breviceps/sounds/447910/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        15
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/chair-swivel--freesound-125139.mp3",
+      "description": "sound effect (desk chair squeak, 0.56 s)",
+      "source": "connersaw8, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/connersaw8/sounds/125139/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        2
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/whoosh--freesound-585257.mp3",
+      "description": "sound effect (short swoosh, 0.45 s)",
+      "source": "lesaucisson, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/lesaucisson/sounds/585257/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        2,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/pen-strike--freesound-667399.mp3",
+      "description": "sound effect (short pen scribble, 0.49 s)",
+      "source": "MasterSuite, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/MasterSuite/sounds/667399/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        3,
+        6
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/keyboard-typing--freesound-447909.mp3",
+      "description": "sound effect (office keyboard typing, 3.8 s)",
+      "source": "Breviceps, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Breviceps/sounds/447909/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        3,
+        6,
+        11
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/notification--freesound-740423.mp3",
+      "description": "sound effect (short synth message ping, 0.32 s)",
+      "source": "AnthonyRox, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/AnthonyRox/sounds/740423/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        3,
+        4,
+        7,
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/clock-tick--freesound-212181.mp3",
+      "description": "sound effect (wall clock ticking, loopable, 4 s)",
+      "source": "OwlStorm, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/OwlStorm/sounds/212181/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        5
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/clock-tick--freesound-403001.mp3",
+      "description": "sound effect (tick-tock loop, 2 s)",
+      "source": "KaosMakinesi, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/KaosMakinesi/sounds/403001/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        5
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/kenney/tap--kenney-interface-sounds-click_001.ogg",
+      "description": "sound effect (Audio/click_001.ogg, UI click 0.1 s)",
+      "source": "Kenney, Interface Sounds pack",
+      "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0 1.0 (`audio/sfx/kenney/License.txt`)",
+      "attributionRequired": "No",
+      "platformLimits": "None",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        7,
+        8,
+        10,
+        13
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/error-beep--freesound-145287.mp3",
+      "description": "sound effect (software error buzz, 0.37 s)",
+      "source": "Kuru23, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Kuru23/sounds/145287/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        8,
+        10
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/comedic-huh--freesound-812300.mp3",
+      "description": "sound effect (male voice confused \"huh\", 0.35 s)",
+      "source": "Sadiquecat, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Sadiquecat/sounds/812300/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        9
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/heartbeat--freesound-22440.mp3",
+      "description": "sound effect (single clean beat, 0.66 s; repeat at any tempo)",
+      "source": "Lunardrive, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Lunardrive/sounds/22440/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        10
+      ]
+    },
+    {
+      "type": "sfx",
+      "file": "assets/audio/sfx/success-chime--freesound-538147.mp3",
+      "description": "sound effect (digital correct-answer bell, 1.6 s)",
+      "source": "Fupicat, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Fupicat/sounds/538147/",
+      "license": "CC0 1.0",
+      "attributionRequired": "No",
+      "platformLimits": "None (keep the source URL for any Content ID dispute)",
+      "licenseRecorded": "2026-10-26",
+      "usedInFrames": [
+        12,
+        13
+      ]
+    },
+    {
+      "type": "music",
+      "file": "assets/audio/music/room-tone-bed--inhouse-tester-20261120.wav",
+      "perVideo": "videos/it/tester-ngay-binh-thuong/assets/bgm/bed.wav (cut to length, −36 LUFS, dips baked in by tools/make-bed.sh)",
+      "description": "music bed / room tone (95 s, mono 48 kHz, −33 LUFS: soft brown noise 70–650 Hz + very quiet A2/E3/A3 sine pad with slow tremolo; no melody)",
+      "source": "In-house, self-generated with FFmpeg 9.0.2 lavfi (`anoisesrc` + `sine`, recipe in `videos/it/tester-ngay-binh-thuong/tools/make-bed.sh`) for it/tester-ngay-binh-thuong; no third-party material",
+      "sourceUrl": "— (generated locally)",
+      "license": "Channel-owned original (no third-party rights)",
+      "attributionRequired": "No",
+      "platformLimits": "None",
+      "licenseRecorded": "2026-11-20"
+    }
+  ]
+}

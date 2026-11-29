@@ -1,0 +1,193 @@
+<template>
+<style>
+
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Regular.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Medium.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Bold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-style:normal;font-display:block;src:url("assets/fonts/JetBrainsMono-Variable.ttf") format("truetype");}
+#root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;font-family:"Be Vietnam Pro";color:#F5EFE4;}
+.f13-ground{position:absolute;inset:0;background:#0F1E33;}
+.f13-zoom{position:absolute;inset:0;}
+.f13-pan{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f13-wall{position:absolute;left:0;top:0;width:2400px;height:1920px;}
+.f13-fg{position:absolute;inset:0;}
+.f13-screen{position:absolute;left:68px;top:258px;width:944px;height:724px;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#152B47,#0D1B2E);}
+.f13-sbar{position:absolute;left:0;right:0;top:0;height:50px;padding:0 22px;display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;color:#B8C4D3;background:rgba(7,13,23,0.6);}
+.f13-sbar .clk{font-size:30px;font-weight:800;color:#F5EFE4;}
+.f13-tag{position:absolute;left:60px;right:60px;top:126px;margin:0 auto;width:fit-content;max-width:960px;text-align:center;font-size:44px;line-height:1.22;font-weight:800;padding:14px 34px;border-radius:30px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;box-shadow:0 10px 30px rgba(0,0,0,0.35);}
+.f13-card{position:absolute;border-radius:20px;background:#1B2E4A;border:3px solid #14B8A6;padding:18px 24px;}
+.f13-pill{position:absolute;font-weight:800;border-radius:100px;white-space:nowrap;}
+.f13-who{position:absolute;left:24px;font-size:28px;font-weight:700;color:#14B8A6;}
+.f13-bub{position:absolute;left:24px;max-width:800px;padding:14px 24px;border-radius:8px 26px 26px 26px;background:#24395A;font-size:36px;font-weight:600;line-height:1.28;color:#F5EFE4;}
+.f13-bub.me{left:auto;right:24px;border-radius:26px 8px 26px 26px;background:#14B8A6;color:#0F1E33;}
+.f13-comp{position:absolute;left:18px;right:18px;bottom:18px;height:100px;display:flex;gap:16px;}
+.f13-inp{flex:1;border-radius:20px;background:#0A1322;border:3px solid rgba(245,239,228,0.18);display:flex;align-items:center;padding:0 24px;font-size:44px;font-weight:700;color:#F5EFE4;white-space:nowrap;overflow:hidden;}
+.f13-caret{display:inline-block;width:4px;height:48px;background:#14B8A6;margin-left:4px;}
+.f13-send{width:150px;border-radius:20px;background:#14B8A6;color:#0F1E33;font-size:36px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.f13-dots{display:inline-flex;gap:8px;margin-left:10px;vertical-align:middle;}
+.f13-dots i{width:12px;height:12px;border-radius:50%;background:#B8C4D3;display:inline-block;}
+.f13-pscr{position:absolute;left:196px;top:176px;width:688px;height:1388px;border-radius:74px;overflow:hidden;background:#F5EFE4;color:#0F1E33;}
+.f13-av{width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800;color:#F5EFE4;flex:none;}
+.f13-mrow{position:absolute;left:40px;right:40px;height:120px;display:flex;align-items:center;gap:24px;font-size:40px;font-weight:700;border-bottom:3px solid #E2DACB;}
+.f13-mrow .amt{margin-left:auto;font-weight:800;}
+.f13-name{position:absolute;top:1120px;transform:translateX(-50%);white-space:nowrap;padding:4px 18px !important;text-align:center;font-size:28px;font-weight:800;color:#F5EFE4;background:rgba(15,30,51,0.82);border-radius:100px;padding:4px 0;}
+.f13-board{position:absolute;left:60px;top:262px;width:960px;height:470px;border-radius:22px;background:#EDE6D8;border:12px solid #2C4262;box-shadow:0 18px 40px rgba(0,0,0,0.45);}
+.f13-note{position:absolute;border-radius:10px;background:#FFFDF7;color:#0F1E33;box-shadow:0 8px 18px rgba(0,0,0,0.22);padding:20px 24px 18px;}
+.f13-note .band{position:absolute;left:0;right:0;top:0;height:14px;border-radius:10px 10px 0 0;}
+.f13-note .t{font-size:34px;font-weight:800;line-height:1.2;margin-top:8px;}
+.f13-note .c{font-size:28px;font-weight:700;line-height:1.25;color:#B23A33;margin-top:12px;}
+.f13-sw{position:relative;width:132px;height:68px;border-radius:40px;background:#3FB68B;flex:none;}
+.f13-sw i{position:absolute;top:7px;left:71px;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,0.3);}
+.f13-lbl{position:absolute;font-size:32px;font-weight:800;padding:8px 22px;border-radius:100px;background:#1B2E4A;border:3px solid #14B8A6;color:#F5EFE4;white-space:nowrap;}
+
+
+</style>
+<div id="root" data-composition-id="13-confirm" data-width="1080" data-height="1920" data-duration="7.2">
+  <div id="f13-ground" class="f13-ground clip" data-start="0" data-duration="7.2" data-track-index="0"></div>
+
+  <div id="f13-zoom" class="f13-zoom clip" data-start="0" data-duration="7.2" data-track-index="1">
+    <div id="f13-wall" class="f13-wall" style="transform:translateX(-500px);"><svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" width="2400" height="1920" viewBox="0 0 2400 1920">
+  <defs>
+    <linearGradient id="f13-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2D48"/><stop offset="1" stop-color="#0F1E33"/></linearGradient>
+    <radialGradient id="f13-sun" cx="0.38" cy="0.12" r="0.5"><stop offset="0" stop-color="#F5EFE4" stop-opacity="0.13"/><stop offset="1" stop-color="#F5EFE4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="2400" height="1920" fill="url(#f13-wall)"/>
+  <rect width="2400" height="1920" fill="url(#f13-sun)"/>
+  <g transform="translate(760 110)"><rect width="330" height="430" rx="12" fill="#F5EFE4" fill-opacity="0.07" stroke="#F5EFE4" stroke-opacity="0.12" stroke-width="4"/><path d="M165 0v430 M0 215h330" stroke="#F5EFE4" stroke-opacity="0.12" stroke-width="4"/></g>
+  <g transform="translate(1500 380)"><rect x="0" y="80" width="300" height="16" rx="6" fill="#2C4262"/><rect x="40" y="10" width="70" height="70" rx="12" fill="#14B8A6" fill-opacity="0.5"/><path d="M75 10 C 60 -30 90 -40 75 -60 M75 10 C 95 -20 110 -10 120 -40 M75 10 C 50 -10 40 -30 30 -35" stroke="#3FB68B" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="150" y="30" width="110" height="50" rx="6" fill="#F5EFE4" fill-opacity="0.18"/></g>
+</svg></div>
+    <svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" width="2400" height="1920" viewBox="0 0 2400 1920"><rect x="0" y="1150" width="2400" height="770" fill="#22344F"/><rect x="0" y="1150" width="2400" height="6" fill="#2C4262"/></svg>
+    
+    <div id="f13-phone" style="position:absolute;left:0;top:0;width:1080px;height:1920px;">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;">
+  <g >
+    <path d="M30 1720 C 60 1540 92 1330 112 1160 C 116 1128 150 1118 176 1130 L 200 1400 L 190 1650 Z" fill="#D9A07E" stroke="#CF9572" stroke-width="3"/>
+  </g><g transform="translate(1080 0) scale(-1 1)">
+    <path d="M30 1720 C 60 1540 92 1330 112 1160 C 116 1128 150 1118 176 1130 L 200 1400 L 190 1650 Z" fill="#D9A07E" stroke="#CF9572" stroke-width="3"/>
+  </g>
+</svg>
+      <svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect x="164" y="164" width="752" height="1440" rx="102" fill="#050A12" fill-opacity="0.55"/>
+  <rect x="170" y="150" width="740" height="1440" rx="96" fill="#070D17" stroke="#F5EFE4" stroke-opacity="0.16" stroke-width="3"/>
+  <rect x="470" y="190" width="140" height="34" rx="17" fill="#000"/>
+</svg>
+      <div id="f13-pscr" class="f13-pscr"><div style="position:absolute;left:0;right:0;top:0;height:86px;display:flex;align-items:center;justify-content:space-between;padding:20px 70px 0;font-size:30px;font-weight:700;"><span id="f13-ptime">10:15</span><span style="display:flex;align-items:flex-end;gap:6px;height:34px;"><span style="width:9px;height:14px;border-radius:2px;background:#0F1E33;display:inline-block;"></span><span style="width:9px;height:20px;border-radius:2px;background:#0F1E33;display:inline-block;"></span><span style="width:9px;height:26px;border-radius:2px;background:#0F1E33;display:inline-block;"></span><span style="width:9px;height:32px;border-radius:2px;background:#0F1E33;display:inline-block;"></span></span></div><div style="position:absolute;right:40px;top:100px;font-size:34px;font-weight:800;color:#0F1E33;background:#F2A93B;padding:6px 22px;border-radius:100px;">Bản thử · tiền thử</div>
+      <div style="position:absolute;left:40px;right:40px;top:210px;">
+    <div style="font-size:30px;font-weight:700;color:#4A5568;">Chia tiền nhóm</div>
+    <div style="font-size:54px;font-weight:800;margin-top:4px;">Nhóm “Trà sữa”</div></div>
+  <div id="f13-m0" class="f13-mrow" style="top:360px;"><span class="f13-av" style="background:#14B8A6;">M</span><span>Mình</span><span id="f13-amt0" class="amt">25.000đ</span></div><div id="f13-m1" class="f13-mrow" style="top:484px;opacity:0.4;"><span class="f13-av" style="background:#C0629B;">L</span><span>Lan</span><span id="f13-amt1" class="amt">25.000đ</span></div><div id="f13-m2" class="f13-mrow" style="top:608px;"><span class="f13-av" style="background:#4A6FA5;">H</span><span>Huy</span><span id="f13-amt2" class="amt">25.000đ</span></div><div id="f13-m3" class="f13-mrow" style="top:732px;"><span class="f13-av" style="background:#D9822B;">V</span><span>Vy</span><span id="f13-amt3" class="amt">25.000đ</span></div>
+  <div id="f13-left" style="position:absolute;left:40px;right:40px;top:870px;text-align:center;font-size:36px;font-weight:800;color:#4A5568;background:#E2DACB;border-radius:18px;padding:16px;">Lan đã rời nhóm</div>
+      <div id="f13-cnt" class="f13-pill" style="left:40px;top:100px;font-size:34px;padding:6px 22px;background:#3FB68B;color:#0F1E33;opacity:0;">Thử lại <span id="f13-n">1</span>/5</div>
+      <div id="f13-green" style="position:absolute;left:40px;right:40px;top:950px;border-radius:22px;background:#DDF3EA;border:5px solid #3FB68B;padding:18px;text-align:center;font-size:44px;font-weight:800;color:#1F7A58;opacity:0;">Lan: không trừ tiền</div></div>
+      <div id="f13-fg"><svg style="position:absolute;left:0;top:0;" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><g >
+    <path d="M-60 1920 L-60 1640 C 20 1600 120 1560 190 1585 L 330 1760 L 330 1920 Z" fill="#1B2E4A"/>
+    <path d="M-60 1660 C 20 1620 120 1580 190 1605" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <rect x="132" y="1150" width="74" height="48" rx="24" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-6 169 1174)"/>
+    <rect x="128" y="1222" width="78" height="50" rx="25" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-4 167 1247)"/>
+    <rect x="130" y="1296" width="76" height="48" rx="24" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-2 168 1320)"/>
+    <path d="M40 1700 C 20 1560 70 1420 175 1372 L 215 1380 C 240 1470 245 1560 210 1640 C 170 1700 100 1730 40 1700 Z" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+    <g transform="rotate(-38 220 1560)">
+      <rect x="196" y="1408" width="62" height="200" rx="31" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+      <ellipse cx="227" cy="1438" rx="20" ry="24" fill="#F4D3BC"/>
+    </g>
+  </g><g transform="translate(1080 0) scale(-1 1)">
+    <path d="M-60 1920 L-60 1640 C 20 1600 120 1560 190 1585 L 330 1760 L 330 1920 Z" fill="#1B2E4A"/>
+    <path d="M-60 1660 C 20 1620 120 1580 190 1605" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <rect x="132" y="1150" width="74" height="48" rx="24" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-6 169 1174)"/>
+    <rect x="128" y="1222" width="78" height="50" rx="25" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-4 167 1247)"/>
+    <rect x="130" y="1296" width="76" height="48" rx="24" fill="#E8B48F" stroke="#CF9572" stroke-width="3" transform="rotate(-2 168 1320)"/>
+    <path d="M40 1700 C 20 1560 70 1420 175 1372 L 215 1380 C 240 1470 245 1560 210 1640 C 170 1700 100 1730 40 1700 Z" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+    <g transform="rotate(-38 220 1560)">
+      <rect x="196" y="1408" width="62" height="200" rx="31" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+      <ellipse cx="227" cy="1438" rx="20" ry="24" fill="#F4D3BC"/>
+    </g>
+  </g></svg></div>
+      
+    </div>
+  </div>
+  <div id="f13-ov" class="f13-fg clip" data-layout-allow-overlap data-start="0" data-duration="7.2" data-track-index="3"><div id="f13-day" class="f13-pill" style="left:0;right:0;margin:0 auto;width:fit-content;top:120px;font-size:50px;padding:12px 40px;background:#F5EFE4;color:#0F1E33;">Vài hôm sau · bản sửa</div>
+      <div id="f13-desk" style="position:absolute;inset:0;opacity:0;background:linear-gradient(180deg,#1A2D48 0px,#0F1E33 1100px,#2C4262 1100px,#2C4262 1120px,#22344F 1120px);">
+        <div style="position:absolute;left:50px;top:330px;width:980px;height:640px;border-radius:30px;background:#070D17;border:3px solid rgba(245,239,228,0.16);"></div>
+        <svg width="1080" height="200" viewBox="0 0 1080 200" style="position:absolute;left:0;top:960px;"><polygon points="20,10 1060,10 1080,150 0,150" fill="#16263D" stroke="#0A1424" stroke-width="4"/><rect x="420" y="40" width="240" height="70" rx="12" fill="#2C4262"/></svg>
+        <div id="f13-adm" style="position:absolute;border-radius:24px;overflow:hidden;background:#0A1322;border:4px solid #14B8A6;box-shadow:0 20px 50px rgba(0,0,0,0.55);left:90px;top:370px;width:900px;">
+  <div style="height:58px;background:#16263D;display:flex;align-items:center;gap:10px;padding:0 20px;font-size:28px;font-weight:700;color:#B8C4D3;"><i style="width:14px;height:14px;border-radius:50%;background:#E5534B;display:inline-block;"></i><i style="width:14px;height:14px;border-radius:50%;background:#F2A93B;display:inline-block;"></i><i style="width:14px;height:14px;border-radius:50%;background:#3FB68B;display:inline-block;"></i><span style="margin-left:10px;">Máy anh Tú · Trang quản lý</span></div>
+  <div style="padding:22px 30px;">
+    <div style="font-size:30px;font-weight:700;color:#B8C4D3;margin-bottom:14px;">Công tắc tính năng</div>
+    <div style="display:flex;align-items:center;gap:22px;padding:18px 0;border-bottom:2px solid rgba(245,239,228,0.1);font-size:40px;font-weight:800;opacity:0.55;"><span>Đặt món</span><span style="margin-left:auto;font-size:30px;color:#3FB68B;">Bật</span><div id="f13-adm-s0" class="f13-sw" style=""><i id="f13-adm-s0-k" style=""></i></div></div>
+    <div style="display:flex;align-items:center;gap:22px;padding:18px 0;font-size:40px;font-weight:800;"><span>Chia tiền nhóm</span><span id="f13-adm-st" style="margin-left:auto;font-size:30px;color:#B8C4D3;">Tắt</span><div id="f13-adm-sw" class="f13-sw" style="background:#8796A9;"><i id="f13-adm-sw-k" style="transform:translateX(-64px);"></i></div></div>
+  </div></div>
+        <div style="position:absolute;left:110px;top:800px;font-size:34px;font-weight:700;color:#B8C4D3;opacity:0.8;">Phần cũ: 118/118 đạt</div>
+        <svg id="f13-cfa" width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:250px;top:1470px;opacity:0;overflow:visible;">
+  <path d="M10 80 L40 20 L70 80 Z" fill="#F2A93B"/><path d="M40 20 l-6 -14 M52 26 l14 -10 M30 30 l-16 -6" stroke="#14B8A6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="86" cy="16" r="7" fill="#14B8A6"/><rect x="94" y="40" width="14" height="8" rx="3" fill="#E5534B" transform="rotate(30 100 44)"/><circle cx="104" cy="70" r="5" fill="#F5EFE4"/><rect x="70" y="2" width="12" height="7" rx="3" fill="#3FB68B"/></svg><svg id="f13-cfb" width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:720px;top:1500px;opacity:0;overflow:visible;">
+  <path d="M10 80 L40 20 L70 80 Z" fill="#F2A93B"/><path d="M40 20 l-6 -14 M52 26 l14 -10 M30 30 l-16 -6" stroke="#14B8A6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="86" cy="16" r="7" fill="#14B8A6"/><rect x="94" y="40" width="14" height="8" rx="3" fill="#E5534B" transform="rotate(30 100 44)"/><circle cx="104" cy="70" r="5" fill="#F5EFE4"/><rect x="70" y="2" width="12" height="7" rx="3" fill="#3FB68B"/></svg>
+        <svg id="f13-cup" width="210" height="285" viewBox="0 0 140 190" style="position:absolute;left:430px;top:1440px;overflow:visible;">
+  <path d="M84 4 L74 52" stroke="#E5534B" stroke-width="9" stroke-linecap="round"/>
+  <rect x="14" y="44" width="112" height="22" rx="10" fill="#14B8A6"/>
+  <path d="M22 66 L118 66 L106 182 Q104 188 98 188 L42 188 Q36 188 34 182 Z" fill="#E9CFA9" stroke="#B98F5E" stroke-width="4"/>
+  <circle cx="46" cy="160" r="7" fill="#3A2A22"/><circle cx="64" cy="170" r="7" fill="#3A2A22"/><circle cx="84" cy="162" r="7" fill="#3A2A22"/><circle cx="98" cy="172" r="7" fill="#3A2A22"/><circle cx="56" cy="176" r="7" fill="#3A2A22"/>
+  <ellipse cx="54" cy="108" rx="6" ry="8" fill="#1A1412"/><ellipse cx="86" cy="108" rx="6" ry="8" fill="#1A1412"/><path d="M60 126 q10 10 20 0" stroke="#1A1412" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path id="f13-cup-arm" d="M118 100 q22 -10 26 -34" stroke="#B98F5E" stroke-width="8" fill="none" stroke-linecap="round"/></svg></div><div id="f13-tag" class="f13-tag" style="opacity:0;top:126px;font-size:40px;">Thử lại 5/5: không bị trừ<br>Chia tiền nhóm: Bật</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function () {
+  const P = "f13-";
+  const $ = (s) => document.getElementById(P + s);
+  const tl = gsap.timeline({ paused: true });
+  const D = 7.2;
+  const PAR = 0.55;
+  const has = (s) => !!$(s);
+  gsap.set($("zoom"), { scale: 1, transformOrigin: "540px 900px" });
+  if (has("pan")) { gsap.set($("pan"), { x: 0 }); gsap.set($("wall"), { x: 0 }); }
+  if (has("phone")) gsap.set($("phone"), { x: 76, y: 150, scale: 0.86, transformOrigin: "0 0" });
+  if (has("fg") && false) gsap.set($("fg"), { y: 0 });
+  const pan = (to, at, dur = 1.2) => {
+    tl.to($("pan"), { x: -to, duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("wall"), { x: to * (1 - PAR), duration: dur, ease: "sine.inOut" }, at);
+    tl.to($("zoom"), { filter: "blur(6px)", duration: dur * 0.45, ease: "power1.in" }, at);
+    tl.to($("zoom"), { filter: "blur(0px)", duration: dur * 0.55, ease: "power1.out" }, at + dur * 0.45);
+  };
+  const hands = (to, at, dur = 0.6) => tl.to($("fg"), { y: to * 900, duration: dur, ease: to ? "power2.in" : "power3.out" }, at);
+  const zoom = (sc, at, dur = 1.2, ease = "sine.inOut") => tl.to($("zoom"), { scale: sc, duration: dur, ease }, at);
+  const origin = (x, y, at = 0) => tl.set($("zoom"), { transformOrigin: x + "px " + y + "px" }, at);
+  const typing = (at, dur) => { for (let k = 0, t = at; t < at + dur; k++, t += 0.12) { const h = $(k % 2 ? "hand-l" : "hand-r"); if (h) { tl.to(h, { y: -8, duration: 0.05 }, t); tl.to(h, { y: 0, duration: 0.06 }, t + 0.06); } const key = $("key-" + (1 + (k * 3) % 3) + "-" + ((k * 5 + 3) % 14)); if (key) { tl.to(key, { fill: "#14B8A6", duration: 0.03 }, t); tl.to(key, { fill: "#2E4566", duration: 0.08 }, t + 0.08); } } };
+  const press = (id, at, col = "#14B8A6") => { const k = $(id); if (k) { tl.to(k, { fill: col, duration: 0.03 }, at); tl.to(k, { fill: "#2E4566", duration: 0.2 }, at + 0.15); } };
+  const breathe = () => { if (has("hand-l")) { tl.to($("hand-l"), { y: -3, duration: 1.5, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor(D / 1.5) - 1) }, 0); } };
+  const pop = (el, at, from = 0.7) => tl.fromTo(el, { opacity: 0, scale: from }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, at);
+  const fadeIn = (el, at, dur = 0.4) => tl.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: dur, ease: "power3.out" }, at);
+  const show = (el, at) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power3.out" }, at);
+  const hide = (el, at, dur = 0.2) => tl.to(el, { opacity: 0, duration: dur, ease: "power2.in" }, at);
+  const txt = (el, at, t) => tl.set(el, { textContent: t }, at);
+  const blink = (el, from, to, per = 0.5) => { for (let t = from, k = 0; t < to; t += per, k++) tl.set(el, { opacity: k % 2 ? 1 : 0 }, t); };
+  const dots = (from, to) => { for (let t = from; t < to; t += 0.6) [0, 1, 2].forEach((k) => { tl.to($("d" + k), { y: -6, duration: 0.15, ease: "sine.out" }, t + k * 0.12); tl.to($("d" + k), { y: 0, duration: 0.15, ease: "sine.in" }, t + k * 0.12 + 0.15); }); };
+  const nod = (head, at, deg = 4) => tl.to($(head), { rotation: deg, y: 6, transformOrigin: "50% 90%", duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, at);
+  const look = (eyes, at, x, y = 0, dur = 0.3) => tl.to($(eyes), { x, y, duration: dur, ease: "power2.inOut" }, at);
+  const pulseAv = (from, to) => { if (!has("av")) return; for (let t = from; t < to - 0.3; t += 0.6) tl.fromTo($("av"), { scale: 1 }, { scale: 1.12, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, t); };
+  const blinkEyes = (eyes, at) => tl.to($(eyes), { scaleY: 0.1, transformOrigin: "50% 50%", duration: 0.06, yoyo: true, repeat: 1 }, at);
+
+  tl.fromTo($("tag"), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 3.96);
+  tl.fromTo($("phone"), { y: 190 }, { y: 150, duration: 0.5, ease: "power3.out" }, 0);
+  hide($("day"), 2.08, 0.3);
+  txt($("amt1"), 0, "đã rời · …"); tl.set($("amt1"), { color: "#4A5568" }, 0);
+  pop($("cnt"), 2.38, 0.9);
+  txt($("n"), 2.85, "2"); txt($("n"), 3.12, "3"); txt($("n"), 3.39, "4"); txt($("n"), 3.66, "5");
+  txt($("amt1"), 3.66, "đã rời · 0đ"); tl.set($("amt1"), { color: "#1F7A58" }, 3.66);
+  pop($("green"), 3.66, 0.9);
+  origin(540, 1000); zoom(1.1, 3.66, 1.0, "sine.inOut");
+  tl.to($("zoom"), { opacity: 0, duration: 0.35, ease: "power2.in" }, 5.12);
+  hide($("cnt"), 5.12, 0.3);
+  tl.to($("desk"), { opacity: 1, duration: 0.35, ease: "power3.out" }, 5.37);
+  tl.to($("adm-sw-k"), { x: 0, duration: 0.2, ease: "power2.inOut" }, 5.92);
+  tl.to($("adm-sw"), { backgroundColor: "#3FB68B", duration: 0.2 }, 5.92);
+  txt($("adm-st"), 5.97, "Bật"); tl.set($("adm-st"), { color: "#3FB68B" }, 5.97);
+  pop($("cfa"), 6.02, 0.5); pop($("cfb"), 6.12, 0.5);
+  tl.fromTo($("cup"), { y: 0 }, { y: -90, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 5 }, 6.02);
+  tl.to({}, { duration: D }, 0);
+  window.__timelines["13-confirm"] = tl;
+})();
+</script>
+</template>

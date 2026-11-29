@@ -1,0 +1,446 @@
+{
+  "title": "POV: Một ngày bình thường làm kiểm thử — một câu hỏi lúc 9 giờ, một lỗi lúc 3 giờ chiều",
+  "status": "approved",
+  "language": "vi-VN",
+  "durationSeconds": 66.96,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "learningObjective": "Thấy một ngày làm việc bình thường của người kiểm thử phần mềm: đọc kỹ yêu cầu, hỏi ngay chỗ chưa rõ, thử ở sát các mốc dễ sai, và báo lỗi rõ đến mức lập trình viên làm theo là thấy lỗi — vì người kiểm thử và lập trình viên cùng một đội.",
+  "closingQuestion": "Nếu là bạn, bạn sẽ hỏi thêm câu gì về dòng yêu cầu này?",
+  "format": "Tập \"Một ngày bình thường\" trong loạt năm tập về người kiểm thử phần mềm. POV một người kiểm thử trẻ (\"mình\") ở công ty làm ứng dụng đặt đồ ăn chung chung, dùng lại bối cảnh bàn làm việc và chị Mai (trưởng nhóm kiểm thử) của các video IT trước; anh Tú (lập trình viên) chỉ xuất hiện qua khung chat. Giọng ấm, gần gũi, hài nhẹ ở cảnh \"trên máy anh vẫn chạy\", không chê ai.",
+  "hook": {
+    "pattern": "curiosity-question",
+    "promise": "Dòng yêu cầu \"miễn phí giao hàng cho đơn từ 200.000đ\" tính trước hay sau mã giảm giá — và vì sao câu hỏi nhỏ đó lại quan trọng?",
+    "payoffSceneId": "found",
+    "alternatives": [
+      "oddly-specific: Trừ mã xong còn 190 nghìn… mà vẫn được miễn phí giao hàng?",
+      "result-first: \"Trên máy anh vẫn chạy mà!\"… mười phút sau, anh Tú cảm ơn mình."
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "duration": 2.81,
+      "visual": "Khung đầu tiên (0,0 s): màn hình máy tính đã mở thẻ yêu cầu \"Tính năng mới: Miễn phí giao hàng cho đơn từ 200.000đ\"; chữ \"200.000đ\" được tô vàng; dán cạnh đó là một tờ giấy nhớ màu cam viết tay \"Trước hay sau mã giảm giá?\" với dấu \"?\" lớn; hai tay POV đặt trên bàn phím;0,3–0,9 s: máy quay đẩy nhẹ vào chữ \"200.000đ\" và tờ giấy nhớ (chuyển động duy nhất); tờ giấy nhớ bật nhẹ một lần (con số \"200.000đ\" không nảy).",
+      "narration": "Đơn từ 200 nghìn… tính trước hay sau mã giảm giá?",
+      "ttsNarration": "Đơn từ hai trăm nghìn… tính trước hay sau mã giảm giá?",
+      "onScreenText": "POV: kiểm thử ứng dụng đặt đồ ăn",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Một tiếng \"póc\" nhẹ đúng lúc tờ giấy nhớ bật lên; nền yên tĩnh của văn phòng buổi sáng; giọng lên rõ ở cuối câu hỏi.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "standup",
+      "start": 2.81,
+      "duration": 4.5,
+      "visual": "Lùi về 9:00 (nhãn góc đổi thành \"9:00\"). Máy quay lia sang bàn bên: chị Mai (nhãn tên \"Chị Mai · trưởng nhóm kiểm thử\") đứng cạnh một bảng việc nhỏ vẽ đơn giản có ba cột \"Cần làm · Đang làm · Xong\"; một đồng hồ đếm nhỏ \"15 phút\" ở góc bảng. Chị kéo thẻ \"Miễn phí giao hàng\" sang cột \"Đang làm\", dưới thẻ có tên \"mình\". Ở chữ \"nghe rất dễ\", một nhãn nhỏ \"Dễ?\" màu cam bật cạnh thẻ (gợi rằng chuyện không dễ như vẻ ngoài).",
+      "narration": "Tua lại 9 giờ sáng. Họp nhanh, mình nhận thử một tính năng nghe rất dễ: miễn phí giao hàng.",
+      "ttsNarration": "Tua lại chín giờ sáng. Họp nhanh, mình nhận thử một tính năng nghe rất dễ: miễn phí giao hàng.",
+      "onScreenText": "9:00 · Họp nhanh đầu ngày",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "characters/coworker-mai.svg"
+      ],
+      "sfx": [
+        "chair-swivel",
+        "whoosh",
+        "soft-pop"
+      ],
+      "sound": "Tiếng ghế xoay nhẹ khi quay sang chị Mai; tiếng \"vút\" ngắn khi thẻ việc trượt sang cột \"Đang làm\"; một tiếng \"póc\" nhỏ khi nhãn \"Dễ?\" bật lên; không khí nhẹ nhàng, bình thường.",
+      "factIds": [
+        "fact-001",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "ask",
+      "start": 7.31,
+      "duration": 6.44,
+      "visual": "Quay về màn hình: thẻ yêu cầu lại hiện ra, chữ \"200.000đ\" tô vàng. Trên tờ giấy nhớ cam hiện dần một phép tính viết tay: \"210.000đ − mã 20.000đ = 190.000đ → miễn phí?\". Rồi khung chat nhóm mở bên phải; hai tay gõ, tin nhắn hiện dần: \"Chị ơi, 200.000đ tính trước hay sau khi trừ mã giảm giá ạ?\" và bấm gửi.",
+      "narration": "Đọc kỹ mới thấy vướng: đơn 210 nghìn, dùng mã 20 nghìn… được miễn phí không? Chưa rõ thì đừng đoán, hỏi trước đã.",
+      "onScreenText": "Chưa rõ → hỏi trước",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "pen-strike",
+        "keyboard-typing",
+        "notification"
+      ],
+      "sound": "Tiếng bút viết nhanh trên giấy nhớ; rồi tiếng gõ phím lách cách và một tiếng \"vút\" nhỏ khi tin nhắn được gửi đi.",
+      "factIds": [
+        "fact-002",
+        "fact-004",
+        "fact-007"
+      ],
+      "ttsNarration": "Đọc kỹ mới thấy vướng: đơn hai trăm mười nghìn, dùng mã hai mươi nghìn… được miễn phí không? Chưa rõ thì đừng đoán, hỏi trước đã."
+    },
+    {
+      "id": "answer",
+      "start": 13.75,
+      "duration": 3.72,
+      "visual": "Chị Mai (nhãn tên vẫn hiện) quay sang, gật đầu, giơ ngón cái; cùng lúc, trên màn hình thẻ yêu cầu được thêm một dòng màu xanh ngọc: \"(tính sau khi trừ mã giảm giá)\"; tờ giấy nhớ cam được đánh dấu tick.",
+      "narration": "“Câu hay đấy! Chị đã hỏi lại người viết yêu cầu: tính sau khi trừ mã.”",
+      "ttsNarration": "Câu hay đấy! Chị đã hỏi lại người viết yêu cầu: tính sau khi trừ mã.",
+      "onScreenText": "Đã rõ: tính sau khi trừ mã",
+      "voice": "Trúc Ly",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "characters/coworker-mai.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "notification"
+      ],
+      "sound": "Tiếng \"ting\" tin nhắn trả lời; giọng chị Mai (giọng nữ) vui, ấm.",
+      "factIds": [
+        "fact-002",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "guess",
+      "start": 17.47,
+      "duration": 3.8,
+      "visual": "Nhãn góc \"10:00\". Một trục số ngang từ 0 đến 500.000đ trên màn hình, vạch mốc \"200.000đ\" màu vàng ở giữa. Năm thẻ số nhỏ lơ lửng phía trên trục: \"100.000đ\", \"150.000đ\", \"199.000đ\", \"200.000đ\", \"500.000đ\" — chưa thẻ nào được chọn; con trỏ chuột lượn qua lại giữa chúng (để người xem tự đoán).",
+      "narration": "Mốc 200 nghìn thì nên thử đơn bao nhiêu tiền?",
+      "ttsNarration": "Mốc hai trăm nghìn thì nên thử đơn bao nhiêu tiền?",
+      "onScreenText": "Bạn sẽ thử đơn bao nhiêu?",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "clock-tick"
+      ],
+      "sound": "Tiếng tích tắc nhẹ trong lúc con trỏ lượn, như cho người xem vài giây để đoán.",
+      "factIds": [
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "checks",
+      "start": 21.27,
+      "duration": 5,
+      "visual": "Cùng trục số: thẻ \"100.000đ\", \"150.000đ\" và \"500.000đ\" mờ đi và trượt ra xa; hai thẻ \"199.000đ\" và \"200.000đ\" trượt sát vào hai bên vạch mốc. Bên dưới, danh sách kiểm tra hiện từng dòng: \"199.000đ → tính phí giao hàng\", \"200.000đ → miễn phí\", \"210.000đ − mã 20.000đ = 190.000đ → tính phí giao hàng\". Cạnh dòng thứ ba có tờ giấy nhớ cam nhỏ với dấu \"?\", để người xem đoán dòng nào sẽ lỗi.",
+      "narration": "Sát mốc, vì lỗi thường nấp ở đó: 199 nghìn, đúng 200 nghìn… và một đơn dùng mã.",
+      "ttsNarration": "Sát mốc, vì lỗi thường nấp ở đó: một trăm chín chín nghìn, đúng hai trăm nghìn… và một đơn dùng mã.",
+      "onScreenText": "Sát mốc là chỗ dễ sai",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "pen-strike"
+      ],
+      "sound": "Tiếng gõ phím đều, mỗi dòng kiểm tra hiện ra kèm một tiếng gạch bút nhỏ.",
+      "factIds": [
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "routine",
+      "start": 26.27,
+      "duration": 5.32,
+      "visual": "Nhãn góc \"12:00\": cả nhóm (mình, chị Mai, anh Tú) ăn cơm hộp cạnh bàn, trên điện thoại của mình là màn \"Đơn của bạn đang được giao\" trong chính ứng dụng đang thử. Khoảng 3,5 s, đúng chữ \"3 giờ chiều\", nhãn góc nhảy sang \"15:00\" và thông báo \"Bản thử mới: Miễn phí giao hàng\" trượt xuống trên màn hình máy tính.",
+      "narration": "Trưa, cả nhóm đặt cơm bằng chính ứng dụng mình đang thử. 3 giờ chiều, bản thử có tính năng mới!",
+      "ttsNarration": "Trưa, cả nhóm đặt cơm bằng chính ứng dụng mình đang thử. Ba giờ chiều, bản thử có tính năng mới!",
+      "onScreenText": "12:00 Cơm trưa · 15:00 Bản thử mới",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "icons/success-tick.svg",
+        "backgrounds/office-desk-band.svg"
+      ],
+      "sfx": [
+        "tap",
+        "success-chime",
+        "soft-pop",
+        "notification"
+      ],
+      "sound": "Tiếng chạm màn hình; một tiếng chuông nhỏ ở chữ \"đạt\"; tiếng \"póc\" vui khi hộp cơm đặt xuống bàn; nền nhẹ, nhịp đều của một ngày bình thường. Tiếng \"ting\" nhỏ khi thông báo bản thử mới hiện ra.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "found",
+      "start": 31.59,
+      "duration": 4.85,
+      "visual": "Nhãn góc \"15:00\". Mình cầm điện thoại thử (nhãn nhỏ góc màn hình \"Bản thử\"): hai dòng kiểm tra đầu được tick xanh lướt qua. Dòng thứ ba: giỏ hàng 210.000đ, mã giảm −20.000đ, tạm tính 190.000đ, nhưng dòng \"Phí giao hàng: Miễn phí\" được khoanh viền cam. Rồi tờ giấy nhớ cam buổi sáng \"Trước hay sau mã giảm giá?\" trượt vào cạnh vòng khoanh, một mũi tên cong nối hai thứ với nhau.",
+      "narration": "Trừ mã xong còn 190 nghìn… mà vẫn miễn phí giao hàng! Đúng chỗ sáng nay mình hỏi.",
+      "ttsNarration": "Trừ mã xong còn một trăm chín mươi nghìn… mà vẫn miễn phí giao hàng! Đúng chỗ sáng nay mình hỏi.",
+      "onScreenText": "Mong đợi: 15.000đ · Thực tế: miễn phí",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "icons/arrow-curved.svg"
+      ],
+      "sfx": [
+        "tap",
+        "error-beep",
+        "whoosh"
+      ],
+      "sound": "Tiếng chạm màn hình; một tiếng báo lỗi ngắn khi chữ \"Miễn phí\" bị khoanh; tiếng \"vút\" khi tờ giấy nhớ trượt vào.",
+      "factIds": [
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "pushback",
+      "start": 36.44,
+      "duration": 2.12,
+      "visual": "Quay về máy tính: khung chat với anh Tú (ảnh đại diện tròn vẽ đơn giản, nhãn \"Anh Tú · lập trình viên\"). Phía trên là tin nhắn mình vừa gửi: \"Anh ơi, đơn còn 190.000đ sau mã vẫn được miễn phí giao hàng ạ\"; tin trả lời của anh hiện lên kèm biểu tượng nhún vai: \"Anh thử rồi, phí giao vẫn đúng mà em!\". Hai tay POV khựng lại trên bàn phím; một dấu \"?\" lớn mờ hiện giữa hai người (câu hỏi mới: ai đúng?).",
+      "narration": "“Anh thử rồi, phí giao vẫn đúng mà em!”",
+      "ttsNarration": "Anh thử rồi, phí giao vẫn đúng mà em!",
+      "onScreenText": "Ai đúng?",
+      "voice": "Quốc Tuấn",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "notification",
+        "comedic-huh"
+      ],
+      "sound": "Tiếng \"ting\" tin nhắn; giọng anh Tú (giọng nam, khác người kể) thoải mái, hơi ngạc nhiên; một tiếng \"hả?\" hài nhẹ sau câu nói.",
+      "factIds": [
+        "fact-007"
+      ]
+    },
+    {
+      "id": "doubt",
+      "start": 38.56,
+      "duration": 4.52,
+      "visual": "Hai tay POV cầm lại điện thoại (nhãn \"Bản thử\"). Máy quay đẩy sát. Bộ đếm bước nhỏ ở góc: \"1. Thêm món 210.000đ\" → \"2. Nhập mã giảm 20.000đ\" → \"3. Xem phí giao hàng\", mỗi bước sáng lên chậm rãi. Ở bước 3, dòng \"Phí giao hàng: Miễn phí\" lại hiện và được khoanh viền cam lần nữa.",
+      "narration": "Hay là mình nhầm? Làm lại từ đầu, chậm từng bước… vẫn miễn phí. Vậy là mình không nhầm.",
+      "onScreenText": "Làm lại từng bước",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "heartbeat",
+        "tap",
+        "error-beep"
+      ],
+      "sound": "Một nhịp im ngắn ở \"Hay mình nhầm?\"; tiếng tim đập nhỏ dưới nền; ba tiếng chạm màn hình chậm theo ba bước; tiếng báo lỗi ngắn khi chữ \"Miễn phí\" hiện lại.",
+      "factIds": [
+        "fact-003",
+        "fact-004",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "report",
+      "start": 43.08,
+      "duration": 4.76,
+      "visual": "Máy quay đẩy chậm vào màn hình. Phiếu báo lỗi được điền từng phần: tiêu đề \"Đơn còn 190.000đ sau mã giảm vẫn được miễn phí giao hàng\"; \"Các bước: 1. Thêm món 210.000đ · 2. Nhập mã giảm 20.000đ · 3. Xem phí giao hàng\"; \"Mong đợi: 15.000đ\"; \"Thực tế: Miễn phí\"; một ảnh chụp màn hình nhỏ gắn kèm. Bấm \"Gửi\".",
+      "narration": "Không cãi, mình gửi anh Tú phiếu báo lỗi thật rõ: các bước, mong đợi, thực tế và ảnh chụp.",
+      "onScreenText": "Bước làm · Mong đợi · Thực tế · Ảnh",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "keyboard-typing",
+        "notification"
+      ],
+      "sound": "Tiếng gõ phím chắc tay theo từng phần của phiếu; tiếng \"vút\" khi bấm gửi.",
+      "factIds": [
+        "fact-003",
+        "fact-004",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "repro",
+      "start": 47.84,
+      "duration": 2.92,
+      "visual": "Khung chat: anh Tú gửi lại ảnh chụp màn hình của anh, cũng hiện \"Phí giao hàng: Miễn phí\", kèm biểu tượng cười ngượng; tin nhắn: \"À, anh quên nhập mã! Ra lỗi rồi. Phiếu rõ quá, cảm ơn em.\"",
+      "narration": "“À… anh quên nhập mã! Phiếu rõ quá, cảm ơn em.”",
+      "ttsNarration": "À… anh quên nhập mã! Phiếu rõ quá, cảm ơn em.",
+      "onScreenText": "Làm theo từng bước → thấy lỗi",
+      "voice": "Quốc Tuấn",
+      "assets": [
+        "devices/desktop-monitor.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "notification",
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" tin nhắn; giọng anh Tú cười, nhẹ nhõm; một tiếng chuông nhỏ trong trẻo ở chữ \"cảm ơn em\".",
+      "factIds": [
+        "fact-003",
+        "fact-005",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "fix",
+      "start": 50.76,
+      "duration": 6.2,
+      "visual": "Nhãn góc \"17:00\". Khung chat: tin nhắn anh Tú \"Anh sửa xong rồi, em thử lại nhé!\" kèm biểu tượng giơ ngón cái. Chuyển sang điện thoại thử: ba lần thử đã viết buổi sáng chạy lại từng dòng — \"199.000đ → tính phí\" tick xanh, \"200.000đ → miễn phí\" tick xanh, \"190.000đ sau mã → Phí giao hàng: 15.000đ\" tick xanh; tờ giấy nhớ cam \"?\" cạnh dòng ba được thay bằng dấu tick.",
+      "narration": "5 giờ chiều, anh Tú sửa xong. Mình chạy lại cả ba bài kiểm tra: 190 nghìn, giờ đã tính phí. Đạt!",
+      "ttsNarration": "Năm giờ chiều, anh Tú sửa xong. Mình chạy lại cả ba bài kiểm tra: một trăm chín mươi nghìn, giờ đã tính phí. Đạt!",
+      "onScreenText": "Thử lại sau khi sửa: Đạt",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg",
+        "devices/desktop-monitor.svg",
+        "icons/success-tick.svg"
+      ],
+      "sfx": [
+        "notification",
+        "tap",
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" tin nhắn của anh Tú; ba tiếng chạm theo ba dòng; tiếng chuông trong trẻo ở chữ \"Đạt!\".",
+      "factIds": [
+        "fact-008",
+        "fact-006",
+        "fact-007"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "start": 56.96,
+      "duration": 5.9,
+      "visual": "Nhãn góc \"17:30\".Ba nhãn nhỏ hiện lần lượt cạnh màn hình: \"Đọc kỹ\", \"Hỏi sớm\", \"Báo rõ\"; cuối cùng ảnh đại diện của mình, chị Mai và anh Tú xếp cạnh nhau dưới chữ \"Cả đội cùng thắng\".",
+      "narration": "Một ngày của mình là vậy: đọc kỹ, hỏi sớm, báo lỗi thật rõ. Bắt lỗi trước khi tới tay khách là cả đội cùng thắng.",
+      "onScreenText": "Đọc kỹ · Hỏi sớm · Báo rõ",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh, ấm; tiếng \"vút\" nhẹ khi thẻ sang cột \"Xong\"; ba tiếng \"póc\" nhẹ theo ba nhãn.",
+      "factIds": [
+        "fact-002",
+        "fact-004",
+        "fact-005"
+      ]
+    },
+    {
+      "id": "question",
+      "start": 62.86,
+      "duration": 4.1,
+      "visual": "Máy quay đẩy lại vào thẻ yêu cầu \"Miễn phí giao hàng cho đơn từ 200.000đ\" như ở khung đầu; một tờ giấy nhớ trống mới dán cạnh đó với dấu \"?\"; thẻ câu hỏi hiện giữa màn hình.",
+      "narration": "Nếu là bạn, bạn sẽ hỏi thêm câu gì về dòng yêu cầu này?",
+      "onScreenText": "Bạn sẽ hỏi gì? Bình luận nhé!",
+      "assets": [
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Yên tĩnh, chỉ một tiếng \"póc\" nhẹ khi tờ giấy nhớ trống dán lên.",
+      "factIds": []
+    }
+  ],
+  "research": [
+    {
+      "id": "fact-001",
+      "claim": "Trong Scrum, các Developer (người làm ra sản phẩm) trong nhóm Scrum có một buổi họp ngắn 15 phút vào cùng giờ, cùng chỗ mỗi ngày làm việc của Sprint để xem tiến độ và điều chỉnh việc sắp làm.",
+      "sourceUrl": "https://scrumguides.org/scrum-guide.html",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "The Scrum Guide (2020), mục Daily Scrum: \"The Daily Scrum is a 15-minute event for the Developers of the Scrum Team.\" và \"To reduce complexity, it is held at the same time and place every working day of the Sprint.\" Mục đích: \"The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.\" Video chỉ nói nhóm của nhân vật họp nhanh 15 phút (chi tiết truyện), không nói mọi nhóm đều làm vậy. Video không nhắc tới Scrum; việc trưởng nhóm giao việc là chi tiết truyện."
+    },
+    {
+      "id": "fact-002",
+      "claim": "Người kiểm thử tham gia từ sớm, đọc và xem xét yêu cầu trước khi chạy thử: bằng cách đặt đúng câu hỏi, họ góp phần làm yêu cầu rõ hơn; yêu cầu có thể có lỗi như mơ hồ, thiếu sót, mâu thuẫn, và phát hiện sớm giúp tiết kiệm thời gian và chi phí; phát hiện và gỡ lỗi sớm giúp giảm lỗi xảy ra về sau (trước khi tới tay người dùng).",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 (đọc qua bản chữ tại https://r.jina.ai/https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf). §3.1: \"By asking the right questions, testers explore, challenge and help improve the proposed user stories.\" §3.1.3: \"Defects in requirements (e.g., inconsistencies, ambiguities, contradictions, omissions, inaccuracies, duplications)\". §3.1.2: \"Static testing can detect defects in the earliest phases of the SDLC\". §1.3 nguyên tắc 3: \"Early testing saves time and money.\" Video thể hiện bằng \"Chưa rõ thì đừng đoán, hỏi trước đã\" và \"hỏi sớm\"; không đưa con số tiết kiệm nào. §1.3: \"The cost of quality will be reduced since fewer failures will occur later in the SDLC (Boehm 1981).\" §1.1.1: \"Causing failures and finding defects\"."
+    },
+    {
+      "id": "fact-003",
+      "claim": "Phiếu báo lỗi nhằm cho người sửa lỗi đủ thông tin để xử lý; thường gồm tiêu đề ngắn, các bước làm dẫn tới lỗi (để làm lại được), kết quả mong đợi và kết quả thực tế, kèm nhật ký hoặc ảnh chụp màn hình.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §5.5 Defect Management (đọc qua https://r.jina.ai/https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf). Mục tiêu: \"Provide those responsible for handling and resolving reported defects with sufficient information to resolve the issue\". \"A defect report logged during dynamic testing typically includes:\" … \"Title with a short summary of the anomaly being reported\" … \"Description of the failure to enable reproduction and resolution including the test steps that detected the anomaly, and any relevant test logs, database dumps, screenshots, or recordings\" … \"Expected results and actual results\". Phiếu thật còn có mã định danh, ngày, môi trường thử, mức độ nghiêm trọng, ưu tiên, trạng thái — video chỉ nêu bốn phần chính, không nói đó là đủ."
+    },
+    {
+      "id": "fact-004",
+      "claim": "Người kiểm thử cần cẩn thận, chú ý chi tiết, tò mò và giao tiếp tốt (lắng nghe, làm việc nhóm, trao đổi về lỗi); người kiểm thử thường là người mang tin không vui, nên thông tin về lỗi cần được truyền đạt một cách xây dựng.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §1.5.1 Generic Skills Required for Testing: \"Thoroughness, carefulness, curiosity, attention to details, being methodical\" và \"Good communication skills, active listening, being a team player\" (ngoặc đơn của nguồn nhắc tới việc báo cáo và trao đổi về lỗi). Cùng mục: \"Testers are often the bearers of bad news.\", \"Communicating test results may be perceived as criticism of the product and of its author.\" và \"To try to improve this view, information about defects and failures should be communicated in a constructive way.\" Đây là nguồn cho khoảnh khắc \"Hay mình nhầm? Mình không cãi…\" và câu chốt \"đọc kỹ, hỏi sớm, báo lỗi thật rõ\"."
+    },
+    {
+      "id": "fact-005",
+      "claim": "Người kiểm thử làm việc sát với các thành viên khác trong nhóm (trong đó có lập trình viên) để cùng đạt chất lượng mong muốn; làm việc hiệu quả trong nhóm là một kỹ năng quan trọng của người kiểm thử.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §1.5.2 Whole Team Approach: \"One of the important skills for a tester is the ability to work effectively in a team context…\" và \"Testers work closely with other team members to ensure that the desired quality levels are achieved.\" Video thể hiện bằng câu chốt \"Tìm ra lỗi trước khách hàng, là cả đội cùng thắng\" và cảnh anh Tú cảm ơn."
+    },
+    {
+      "id": "fact-006",
+      "claim": "Phân tích giá trị biên là cách kiểm thử nhắm vào các mốc (ranh giới) giữa các nhóm giá trị, vì lập trình viên dễ sai ở chính các giá trị biên này.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-14",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §4.2.2 Boundary Value Analysis: \"Boundary Value Analysis (BVA) is a test technique based on exercising the boundaries of equivalence partitions.\" và \"BVA focuses on the boundary values of the partitions because developers are more likely to make errors with these boundary values.\". Câu trên màn hình \"Sát mốc là chỗ dễ sai\" là cách nói gọn của ý này. Lỗi trong truyện (tính mốc trước khi trừ mã) là lỗi minh hoạ, xem fact-007."
+    },
+    {
+      "id": "fact-008",
+      "claim": "Sau khi một lỗi được sửa, cần kiểm thử xác nhận (confirmation testing) để xác nhận lỗi ban đầu đã được sửa thành công, ví dụ bằng cách chạy lại các bài kiểm tra trước đó đã không đạt vì lỗi này.",
+      "sourceUrl": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+      "accessedAt": "2026-11-19",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "ISTQB CTFL Syllabus v4.0.1 §2.2.3 Confirmation Testing and Regression Testing (đọc qua bản chữ https://r.jina.ai/https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf ngày 2026-11-19): \"Confirmation testing confirms that an original defect has been successfully fixed.\" … \"Depending on the risk, one can test the fixed version of the software in several ways, including: executing all tests that previously have failed due to the defect, or, also by adding new tests to cover any changes that were needed to fix the defect\". Cũng nêu khi thiếu thời gian có thể chỉ \"exercising the test steps that should reproduce the failure caused by the defect and checking that the failure does not occur.\" Video thể hiện ở cảnh routine (11:00 thử lại một lỗi cũ đã sửa) và cảnh fix (chạy lại ba lần thử sau bản sửa). Video không nhắc kiểm thử hồi quy (đã có ở tập tester-loi-he-thong-that) và không nói chỉ chạy lại là đủ."
+    },
+    {
+      "id": "fact-007",
+      "claim": "Nhân vật \"mình\" (người kiểm thử trẻ), chị Mai (trưởng nhóm kiểm thử), anh Tú (lập trình viên), ứng dụng đặt đồ ăn, tính năng miễn phí giao hàng cho đơn từ 200.000đ, câu hỏi trước hay sau mã giảm giá (ví dụ đơn 210.000đ dùng mã 20.000đ), các mốc giờ trong ngày (9:00, 10:00, 12:00, 15:00, 17:00, 17:30), các bài kiểm tra 199.000đ / 200.000đ / 210.000đ trừ mã 20.000đ, phí giao hàng 15.000đ, lỗi vẫn miễn phí giao hàng khi còn 190.000đ, câu “Anh thử rồi, phí giao vẫn đúng mà em!”, việc mình tự làm lại các bước trước khi báo lỗi, việc anh Tú quên nhập mã, bản sửa tới lúc 17:00 và ba bài kiểm tra chạy lại đều đạt là tình huống hư cấu để dẫn chuyện; chị Mai giao việc trong buổi họp nhanh và hỏi lại người viết yêu cầu; việc thử trên điện thoại ở bản thử; buổi trưa cả nhóm đặt cơm bằng chính ứng dụng đang thử cũng là chi tiết truyện.",
+      "sourceUrl": "",
+      "accessedAt": "2026-11-14",
+      "status": "simulation",
+      "confidence": "high",
+      "notes": "Lỗi tính mốc miễn phí giao hàng trước khi trừ mã giảm giá là lỗi minh hoạ do kịch bản đặt ra, không gắn với ứng dụng thật nào. Video không nói đây là cách duy nhất người kiểm thử làm việc, không nói mọi nhóm đều tự dùng ứng dụng của mình, và không nói lỗi nào cũng được sửa trong ngày."
+    }
+  ]
+}
