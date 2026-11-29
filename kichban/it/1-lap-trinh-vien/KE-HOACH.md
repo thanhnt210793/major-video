@@ -19,11 +19,12 @@ Nhóm Công nghệ thông tin · hạng 1 trong [top 5 nghề hot](../top-5-ngan
 
 Muốn làm ý tưởng nào, gõ `/lam-video` rồi dán ý tưởng đó vào. Viết thêm ý tưởng mới ngay dưới đây cũng được.
 
-- [ ] 16h59 thứ Sáu, bạn chuẩn bị tắt máy thì nhận tin "app không đăng nhập được". Bạn lần theo log, nghi ngờ code mình vừa viết. Bất ngờ: lỗi nằm ở một dấu cách thừa trong file cấu hình. Sửa xong trong 1 dòng, nhưng mất 40 phút để tìm ra.
+- [x] (Dùng làm điểm nhấn của video "Một ngày làm lập trình viên".) 16h59 thứ Sáu, bạn chuẩn bị tắt máy thì nhận tin "app không đăng nhập được". Bạn lần theo log, nghi ngờ code mình vừa viết. Bất ngờ: lỗi nằm ở một dấu cách thừa trong file cấu hình. Sửa xong trong 1 dòng, nhưng mất 40 phút để tìm ra.
 
 ## Video của nghề này
 
 | Video | Trạng thái |
 |---|---|
-| [Lỗi trên hệ thống thật sau khi phát hành](kichban_loi-production-sau-release_final.md) | Kịch bản nháp, chờ duyệt |
+| [Một ngày làm lập trình viên](kichban_mot-ngay-lap-trinh-vien_final.md) | Kịch bản nháp |
+| [Lỗi trên hệ thống thật sau khi phát hành](kichban_loi-production-sau-release_final.md) | Đã có video (đã kiểm tra, chờ đăng) |
 | Lỗi khi chạy thử trên máy (dev-local-port-bug) | Đã có video |

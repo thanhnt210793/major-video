@@ -1,6 +1,6 @@
 # AI Career POV — Quy trình sản xuất video 2D bằng Claude + HyperFrames + Remotion
 
-> **Mục tiêu:** Xây dựng pipeline bán tự động để sản xuất video hướng nghiệp dạng POV 2D dài 30–90 giây cho TikTok và YouTube Shorts, ưu tiên miễn phí hoặc chi phí thấp. Video dùng minh họa 2D, chuyển động có chủ đích, TTS, nhạc nền và hiệu ứng âm thanh; không dùng footage AI siêu thực hoặc hoạt cảnh 3D.
+> **Mục tiêu:** Xây dựng pipeline bán tự động để sản xuất video hướng nghiệp dạng POV 2D dài 30–60 giây cho TikTok và YouTube Shorts, ưu tiên miễn phí hoặc chi phí thấp. Video dùng minh họa 2D, chuyển động có chủ đích, TTS, nhạc nền và hiệu ứng âm thanh; không dùng footage AI siêu thực hoặc hoạt cảnh 3D.
 >
 > **Nguyên tắc:** AI hỗ trợ sản xuất, nhưng thông tin nghề nghiệp phải được kiểm chứng trước khi đưa vào kịch bản.
 
@@ -11,7 +11,7 @@
 Mỗi video nên giúp học sinh THCS/THPT hiểu một phần công việc thực tế bằng cách đặt người xem vào vị trí của người đang làm nghề.
 
 - **Định dạng:** Dọc 9:16, 1080 × 1920, 30 FPS.
-- **Thời lượng:** 30–90 giây; mẫu khởi đầu 45 giây.
+- **Thời lượng:** 30–60 giây; mẫu khởi đầu 45 giây.
 - **Phong cách:** Hoạt họa vector 2D, POV, nhiều lớp parallax, giao diện và vật thể có tính nhất quán.
 - **Âm thanh:** TTS tiếng Việt, nhạc nền nhẹ, SFX phù hợp hành động.
 - **Quy trình:** Bán tự động — AI tạo kịch bản, cấu trúc cảnh và hỗ trợ code; người làm duyệt nội dung, hình ảnh, âm thanh và bản xuất cuối.
@@ -132,7 +132,7 @@ Ví dụ:
 
 **Đầu ra:** Research manifest có câu khẳng định, nguồn URL, ngày truy cập, mức độ tin cậy và ghi chú.
 
-### Bước 3 — Viết kịch bản 30–90 giây
+### Bước 3 — Viết kịch bản 30–60 giây
 
 Khung đề xuất cho video 45 giây:
 
@@ -208,7 +208,7 @@ Kiểm tra giấy phép từng track, yêu cầu ghi công và điều kiện d�
 
 ### Bước 8 — Render và QA
 
-- Render MP4 1080 × 1920, 30 FPS, thời lượng 30–90 giây.
+- Render MP4 1080 × 1920, 30 FPS, thời lượng 30–60 giây.
 - Kiểm tra toàn bộ video, không chỉ vài frame đầu/cuối.
 - Xem trên điện thoại để kiểm tra chữ, phụ đề và độ dễ đọc.
 - Kiểm tra TTS không bị cắt, âm lượng cân bằng và SFX đúng thời điểm.
@@ -409,7 +409,7 @@ Sau ba video, dùng dữ liệu này để quyết định có cần mua gói tr
 - [ ] Đã kiểm tra giấy phép và yêu cầu ghi công.
 
 ### Xuất bản
-- [ ] Video dài 30–90 giây.
+- [ ] Video dài 30–60 giây.
 - [ ] Phụ đề dễ đọc trên màn hình điện thoại.
 - [ ] Hook xuất hiện trong 1–3 giây đầu.
 - [ ] Có câu kết hoặc câu hỏi gợi tương tác.

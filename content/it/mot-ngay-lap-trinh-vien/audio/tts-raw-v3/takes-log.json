@@ -1,0 +1,2150 @@
+{
+  "10": {
+    "sceneId": "hop-nhom",
+    "voice": "Hải Đăng",
+    "ttsText": "Ba giờ, họp với chị Mai bên kiểm thử và anh Quân, chốt việc nào làm trước, việc nào để tuần sau.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "10-t0.wav",
+        "pitch_std_st": 3.37,
+        "pitch_range_st": 8.15,
+        "score": 5.4,
+        "duration_s": 4.88
+      },
+      {
+        "take": 1,
+        "file": "10-t1.wav",
+        "pitch_std_st": 3.78,
+        "pitch_range_st": 10.71,
+        "score": 6.46,
+        "duration_s": 4.96,
+        "whisper": {
+          "heard": "3 giờ họp với chị Mai bên kiểm thử và anh Quân, chốt việc nào làm trước, việc nào để tuần sau.",
+          "ratio": 0.9545454545454546,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "10-t2.wav",
+        "pitch_std_st": 3.62,
+        "pitch_range_st": 8.92,
+        "score": 5.85,
+        "duration_s": 5.36,
+        "whisper": {
+          "heard": "3 giờ họp với chị Mai bên kiểm thử và anh quân, chốt việc nào làm trước, việc nào để tuần sau.",
+          "ratio": 0.9545454545454546,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "10-t3.wav",
+        "pitch_std_st": 3.22,
+        "pitch_range_st": 7.4,
+        "score": 5.07,
+        "duration_s": 4.8
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true
+  },
+  "11": {
+    "sceneId": "diem-nhan",
+    "voice": "Hải Đăng",
+    "ttsText": "Bốn giờ chiều, chị Mai báo… trang đặt hàng hỏng rồi! Mình chỉ sửa phần đăng nhập mà? Lần theo nhật ký lỗi… mười phút, hai mươi phút…",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "11-t0.wav",
+        "pitch_std_st": 2.79,
+        "pitch_range_st": 7.64,
+        "score": 4.7,
+        "duration_s": 7.12,
+        "whisper": {
+          "heard": "4h chiều chị May báo, Trang đặt hàng hòng rồi, mình chỉ sửa phần đăng nhập mà. Lần theo nhiệt ký lỗi 10 phút, 20 phút.",
+          "ratio": 0.7142857142857143,
+          "extra": 3
+        }
+      },
+      {
+        "take": 1,
+        "file": "11-t1.wav",
+        "pitch_std_st": 3.12,
+        "pitch_range_st": 8.65,
+        "score": 5.29,
+        "duration_s": 6.48,
+        "whisper": {
+          "heard": "4 giờ chiều, chị Mai báo, trang đặt hàng hỏng rồi, mình chỉ sửa phần đăng nhập mà. Lần theo nhật ký lỗi, 10 phút, 20 phút.",
+          "ratio": 0.8571428571428571,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "11-t2.wav",
+        "pitch_std_st": 3.29,
+        "pitch_range_st": 8.95,
+        "score": 5.52,
+        "duration_s": 6.08,
+        "whisper": {
+          "heard": "4h chiều, chị mai báo Trang đặt hàng hỏng rồi, mình chỉ sửa phân đăng nhập mà Lần theo nhật kỳ lỗi, 10 phút 20 phút",
+          "ratio": 0.75,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "11-t3.wav",
+        "pitch_std_st": 2.95,
+        "pitch_range_st": 7.78,
+        "score": 4.89,
+        "duration_s": 6.8,
+        "whisper": {
+          "heard": "4 giờ chiều chị Mai báo: \"Chang đã thang hỏng rồi, mình chỉ sửa phần đăng nhập mà. Lần theo nhật ký lỗi 10 phút, 20 phút,",
+          "ratio": 0.75,
+          "extra": 3
+        }
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true,
+    "override": "Take 1 transcript is exact; the match is below 100% only because Whisper writes \"mười phút, hai mươi phút\" as digits. Takes 0 and 3 of the first batch (kept in _takes-diem-nhan-a) were heard as \"chị máy/mái\"."
+  },
+  "12": {
+    "sceneId": "tim-ra",
+    "voice": "Hải Đăng",
+    "ttsText": "Bốn mươi phút sau mới ra. Đoạn kiểm tra số điện thoại mình sửa, trang đặt hàng cũng dùng chung. Số kiểu cộng tám tư bị chặn luôn. Sửa chỗ này, hỏng chỗ kia!",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "12-t0.wav",
+        "pitch_std_st": 3.05,
+        "pitch_range_st": 7.6,
+        "score": 4.95,
+        "duration_s": 8.48,
+        "whisper": {
+          "heard": "40 phút sau mới ra, đoạn kiểm tra số điện thoại mình sửa, trang đặt hàng cũng dùng chung, số kiểu cộng 84 bị chặn luôn, sửa chỗ này, hỏng chỗ kia.",
+          "ratio": 0.8823529411764706,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "12-t1.wav",
+        "pitch_std_st": 3.16,
+        "pitch_range_st": 7.69,
+        "score": 5.09,
+        "duration_s": 8.16,
+        "whisper": {
+          "heard": "40 phút sau mới ra, đoạn kiểm tra số điện thoại mình sửa, trang đặt hàng cũng dùng chung, số kiểu cộng 84 bị chặn luôn, sửa chỗ này hỏng chỗ kia.",
+          "ratio": 0.8823529411764706,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "12-t2.wav",
+        "pitch_std_st": 3.36,
+        "pitch_range_st": 8.64,
+        "score": 5.52,
+        "duration_s": 8.48,
+        "whisper": {
+          "heard": "40 phút sau mới ra, đoạn kiểm tra số điện thoại mình sửa, trang đặt hàng cũng dùng chung. Số kiểu cộng 84 bị chặn luôn, sửa chỗ này, hỏng chỗ kia.",
+          "ratio": 0.8823529411764706,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "12-t3.wav",
+        "pitch_std_st": 2.8,
+        "pitch_range_st": 7.34,
+        "score": 4.63,
+        "duration_s": 7.92,
+        "whisper": {
+          "heard": "40 phút sau mới ra, đoạn kiểm tra số điện thoại mình sửa, chăn đặt hàng cũng dùng chung, số kiểu cộng 84 bị chặn luôn, sửa chỗ này hỏng chỗ kia.",
+          "ratio": 0.8529411764705882,
+          "extra": 1
+        }
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": true
+  },
+  "13": {
+    "sceneId": "sua-ca-hai",
+    "voice": "Hải Đăng",
+    "ttsText": "Hỏi anh Quân, cả nhóm chốt một quy tắc chung cho số điện thoại, rồi sửa cả hai chỗ cho khớp. Chạy thử cả hai… xong!",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "13-t0.wav",
+        "pitch_std_st": 2.97,
+        "pitch_range_st": 7.55,
+        "score": 4.85,
+        "duration_s": 6.16,
+        "whisper": {
+          "heard": "Hỏi anh quân phải nhóm chốt một quy tắc chung cho số điện thoại, rồi sửa cả hai chỗ cho khớp. Chạy thử cả hai. Xong.",
+          "ratio": 0.9615384615384616,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "13-t1.wav",
+        "pitch_std_st": 2.84,
+        "pitch_range_st": 7.03,
+        "score": 4.6,
+        "duration_s": 6.48,
+        "whisper": {
+          "heard": "Hỏi anh quân, cả nhóm chốt một quy tắc chung cho số điện thoại, rồi sửa cả hai chỗ cho khớp. Chạy thử cả hai, xong.",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "13-t2.wav",
+        "pitch_std_st": 2.91,
+        "pitch_range_st": 7.35,
+        "score": 4.74,
+        "duration_s": 4.72,
+        "whisper": {
+          "heard": "Hoài Anh Quân, cả nhóm chốt một quy tắc chung cho số điện thoại, rồi sửa cả hai chỗ cho khớp.",
+          "ratio": 0.7692307692307693,
+          "extra": 1
+        }
+      },
+      {
+        "take": 3,
+        "file": "13-t3.wav",
+        "pitch_std_st": 3.78,
+        "pitch_range_st": 9.54,
+        "score": 6.16,
+        "duration_s": 6.8,
+        "whisper": {
+          "heard": "Hỏi anh quân, cả nhóm chốt một quy tắc chung cho số điện thoại, rồi sửa cả hai chỗ cho khớp. Chạy thử cả hai. Xong.",
+          "ratio": 1,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "14": {
+    "sceneId": "tu-hoc",
+    "voice": "Hải Đăng",
+    "ttsText": "Năm giờ, dành ít phút đọc tài liệu về một công cụ mới. Công nghệ đổi nhanh, nên nghề này phải học thêm thường xuyên.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "14-t0.wav",
+        "pitch_std_st": 3.3,
+        "pitch_range_st": 8.36,
+        "score": 5.39,
+        "duration_s": 5.44
+      },
+      {
+        "take": 1,
+        "file": "14-t1.wav",
+        "pitch_std_st": 2.99,
+        "pitch_range_st": 8.09,
+        "score": 5.01,
+        "duration_s": 5.6
+      },
+      {
+        "take": 2,
+        "file": "14-t2.wav",
+        "pitch_std_st": 3.42,
+        "pitch_range_st": 9.34,
+        "score": 5.76,
+        "duration_s": 6.16,
+        "whisper": {
+          "heard": "5 giờ, dành ít phút đọc tài liệu về một công cụ mới. Công nghệ đổi nhanh nên nghề này phải học thêm thường xuyên.",
+          "ratio": 0.96,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "14-t3.wav",
+        "pitch_std_st": 3.75,
+        "pitch_range_st": 9.48,
+        "score": 6.12,
+        "duration_s": 5.6,
+        "whisper": {
+          "heard": "5 giờ dành ít phút đọc tài liệu về một công cụ mới, công nghệ đổi nhanh nên nghề này phải học thêm thường xuyên",
+          "ratio": 0.96,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "15": {
+    "sceneId": "cuoi-ngay",
+    "voice": "Hải Đăng",
+    "ttsText": "Năm rưỡi, tắt máy. Theo luật, giờ làm bình thường không quá tám tiếng một ngày. Làm thêm phải được mình đồng ý.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "15-t0.wav",
+        "pitch_std_st": 2.96,
+        "pitch_range_st": 6.97,
+        "score": 4.71,
+        "duration_s": 5.44
+      },
+      {
+        "take": 1,
+        "file": "15-t1.wav",
+        "pitch_std_st": 3.16,
+        "pitch_range_st": 7.47,
+        "score": 5.03,
+        "duration_s": 5.44,
+        "whisper": {
+          "heard": "\"Năm rưỡi tắt máy, theo luật giờ làm bình thường không quá 8 tiếng một ngày, làm thêm phải được mình đồng ý.\"",
+          "ratio": 0.9565217391304348,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "15-t2.wav",
+        "pitch_std_st": 2.89,
+        "pitch_range_st": 8.24,
+        "score": 4.95,
+        "duration_s": 5.52
+      },
+      {
+        "take": 3,
+        "file": "15-t3.wav",
+        "pitch_std_st": 3.24,
+        "pitch_range_st": 8.42,
+        "score": 5.35,
+        "duration_s": 5.44,
+        "whisper": {
+          "heard": "\"Năm rưỡi đắp máy, theo luật giờ làm bình thường không qua 8 tiếng một ngày, làm thêm phải được mình đồng ý.\"",
+          "ratio": 0.8695652173913043,
+          "extra": 2
+        }
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true
+  },
+  "16": {
+    "sceneId": "kho-khan-1",
+    "voice": "Hải Đăng",
+    "ttsText": "Khó khăn? Công nghệ đổi nhanh. Trên một trang việc làm, số tin tuyển ai ti cần kỹ năng ây ai đã tăng gần gấp đôi so với năm trước.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "16-t0.wav",
+        "pitch_std_st": 3.32,
+        "pitch_range_st": 9.16,
+        "score": 5.61,
+        "duration_s": 7.36
+      },
+      {
+        "take": 1,
+        "file": "16-t1.wav",
+        "pitch_std_st": 3.51,
+        "pitch_range_st": 9.55,
+        "score": 5.9,
+        "duration_s": 6.56,
+        "whisper": {
+          "heard": "Khó khăn, công nghệ đổi nhanh, trên 100 việc làm, số tin tuyển IT cần kỹ năng AI đã tăng gần gấp đôi so với năm trước.",
+          "ratio": 0.8333333333333334,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "16-t2.wav",
+        "pitch_std_st": 3.33,
+        "pitch_range_st": 9.03,
+        "score": 5.58,
+        "duration_s": 6.8
+      },
+      {
+        "take": 3,
+        "file": "16-t3.wav",
+        "pitch_std_st": 3.48,
+        "pitch_range_st": 9.47,
+        "score": 5.84,
+        "duration_s": 6.48,
+        "whisper": {
+          "heard": "Khó khăn, công nghệ đổi nhanh. Trên một trang việc làm, số tin tuyển IT cần kỹ năng AI đã tăng gần gấp đôi so với năm trước.",
+          "ratio": 0.9,
+          "extra": 1
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "17": {
+    "sceneId": "kho-khan-2",
+    "voice": "Hải Đăng",
+    "ttsText": "Cạnh tranh cũng cao. Cũng trên trang đó, nửa đầu năm hai nghìn không trăm hai mươi sáu, việc làm ai ti chỉ tăng khoảng hai phẩy sáu phần trăm, còn số đơn xin việc tăng hơn hai mươi mốt phần trăm.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "17-t0.wav",
+        "pitch_std_st": 3.05,
+        "pitch_range_st": 8.52,
+        "score": 5.18,
+        "duration_s": 9.52,
+        "whisper": {
+          "heard": "Cạnh tranh cũng cao, cũng trên trang đó, nửa đầu năm 2026, việc làm IT chỉ tăng khoảng 2,6%, còn số đơn xin việc tăng hơn 21%.",
+          "ratio": 0.5476190476190477,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "17-t1.wav",
+        "pitch_std_st": 3.06,
+        "pitch_range_st": 8.12,
+        "score": 5.09,
+        "duration_s": 9.84
+      },
+      {
+        "take": 2,
+        "file": "17-t2.wav",
+        "pitch_std_st": 3.35,
+        "pitch_range_st": 8.84,
+        "score": 5.56,
+        "duration_s": 9.92,
+        "whisper": {
+          "heard": "Cạnh tranh cũng cao. Cùng trên trang đó, nửa đầu năm 2026, việc làm IT chỉ tăng khoảng 2,6%, còn số đơn xin việc tăng hơn 21%.",
+          "ratio": 0.5238095238095238,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "17-t3.wav",
+        "pitch_std_st": 3.12,
+        "pitch_range_st": 7.92,
+        "score": 5.1,
+        "duration_s": 9.68,
+        "whisper": {
+          "heard": "Cạnh tranh cũng cao. Cũng trên trang đó, nửa đầu năm 2026, việc làm IT chỉ tăng khoảng 2,6%, còn số đơn xin việc tăng hơn 21%.",
+          "ratio": 0.5476190476190477,
+          "extra": 1
+        }
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "18": {
+    "sceneId": "kho-khan-3",
+    "voice": "Hải Đăng",
+    "ttsText": "Và theo một khảo sát, nhiều người làm ai ti thấy việc viết code lặp lại theo mẫu đang ít được cần đến, từ khi công ty dùng ây ai.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "18-t0.wav",
+        "pitch_std_st": 3.27,
+        "pitch_range_st": 8.8,
+        "score": 5.47,
+        "duration_s": 6.24
+      },
+      {
+        "take": 1,
+        "file": "18-t1.wav",
+        "pitch_std_st": 3.56,
+        "pitch_range_st": 9.56,
+        "score": 5.95,
+        "duration_s": 6.56,
+        "whisper": {
+          "heard": "Và theo một khảo sát, nhiều người làm IT thấy việc viết code lặp lại theo mẫu đang ít được cần đến từ khi công ty dùng AI.",
+          "ratio": 0.9,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "18-t2.wav",
+        "pitch_std_st": 3,
+        "pitch_range_st": 8.44,
+        "score": 5.11,
+        "duration_s": 6.24
+      },
+      {
+        "take": 3,
+        "file": "18-t3.wav",
+        "pitch_std_st": 3.24,
+        "pitch_range_st": 8.99,
+        "score": 5.49,
+        "duration_s": 6.4,
+        "whisper": {
+          "heard": "Và theo một khảo sát, nhiều người làm IT thấy việc viết quốc lặp lại theo mẫu đang ít được cần đến từ khi công ty dùng AI.",
+          "ratio": 0.8666666666666667,
+          "extra": 2
+        }
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true
+  },
+  "19": {
+    "sceneId": "thuan-loi-1",
+    "voice": "Hải Đăng",
+    "ttsText": "Còn thuận lợi? Ngành ai ti, phần mềm có lương cao nhất trong các ngành, theo một báo cáo tuyển dụng.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "19-t0.wav",
+        "pitch_std_st": 2.89,
+        "pitch_range_st": 8.3,
+        "score": 4.97,
+        "duration_s": 4.72,
+        "whisper": {
+          "heard": "Còn thuận lợi, ngành IT phần mềm có lương cao nhất trong các ngành, theo một báo cáo tuyển dụng.",
+          "ratio": 0.9047619047619048,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "19-t1.wav",
+        "pitch_std_st": 2.87,
+        "pitch_range_st": 8.26,
+        "score": 4.93,
+        "duration_s": 4.72,
+        "whisper": {
+          "heard": "Còn thuận lợi, ngành IT phần mềm có lương cao nhất trong các ngành theo một báo cáo tiểu dụng.",
+          "ratio": 0.8571428571428571,
+          "extra": 2
+        }
+      },
+      {
+        "take": 2,
+        "file": "19-t2.wav",
+        "pitch_std_st": 2.9,
+        "pitch_range_st": 7.07,
+        "score": 4.67,
+        "duration_s": 4.64
+      },
+      {
+        "take": 3,
+        "file": "19-t3.wav",
+        "pitch_std_st": 2.64,
+        "pitch_range_st": 6.67,
+        "score": 4.3,
+        "duration_s": 4.64
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": true
+  },
+  "20": {
+    "sceneId": "thuan-loi-2",
+    "voice": "Hải Đăng",
+    "ttsText": "Dù cạnh tranh cao, nhiều công ty vẫn khó tuyển người giỏi, trong đó có người làm ứng dụng điện thoại và thiết kế hệ thống phần mềm.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "20-t0.wav",
+        "pitch_std_st": 3.48,
+        "pitch_range_st": 9.15,
+        "score": 5.77,
+        "duration_s": 6.16
+      },
+      {
+        "take": 1,
+        "file": "20-t1.wav",
+        "pitch_std_st": 3.35,
+        "pitch_range_st": 9.44,
+        "score": 5.71,
+        "duration_s": 5.92
+      },
+      {
+        "take": 2,
+        "file": "20-t2.wav",
+        "pitch_std_st": 3.56,
+        "pitch_range_st": 9.98,
+        "score": 6.05,
+        "duration_s": 6.08,
+        "whisper": {
+          "heard": "Dù cạnh tranh cao, nhiều công ty vẫn khó tiền người giỏi, trong đó có người làm ứng dụng điện thoại và thiết kế hệ thống phần mềm.",
+          "ratio": 0.9642857142857143,
+          "extra": 1
+        }
+      },
+      {
+        "take": 3,
+        "file": "20-t3.wav",
+        "pitch_std_st": 3.59,
+        "pitch_range_st": 9.44,
+        "score": 5.95,
+        "duration_s": 6.24,
+        "whisper": {
+          "heard": "Dù cạnh tranh cao, nhiều công ty vẫn khó tuyển người giỏi, trong đó có người làm ứng dụng điện thoại và thiết kế hệ thống phần mềm.",
+          "ratio": 1,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true,
+    "override": "picked by Claude: the cleanest Whisper transcript of the top takes"
+  },
+  "21": {
+    "sceneId": "thuan-loi-3",
+    "voice": "Hải Đăng",
+    "ttsText": "Ây ai vừa là khó khăn, vừa là cơ hội. Nhu cầu tuyển kỹ sư ây ai, khoa học dữ liệu, an ninh mạng tăng mạnh, có trường hợp lương tăng tới ba mươi phần trăm.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "21-t0.wav",
+        "pitch_std_st": 2.85,
+        "pitch_range_st": 7.62,
+        "score": 4.76,
+        "duration_s": 7.76,
+        "whisper": {
+          "heard": "AI vừa là khó khăn, vừa là cơ hội. Nhu cầu tuyển kỹ sư AI, khoa học dữ liệu an ninh mạng tăng mạnh có trường hợp lương tăng tới 30%.",
+          "ratio": 0.8333333333333334,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "21-t1.wav",
+        "pitch_std_st": 2.68,
+        "pitch_range_st": 6.34,
+        "score": 4.27,
+        "duration_s": 7.68,
+        "whisper": {
+          "heard": "AI vừa là khó khăn, vừa là cơ hội, nhu cầu tuyển kỹ sư AI, khoa học dữ liệu, an ninh mạng tăng mạnh có trường hợp lương tăng tới 30%.",
+          "ratio": 0.8333333333333334,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "21-t2.wav",
+        "pitch_std_st": 2.75,
+        "pitch_range_st": 7.32,
+        "score": 4.58,
+        "duration_s": 7.84,
+        "whisper": {
+          "heard": "AI vừa là khó khăn, vừa là cơ hội. Nhu cầu tuyển kỹ sư AI, khoa học dữ liệu, an ninh mạng tăng mạnh có trường hợp lương tăng tới 30%.",
+          "ratio": 0.8333333333333334,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "21-t3.wav",
+        "pitch_std_st": 2.55,
+        "pitch_range_st": 6.46,
+        "score": 4.17,
+        "duration_s": 7.76
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "22": {
+    "sceneId": "luong-mo",
+    "voice": "Hải Đăng",
+    "ttsText": "Cụ thể bao nhiêu? Mình lấy mức đứng giữa của một khảo sát. Một nửa người được hỏi lương cao hơn, một nửa thấp hơn.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "22-t0.wav",
+        "pitch_std_st": 2.89,
+        "pitch_range_st": 6.39,
+        "score": 4.49,
+        "duration_s": 5.52
+      },
+      {
+        "take": 1,
+        "file": "22-t1.wav",
+        "pitch_std_st": 3.68,
+        "pitch_range_st": 8.65,
+        "score": 5.84,
+        "duration_s": 5.52,
+        "whisper": {
+          "heard": "Cụ thể bao nhiêu, mình lấy mức đứng giữa của một khảo sát. Một nửa người được hỏi lưng cao hơn, một nửa thấp hơn.",
+          "ratio": 0.96,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "22-t2.wav",
+        "pitch_std_st": 2.92,
+        "pitch_range_st": 6.13,
+        "score": 4.45,
+        "duration_s": 5.36
+      },
+      {
+        "take": 3,
+        "file": "22-t3.wav",
+        "pitch_std_st": 2.81,
+        "pitch_range_st": 7.48,
+        "score": 4.68,
+        "duration_s": 5.68,
+        "whisper": {
+          "heard": "Cụ thể bao nhiêu? Mình lấy mức đứng giữa của một khảo sát. Một nửa người được hỏi lương cao hơn, một nửa thấp hơn.",
+          "ratio": 1,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true,
+    "override": "cleanest Whisper transcript of the top takes"
+  },
+  "23": {
+    "sceneId": "bac-thuc-tap",
+    "voice": "Hải Đăng",
+    "ttsText": "Thực tập, như thợ học việc, chủ yếu là học. Nên chọn nơi có người kèm.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "23-t0.wav",
+        "pitch_std_st": 2.8,
+        "pitch_range_st": 7.3,
+        "score": 4.63,
+        "duration_s": 3.76
+      },
+      {
+        "take": 1,
+        "file": "23-t1.wav",
+        "pitch_std_st": 2.95,
+        "pitch_range_st": 7.4,
+        "score": 4.81,
+        "duration_s": 4.24
+      },
+      {
+        "take": 2,
+        "file": "23-t2.wav",
+        "pitch_std_st": 3.07,
+        "pitch_range_st": 7.93,
+        "score": 5.05,
+        "duration_s": 3.68,
+        "whisper": {
+          "heard": "Thực tập như thời học việc, chủ yếu là học nên chọn nơi có người kem.",
+          "ratio": 0.875,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "23-t3.wav",
+        "pitch_std_st": 2.99,
+        "pitch_range_st": 8.08,
+        "score": 5.01,
+        "duration_s": 3.76,
+        "whisper": {
+          "heard": "Thực tập như thợ học việc chủ yếu là học, nên chọn nơi có người kèm.",
+          "ratio": 1,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "24": {
+    "sceneId": "bac-moi",
+    "voice": "Hải Đăng",
+    "ttsText": "Dưới một năm kinh nghiệm, khoảng mười hai triệu một tháng. Làm việc được giao, gặp chỗ khó thì hỏi anh chị đi trước.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "24-t0.wav",
+        "pitch_std_st": 3.57,
+        "pitch_range_st": 9.07,
+        "score": 5.83,
+        "duration_s": 5.52,
+        "whisper": {
+          "heard": "Dưới một năm kinh nghiệm khoảng 12 triệu một tháng, làm việc được giao, gặp chỗ khó thì hỏi anh chị đi trước.",
+          "ratio": 0.9166666666666666,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "24-t1.wav",
+        "pitch_std_st": 3.17,
+        "pitch_range_st": 8.96,
+        "score": 5.41,
+        "duration_s": 5.92
+      },
+      {
+        "take": 2,
+        "file": "24-t2.wav",
+        "pitch_std_st": 3.28,
+        "pitch_range_st": 8.95,
+        "score": 5.52,
+        "duration_s": 5.12,
+        "whisper": {
+          "heard": "Dưới 1 năm kinh nghiệm, khoảng 12 triệu/tháng, làm việc được giao gặp chỗ khó thì hỏi anh chị đi trước.",
+          "ratio": 0.8333333333333334,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "24-t3.wav",
+        "pitch_std_st": 3.04,
+        "pitch_range_st": 7.16,
+        "score": 4.83,
+        "duration_s": 5.44
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": true
+  },
+  "25": {
+    "sceneId": "bac-junior",
+    "voice": "Hải Đăng",
+    "ttsText": "Một đến hai năm, khoảng hai mươi lăm triệu. Tự làm được việc đơn giản, việc phức tạp vẫn cần người hướng dẫn.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "25-t0.wav",
+        "pitch_std_st": 3.12,
+        "pitch_range_st": 8.48,
+        "score": 5.24,
+        "duration_s": 5.12,
+        "whisper": {
+          "heard": "1 đến 2 năm, khoảng 25 triệu. Tự làm được việc đơn giản, việc phức tạp vẫn cần người hướng dẫn.",
+          "ratio": 0.782608695652174,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "25-t1.wav",
+        "pitch_std_st": 3.08,
+        "pitch_range_st": 8.21,
+        "score": 5.14,
+        "duration_s": 5.36,
+        "whisper": {
+          "heard": "1 đến 2 năm khoảng 25 triệu. Tự làm được việc đơn giản, việc phức tạp vẫn cần người hướng dẫn.",
+          "ratio": 0.782608695652174,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "25-t2.wav",
+        "pitch_std_st": 2.98,
+        "pitch_range_st": 8.01,
+        "score": 4.98,
+        "duration_s": 5.04
+      },
+      {
+        "take": 3,
+        "file": "25-t3.wav",
+        "pitch_std_st": 3.07,
+        "pitch_range_st": 8.03,
+        "score": 5.08,
+        "duration_s": 5.76
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "26": {
+    "sceneId": "bac-middle",
+    "voice": "Hải Đăng",
+    "ttsText": "Ba đến bốn năm, khoảng ba mươi triệu. Làm độc lập, không cần kèm sát, bắt đầu chỉ việc cho người mới.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "26-t0.wav",
+        "pitch_std_st": 3.24,
+        "pitch_range_st": 9.29,
+        "score": 5.57,
+        "duration_s": 5.04,
+        "whisper": {
+          "heard": "3 đến 4 năm, khoảng 30 triệu. Làm độc lập, không cần kèm sát, bắt đầu chỉ việc cho người mới.",
+          "ratio": 0.8181818181818182,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "26-t1.wav",
+        "pitch_std_st": 2.85,
+        "pitch_range_st": 7.56,
+        "score": 4.74,
+        "duration_s": 4.96
+      },
+      {
+        "take": 2,
+        "file": "26-t2.wav",
+        "pitch_std_st": 3.06,
+        "pitch_range_st": 7.99,
+        "score": 5.06,
+        "duration_s": 5.12
+      },
+      {
+        "take": 3,
+        "file": "26-t3.wav",
+        "pitch_std_st": 3.25,
+        "pitch_range_st": 8.68,
+        "score": 5.42,
+        "duration_s": 5.28,
+        "whisper": {
+          "heard": "3 đến 4 năm khoảng 30 triệu làm độc lập không cần kèm sát bắt đầu chỉ việc cho người mới",
+          "ratio": 0.8181818181818182,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "27": {
+    "sceneId": "bac-senior",
+    "voice": "Hải Đăng",
+    "ttsText": "Năm đến tám năm, khoảng bốn mươi triệu. Nhận bài toán khó, tìm giải pháp, xem lại code và kèm người khác.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "27-t0.wav",
+        "pitch_std_st": 3.42,
+        "pitch_range_st": 9.17,
+        "score": 5.72,
+        "duration_s": 5.52,
+        "whisper": {
+          "heard": "5-8 năm khoảng 40 triệu, nhưng bài toán khó tìm giải pháp, xem lại code và kèm người khác.",
+          "ratio": 0.7272727272727273,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "27-t1.wav",
+        "pitch_std_st": 3.29,
+        "pitch_range_st": 8.32,
+        "score": 5.37,
+        "duration_s": 4.88,
+        "whisper": {
+          "heard": "5-8 năm khoảng 40 triệu, nhận bài toàn khó, tìm giải pháp, xem lại code và kèm người khác.",
+          "ratio": 0.7272727272727273,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "27-t2.wav",
+        "pitch_std_st": 3.1,
+        "pitch_range_st": 8.42,
+        "score": 5.21,
+        "duration_s": 5.68
+      },
+      {
+        "take": 3,
+        "file": "27-t3.wav",
+        "pitch_std_st": 3.15,
+        "pitch_range_st": 7.75,
+        "score": 5.09,
+        "duration_s": 5.12
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true,
+    "override": "picked by Claude: the cleanest Whisper transcript of the top takes"
+  },
+  "28": {
+    "sceneId": "bac-tren-8",
+    "voice": "Hải Đăng",
+    "ttsText": "Trên tám năm, khoảng năm mươi lăm triệu một tháng. Nhưng khoan… đừng chỉ nhìn con số.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "28-t0.wav",
+        "pitch_std_st": 3.68,
+        "pitch_range_st": 9.71,
+        "score": 6.11,
+        "duration_s": 4,
+        "whisper": {
+          "heard": "Trên 8 năm, khoảng 55 triệu một tháng, nhưng khoan, đừng chỉ nhìn con số.",
+          "ratio": 0.7647058823529411,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "28-t1.wav",
+        "pitch_std_st": 3.03,
+        "pitch_range_st": 7.74,
+        "score": 4.96,
+        "duration_s": 4.08
+      },
+      {
+        "take": 2,
+        "file": "28-t2.wav",
+        "pitch_std_st": 3.45,
+        "pitch_range_st": 9.08,
+        "score": 5.72,
+        "duration_s": 4.4
+      },
+      {
+        "take": 3,
+        "file": "28-t3.wav",
+        "pitch_std_st": 3.83,
+        "pitch_range_st": 9.72,
+        "score": 6.26,
+        "duration_s": 4,
+        "whisper": {
+          "heard": "Trên 8 năm, khoảng 55 triệu một tháng. Nhưng khoan, đừng chỉ nhìn con số.",
+          "ratio": 0.7647058823529411,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "29": {
+    "sceneId": "luu-y-luong",
+    "voice": "Hải Đăng",
+    "ttsText": "Các số trên bậc thang là mức đứng giữa của một khảo sát. Báo cáo khác ghi người mới ra trường từ mười ba đến ba mươi hai triệu. Lương còn tuỳ công ty, thành phố và tay nghề.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "29-t0.wav",
+        "pitch_std_st": 3.53,
+        "pitch_range_st": 9.08,
+        "score": 5.8,
+        "duration_s": 8.56,
+        "whisper": {
+          "heard": "Các số trên bậc thang là mức đứng giữa của một khảo sát. Báo cáo khác ghi người mới ra trường từ 13 đến 32 triệu. Lương còn tùy công ty, thành phố và tay nghề.",
+          "ratio": 0.8461538461538461,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "29-t1.wav",
+        "pitch_std_st": 3.3,
+        "pitch_range_st": 8.62,
+        "score": 5.46,
+        "duration_s": 8.32,
+        "whisper": {
+          "heard": "Các số trên bậc thang là mức đứng giữa của một khảo sát. Báo cáo khác ti người mới ra trường từ 13 đến 32 triệu. Lương còn tùy công ty, thành phố và tay nghề.",
+          "ratio": 0.8205128205128205,
+          "extra": 2
+        }
+      },
+      {
+        "take": 2,
+        "file": "29-t2.wav",
+        "pitch_std_st": 3.73,
+        "pitch_range_st": 10.5,
+        "score": 6.36,
+        "duration_s": 8,
+        "whisper": {
+          "heard": "Các số trên bậc thang là mức đứng giữa của một khảo sát. Báo cáo khác ghi người mới ra trường từ 13 đến 32 triệu. Lương còn tùy công ty thành phố và tay nghề.",
+          "ratio": 0.8461538461538461,
+          "extra": 1
+        }
+      },
+      {
+        "take": 3,
+        "file": "29-t3.wav",
+        "pitch_std_st": 3.03,
+        "pitch_range_st": 7.66,
+        "score": 4.94,
+        "duration_s": 8.24
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "30": {
+    "sceneId": "gioi-do-1",
+    "voice": "Hải Đăng",
+    "ttsText": "Chênh lệch bao nhiêu? Dưới năm năm trong nghề, báo cáo đó ghi từ hai mươi ba đến tám mươi hai triệu một tháng, tuỳ kinh nghiệm, kỹ năng, trách nhiệm công việc và công ty.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "30-t0.wav",
+        "pitch_std_st": 3.35,
+        "pitch_range_st": 8.21,
+        "score": 5.4,
+        "duration_s": 8.16,
+        "whisper": {
+          "heard": "Trên lệch bao nhiêu? Dưới 5 năm trong nghề, báo cáo đó ghi từ 23 đến 82 triệu một tháng tùy kinh nghiệm, kỹ năng, trách nhiệm công việc và công ty.",
+          "ratio": 0.75,
+          "extra": 2
+        }
+      },
+      {
+        "take": 1,
+        "file": "30-t1.wav",
+        "pitch_std_st": 2.8,
+        "pitch_range_st": 7.45,
+        "score": 4.66,
+        "duration_s": 8.16
+      },
+      {
+        "take": 2,
+        "file": "30-t2.wav",
+        "pitch_std_st": 3.18,
+        "pitch_range_st": 8.06,
+        "score": 5.2,
+        "duration_s": 8.24,
+        "whisper": {
+          "heard": "Tranh lệch bao nhiêu? Dưới 5 năm trong nghề, báo cáo đó ghi từ 23 đến 82 triệu một tháng thùy kinh nghiệm, kỹ năng, trách nhiệm công việc và công ty.",
+          "ratio": 0.75,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "30-t3.wav",
+        "pitch_std_st": 3.16,
+        "pitch_range_st": 8.05,
+        "score": 5.17,
+        "duration_s": 8.48,
+        "whisper": {
+          "heard": "Trên lịch bao nhiêu? Dưới 5 năm trong nghề, báo cáo đó ghi từ 23 đến 82 triệu một tháng, tùy kinh nghiệm, kỹ năng, trách nhiệm công việc và công ty.",
+          "ratio": 0.7222222222222222,
+          "extra": 3
+        }
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "31": {
+    "sceneId": "gioi-do-2",
+    "voice": "Hải Đăng",
+    "ttsText": "Lên cấp cũng vậy… số năm không quyết định tất cả. Nhà tuyển dụng ngày càng coi trọng người đã chứng tỏ được khả năng giải quyết vấn đề.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "31-t0.wav",
+        "pitch_std_st": 2.8,
+        "pitch_range_st": 7.16,
+        "score": 4.59,
+        "duration_s": 6.48
+      },
+      {
+        "take": 1,
+        "file": "31-t1.wav",
+        "pitch_std_st": 3.4,
+        "pitch_range_st": 9.49,
+        "score": 5.77,
+        "duration_s": 6.56,
+        "whisper": {
+          "heard": "Lên cấp cũng vậy. Số 5 không quyết định tất cả, nhà tuyển dụng ngày càng coi trọng người đã chứng tỏ được khả năng giải quyết vấn đề.",
+          "ratio": 0.9655172413793104,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "31-t2.wav",
+        "pitch_std_st": 3.11,
+        "pitch_range_st": 7.9,
+        "score": 5.09,
+        "duration_s": 6.8
+      },
+      {
+        "take": 3,
+        "file": "31-t3.wav",
+        "pitch_std_st": 3.37,
+        "pitch_range_st": 8.51,
+        "score": 5.5,
+        "duration_s": 6.32,
+        "whisper": {
+          "heard": "Lên cấp cũng vậy, số 5 không quyết định tất cả, nhà tuyển dụng ngày càng coi trọng người đã chứng tỏ được khả năng giải quyết vấn đề.",
+          "ratio": 0.9655172413793104,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true
+  },
+  "32": {
+    "sceneId": "hai-huong",
+    "voice": "Hải Đăng",
+    "ttsText": "Leo thêm một đoạn sẽ gặp ngã rẽ. Làm chuyên gia, thiết kế hệ thống cho cả nhóm… hay làm quản lý, dẫn dắt và giúp mọi người tiến bộ. Chọn chưa hợp thường vẫn đổi được.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "32-t0.wav",
+        "pitch_std_st": 3.3,
+        "pitch_range_st": 8.23,
+        "score": 5.36,
+        "duration_s": 8.88
+      },
+      {
+        "take": 1,
+        "file": "32-t1.wav",
+        "pitch_std_st": 3.33,
+        "pitch_range_st": 9.11,
+        "score": 5.61,
+        "duration_s": 8.32,
+        "whisper": {
+          "heard": "Leo K một đoạn sẽ gặp ngã rẽ, làm chuyên gia, thiết kế hệ thống cho cả nhóm, hay làm quản lý dẫn dắt và giúp mọi người tiến bộ, chọn chưa hợp thường vẫn đổi được.",
+          "ratio": 0.972972972972973,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "32-t2.wav",
+        "pitch_std_st": 3.07,
+        "pitch_range_st": 8.09,
+        "score": 5.09,
+        "duration_s": 8.88
+      },
+      {
+        "take": 3,
+        "file": "32-t3.wav",
+        "pitch_std_st": 3.3,
+        "pitch_range_st": 8.5,
+        "score": 5.43,
+        "duration_s": 8.72,
+        "whisper": {
+          "heard": "Leo thêm một đoạn sẽ gặp ngã rẽ, làm chuyên gia, thiết kế hệ thống cho cả nhóm, hay làm quản lý dẫn dắt và giúp mọi người tiến bộ. Chọn chưa hợp thường vẫn đổi được.",
+          "ratio": 1,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true,
+    "override": "cleanest Whisper transcript of the top takes"
+  },
+  "33": {
+    "sceneId": "hoc-dai-hoc",
+    "voice": "Hải Đăng",
+    "ttsText": "Học gì? Ở đại học có các ngành như Khoa học máy tính, Kỹ thuật phần mềm, Công nghệ thông tin, Hệ thống thông tin.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "33-t0.wav",
+        "pitch_std_st": 3.34,
+        "pitch_range_st": 9.53,
+        "score": 5.72,
+        "duration_s": 5.84,
+        "whisper": {
+          "heard": "Học di ở đại học có các ngành như khoa học máy tính, kỹ thuật phần mềm, công nghệ thông tin, hệ thống thông tin,",
+          "ratio": 0.96,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "33-t1.wav",
+        "pitch_std_st": 3.34,
+        "pitch_range_st": 8.8,
+        "score": 5.54,
+        "duration_s": 5.6,
+        "whisper": {
+          "heard": "Học ghi. Ở đại học có các ngành như khoa học máy tính, kỹ thuật phần mềm, công nghệ thông tin, hệ thống thông tin,",
+          "ratio": 0.96,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "33-t2.wav",
+        "pitch_std_st": 2.6,
+        "pitch_range_st": 7.25,
+        "score": 4.42,
+        "duration_s": 5.68,
+        "whisper": {
+          "heard": "Học gì? Ở đại học có các ngành như khoa học máy tính, kỹ thuật phần mềm, công nghệ thông tin, hệ thống thông tin.",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "33-t3.wav",
+        "pitch_std_st": 2.98,
+        "pitch_range_st": 7.72,
+        "score": 4.91,
+        "duration_s": 5.36,
+        "whisper": {
+          "heard": "Học Dì",
+          "ratio": 0.04,
+          "extra": 1
+        }
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": true,
+    "override": "picked by Claude: the cleanest Whisper transcript of the top takes"
+  },
+  "34": {
+    "sceneId": "hoc-ai-du-lieu",
+    "voice": "Hải Đăng",
+    "ttsText": "Nếu thích ây ai hay dữ liệu, có ngành Trí tuệ nhân tạo và Khoa học dữ liệu.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "34-t0.wav",
+        "pitch_std_st": 3.04,
+        "pitch_range_st": 6.85,
+        "score": 4.75,
+        "duration_s": 3.76
+      },
+      {
+        "take": 1,
+        "file": "34-t1.wav",
+        "pitch_std_st": 2.68,
+        "pitch_range_st": 6.41,
+        "score": 4.29,
+        "duration_s": 3.68
+      },
+      {
+        "take": 2,
+        "file": "34-t2.wav",
+        "pitch_std_st": 3.67,
+        "pitch_range_st": 9.02,
+        "score": 5.93,
+        "duration_s": 3.44,
+        "whisper": {
+          "heard": "Nếu thích AI hay dữ liệu, có ngành trí tuệ nhân tạo và khoa học dữ liệu.",
+          "ratio": 0.9444444444444444,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "34-t3.wav",
+        "pitch_std_st": 3.25,
+        "pitch_range_st": 7.86,
+        "score": 5.22,
+        "duration_s": 3.84,
+        "whisper": {
+          "heard": "Nếu thích AI hay dữ liệu, có ngành trí tuệ nhân tạo và khoa học dữ liệu.",
+          "ratio": 0.9444444444444444,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": true
+  },
+  "35": {
+    "sceneId": "hoc-cao-dang",
+    "voice": "Hải Đăng",
+    "ttsText": "Cao đẳng, trung cấp cũng có ngành Lập trình máy tính. Theo một báo cáo, gần tám trong mười người làm ai ti được hỏi học đại học, hơn một trong mười học cao đẳng.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "35-t0.wav",
+        "pitch_std_st": 3.11,
+        "pitch_range_st": 8.27,
+        "score": 5.18,
+        "duration_s": 7.28
+      },
+      {
+        "take": 1,
+        "file": "35-t1.wav",
+        "pitch_std_st": 3.5,
+        "pitch_range_st": 9.06,
+        "score": 5.77,
+        "duration_s": 7.44,
+        "whisper": {
+          "heard": "Cao đẳng, trung cấp cũng có ngành lập trình máy tính, theo một báo cáo gần 8 trong 10 người làm IT được khỏi học đại học, hơn 1 trong 10 học cao đẳng.",
+          "ratio": 0.8,
+          "extra": 2
+        }
+      },
+      {
+        "take": 2,
+        "file": "35-t2.wav",
+        "pitch_std_st": 3.32,
+        "pitch_range_st": 8.67,
+        "score": 5.49,
+        "duration_s": 7.92
+      },
+      {
+        "take": 3,
+        "file": "35-t3.wav",
+        "pitch_std_st": 3.55,
+        "pitch_range_st": 9.99,
+        "score": 6.05,
+        "duration_s": 7.84,
+        "whisper": {
+          "heard": "Cao đẳng, trung cấp cũng có ngành lập trình máy tính. Theo một báo cáo, gần 8 trong 10 người làm IT được khỏi học đại học, hơn 1 trong 10 học cao đẳng.",
+          "ratio": 0.8,
+          "extra": 2
+        }
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": false
+  },
+  "36": {
+    "sceneId": "ky-nang-1",
+    "voice": "Hải Đăng",
+    "ttsText": "Kỹ năng thì sao? Ngoài chuyên môn, tiếng Anh là tiêu chí tuyển dụng quan trọng, theo một báo cáo lương mới đây.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "36-t0.wav",
+        "pitch_std_st": 3.25,
+        "pitch_range_st": 8.92,
+        "score": 5.48,
+        "duration_s": 5.04,
+        "whisper": {
+          "heard": "Kỹ năng thì sao? Ngoài chuyên môn, tiếng Anh là tiêu chí tuyển dụng quan trọng, theo một báo cáo lưu mới đây.",
+          "ratio": 0.9565217391304348,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "36-t1.wav",
+        "pitch_std_st": 2.72,
+        "pitch_range_st": 7.39,
+        "score": 4.56,
+        "duration_s": 5.04
+      },
+      {
+        "take": 2,
+        "file": "36-t2.wav",
+        "pitch_std_st": 3.18,
+        "pitch_range_st": 8.55,
+        "score": 5.32,
+        "duration_s": 4.88,
+        "whisper": {
+          "heard": "Kỹ năng thì sao? Ngoài chuyên môn, tiếng Anh là tiêu chí tuyển dụng quan trọng, theo một báo cáo lương mới đây.",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "36-t3.wav",
+        "pitch_std_st": 2.59,
+        "pitch_range_st": 6.49,
+        "score": 4.22,
+        "duration_s": 5.2
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": true,
+    "override": "cleanest Whisper transcript of the top takes"
+  },
+  "37": {
+    "sceneId": "ky-nang-2",
+    "voice": "Hải Đăng",
+    "ttsText": "Rồi giao tiếp và làm việc nhóm. Theo một báo cáo, nhiều ứng viên ai ti còn thiếu kỹ năng giao tiếp.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "37-t0.wav",
+        "pitch_std_st": 3.45,
+        "pitch_range_st": 8.39,
+        "score": 5.55,
+        "duration_s": 4.64,
+        "whisper": {
+          "heard": "Rồi giao tiếp và làm việc nhóm. Theo một báo cáo, nhiều ứng viên, IT còn thiếu kỹ năng giao tiếp.",
+          "ratio": 0.9090909090909091,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "37-t1.wav",
+        "pitch_std_st": 3.15,
+        "pitch_range_st": 8.41,
+        "score": 5.25,
+        "duration_s": 4.4
+      },
+      {
+        "take": 2,
+        "file": "37-t2.wav",
+        "pitch_std_st": 3.45,
+        "pitch_range_st": 9.74,
+        "score": 5.88,
+        "duration_s": 4.72,
+        "whisper": {
+          "heard": "Rồi giao tiếp và làm việc nhóm. Theo một báo cáo, nhiều ứng viện IT còn thiếu kỹ năng giao tiếp.",
+          "ratio": 0.8636363636363636,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "37-t3.wav",
+        "pitch_std_st": 3.25,
+        "pitch_range_st": 7.87,
+        "score": 5.21,
+        "duration_s": 4.88
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": true
+  },
+  "38": {
+    "sceneId": "ky-nang-3",
+    "voice": "Hải Đăng",
+    "ttsText": "Và dự án thật. Nhà tuyển dụng ngày càng coi trọng sản phẩm bạn đã làm được.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "38-t0.wav",
+        "pitch_std_st": 2.49,
+        "pitch_range_st": 6.96,
+        "score": 4.23,
+        "duration_s": 3.68
+      },
+      {
+        "take": 1,
+        "file": "38-t1.wav",
+        "pitch_std_st": 2.95,
+        "pitch_range_st": 8.37,
+        "score": 5.04,
+        "duration_s": 3.92
+      },
+      {
+        "take": 2,
+        "file": "38-t2.wav",
+        "pitch_std_st": 3.71,
+        "pitch_range_st": 9.51,
+        "score": 6.08,
+        "duration_s": 3.52,
+        "whisper": {
+          "heard": "Và dự án thật, nhà tuyển dụng ngày càng coi trọng sản phẩm bạn đã làm được",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "38-t3.wav",
+        "pitch_std_st": 3.16,
+        "pitch_range_st": 8.81,
+        "score": 5.37,
+        "duration_s": 3.76,
+        "whisper": {
+          "heard": "Và dự án thật, nhà tuyển dụng ngày càng coi trọng sản phẩm bạn đã làm được.",
+          "ratio": 1,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": true
+  },
+  "39": {
+    "sceneId": "bat-dau",
+    "voice": "Hải Đăng",
+    "ttsText": "Còn đang đi học? Bắt đầu từ tiếng Anh, và thử làm một dự án nhỏ, như trang oép giới thiệu lớp bạn.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "39-t0.wav",
+        "pitch_std_st": 2.61,
+        "pitch_range_st": 6.36,
+        "score": 4.2,
+        "duration_s": 5.2,
+        "whisper": {
+          "heard": "còn đang đi học, bắt đầu từ tiếng Anh và thử làm một dự án nhỏ như trang OF giới thiệu lớp bạn.",
+          "ratio": 0.9565217391304348,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "39-t1.wav",
+        "pitch_std_st": 3.48,
+        "pitch_range_st": 9.65,
+        "score": 5.89,
+        "duration_s": 4.72,
+        "whisper": {
+          "heard": "Con đang đi học, bắt đầu từ tiếng Anh và thử làm một dự án nhỏ như chàng OF giới thiệu lớp bạn",
+          "ratio": 0.8695652173913043,
+          "extra": 3
+        }
+      },
+      {
+        "take": 2,
+        "file": "39-t2.wav",
+        "pitch_std_st": 2.4,
+        "pitch_range_st": 5.97,
+        "score": 3.89,
+        "duration_s": 4.88
+      },
+      {
+        "take": 3,
+        "file": "39-t3.wav",
+        "pitch_std_st": 2.47,
+        "pitch_range_st": 6.47,
+        "score": 4.09,
+        "duration_s": 4.8
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": true
+  },
+  "40": {
+    "sceneId": "question",
+    "voice": "Hải Đăng",
+    "ttsText": "Viết code chỉ là một phần của nghề này. Bạn muốn xem một ngày của nghề nào tiếp theo? Bình luận cho mình nhé!",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "40-t0.wav",
+        "pitch_std_st": 3.95,
+        "pitch_range_st": 10.8,
+        "score": 6.65,
+        "duration_s": 5.04,
+        "whisper": {
+          "heard": "Viết code chỉ là một phần của ngày này. Bạn muốn xem một ngày của ngày nào tiếp theo? Bình luận cho mình nhé!",
+          "ratio": 0.9166666666666666,
+          "extra": 2
+        }
+      },
+      {
+        "take": 1,
+        "file": "40-t1.wav",
+        "pitch_std_st": 3.77,
+        "pitch_range_st": 9.73,
+        "score": 6.21,
+        "duration_s": 5.2
+      },
+      {
+        "take": 2,
+        "file": "40-t2.wav",
+        "pitch_std_st": 4.13,
+        "pitch_range_st": 11.07,
+        "score": 6.89,
+        "duration_s": 5.04,
+        "whisper": {
+          "heard": "Viết cốt chỉ là một phần của nghề này. Bạn muốn xem một ngày của nghề nào tiếp theo? Bình luận cho mình nhé!",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "40-t3.wav",
+        "pitch_std_st": 3.52,
+        "pitch_range_st": 8.64,
+        "score": 5.68,
+        "duration_s": 5.28
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": true
+  },
+  "01": {
+    "sceneId": "hook",
+    "voice": "Hải Đăng",
+    "ttsText": "Viết code cả ngày? Chỉ khoảng mười lăm phần trăm… theo khảo sát ở Mỹ.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "01-t0.wav",
+        "pitch_std_st": 3.47,
+        "pitch_range_st": 9.23,
+        "score": 5.77,
+        "duration_s": 3.68
+      },
+      {
+        "take": 1,
+        "file": "01-t1.wav",
+        "pitch_std_st": 3.27,
+        "pitch_range_st": 8.63,
+        "score": 5.43,
+        "duration_s": 3.52
+      },
+      {
+        "take": 2,
+        "file": "01-t2.wav",
+        "pitch_std_st": 3.62,
+        "pitch_range_st": 10.17,
+        "score": 6.17,
+        "duration_s": 3.76,
+        "whisper": {
+          "heard": "Viết cốt cả ngày chỉ khoảng 15%, theo khảo sát ở Mỹ.",
+          "ratio": 0.7333333333333333,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "01-t3.wav",
+        "pitch_std_st": 3.68,
+        "pitch_range_st": 9.38,
+        "score": 6.02,
+        "duration_s": 3.84,
+        "whisper": {
+          "heard": "Viết cốt cả ngày, chỉ khoảng 15% theo khảo sát ở Mỹ.",
+          "ratio": 0.7333333333333333,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 2,
+    "chosenOk": false
+  },
+  "02": {
+    "sceneId": "ban-do",
+    "voice": "Hải Đăng",
+    "ttsText": "Còn lại làm gì? Đi hết một ngày với mình. Rồi tới khó khăn, thuận lợi, lương từng bậc, và học gì.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "02-t0.wav",
+        "pitch_std_st": 3.07,
+        "pitch_range_st": 7.6,
+        "score": 4.97,
+        "duration_s": 4.96
+      },
+      {
+        "take": 1,
+        "file": "02-t1.wav",
+        "pitch_std_st": 4.04,
+        "pitch_range_st": 10.02,
+        "score": 6.54,
+        "duration_s": 5.44,
+        "whisper": {
+          "heard": "Có lại làm gì, đi hết một ngày với mình, rồi tới khó khăn, thuận lợi, lương từng bậc và học gì.",
+          "ratio": 0.9545454545454546,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "02-t2.wav",
+        "pitch_std_st": 3.05,
+        "pitch_range_st": 8.31,
+        "score": 5.13,
+        "duration_s": 4.8,
+        "whisper": {
+          "heard": "Còn lại làm gì? Đi hết một ngày với mình, rồi tới khó khăn thuận lợi lương từng bậc và học gì?",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 3,
+        "file": "02-t3.wav",
+        "pitch_std_st": 2.97,
+        "pitch_range_st": 7.57,
+        "score": 4.86,
+        "duration_s": 4.56
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true
+  },
+  "03": {
+    "sceneId": "vong-doi",
+    "voice": "Hải Đăng",
+    "ttsText": "Làm phần mềm thường đi theo một vòng… lập kế hoạch, phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai, bảo trì. Hôm nay, xem mình đi qua những bước nào nhé.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "03-t0.wav",
+        "pitch_std_st": 3.1,
+        "pitch_range_st": 8.06,
+        "score": 5.12,
+        "duration_s": 7.76
+      },
+      {
+        "take": 1,
+        "file": "03-t1.wav",
+        "pitch_std_st": 3.41,
+        "pitch_range_st": 8.96,
+        "score": 5.65,
+        "duration_s": 7.52,
+        "whisper": {
+          "heard": "Làm phần mềm thường đi theo một vòng, lập kế hoạch, phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai bảo trì. Hôm nay xem mình đi qua những bước nào nhé!",
+          "ratio": 1,
+          "extra": 0
+        }
+      },
+      {
+        "take": 2,
+        "file": "03-t2.wav",
+        "pitch_std_st": 3.36,
+        "pitch_range_st": 8.45,
+        "score": 5.47,
+        "duration_s": 7.92
+      },
+      {
+        "take": 3,
+        "file": "03-t3.wav",
+        "pitch_std_st": 3.52,
+        "pitch_range_st": 9.17,
+        "score": 5.81,
+        "duration_s": 7.92,
+        "whisper": {
+          "heard": "Làm phân mềm thường đi theo một vòng, lập kế hoạch, phân tích yêu cầu, thiết kế, lập trình kiểm thử, triển khai bảo trì. Hôm nay xem mình đi qua những bước nào nhé!",
+          "ratio": 0.9714285714285714,
+          "extra": 1
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "04": {
+    "sceneId": "den-noi",
+    "voice": "Hải Đăng",
+    "ttsText": "Tám giờ hai lăm. Chưa code vội, đọc tin nhắn nhóm đã, xem hôm nay được giao gì.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "04-t0.wav",
+        "pitch_std_st": 3.61,
+        "pitch_range_st": 8.72,
+        "score": 5.79,
+        "duration_s": 4.64,
+        "whisper": {
+          "heard": "8h25, chưa cốt vội đọc tin nhắn nhóm đã, xem hôm nay được giao gì.",
+          "ratio": 0.7777777777777778,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "04-t1.wav",
+        "pitch_std_st": 3.12,
+        "pitch_range_st": 7.43,
+        "score": 4.97,
+        "duration_s": 3.84
+      },
+      {
+        "take": 2,
+        "file": "04-t2.wav",
+        "pitch_std_st": 2.17,
+        "pitch_range_st": 5.67,
+        "score": 3.59,
+        "duration_s": 4
+      },
+      {
+        "take": 3,
+        "file": "04-t3.wav",
+        "pitch_std_st": 3.12,
+        "pitch_range_st": 7.86,
+        "score": 5.08,
+        "duration_s": 4.16,
+        "whisper": {
+          "heard": "8h25, trước cốt vội, đọc tin nhằm nhóm đã xem hôm nay được giao gì.",
+          "ratio": 0.6666666666666666,
+          "extra": 2
+        }
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": false
+  },
+  "05": {
+    "sceneId": "sang",
+    "voice": "Hải Đăng",
+    "ttsText": "Tám rưỡi, nhóm mình họp nhanh mười lăm phút. Ai làm gì hôm nay, ai đang vướng.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "05-t0.wav",
+        "pitch_std_st": 2.22,
+        "pitch_range_st": 6.02,
+        "score": 3.73,
+        "duration_s": 3.92
+      },
+      {
+        "take": 1,
+        "file": "05-t1.wav",
+        "pitch_std_st": 2.95,
+        "pitch_range_st": 8.22,
+        "score": 5,
+        "duration_s": 3.92
+      },
+      {
+        "take": 2,
+        "file": "05-t2.wav",
+        "pitch_std_st": 3.27,
+        "pitch_range_st": 9.37,
+        "score": 5.61,
+        "duration_s": 4,
+        "whisper": {
+          "heard": "'Tam rưỡi, nhóm mình họp nhanh 15 phút, ai làm gì hôm nay, ai đang vướng.'",
+          "ratio": 0.8235294117647058,
+          "extra": 1
+        }
+      },
+      {
+        "take": 3,
+        "file": "05-t3.wav",
+        "pitch_std_st": 3.04,
+        "pitch_range_st": 8.84,
+        "score": 5.25,
+        "duration_s": 3.84,
+        "whisper": {
+          "heard": "8h30, nhóm mình họp nhanh 15 phút. Ai làm gì hôm nay, ai đang vướng?",
+          "ratio": 0.7647058823529411,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true,
+    "override": "picked by Claude: the cleanest Whisper transcript of the top takes"
+  },
+  "06": {
+    "sceneId": "doc-yeu-cau",
+    "voice": "Hải Đăng",
+    "ttsText": "Chín giờ, đọc yêu cầu của tính năng mới. Chỗ nào chưa rõ thì hỏi ngay người phụ trách sản phẩm.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "06-t0.wav",
+        "pitch_std_st": 3.66,
+        "pitch_range_st": 9.47,
+        "score": 6.03,
+        "duration_s": 4.88,
+        "whisper": {
+          "heard": "9 giờ, đọc yêu cầu của tính năng mới. Chỗ nào chưa rõ thì hỏi ngay người phụ trách sản phẩm.",
+          "ratio": 0.9523809523809523,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "06-t1.wav",
+        "pitch_std_st": 3.47,
+        "pitch_range_st": 8.87,
+        "score": 5.68,
+        "duration_s": 4.64
+      },
+      {
+        "take": 2,
+        "file": "06-t2.wav",
+        "pitch_std_st": 3.61,
+        "pitch_range_st": 9.68,
+        "score": 6.02,
+        "duration_s": 5.2
+      },
+      {
+        "take": 3,
+        "file": "06-t3.wav",
+        "pitch_std_st": 3.62,
+        "pitch_range_st": 9.88,
+        "score": 6.09,
+        "duration_s": 4.8,
+        "whisper": {
+          "heard": "9h, đọc yêu cầu của tính năng mới. Chỗ nào chưa rõ thì hỏi ngay người phụ trách sản phẩm.",
+          "ratio": 0.9047619047619048,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "07": {
+    "sceneId": "viet-code",
+    "voice": "Hải Đăng",
+    "ttsText": "Rồi viết code. Trợ lý ây ai gợi ý từng đoạn, nhưng mình vẫn phải đọc kỹ, vì gợi ý không phải lúc nào cũng đúng.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "07-t0.wav",
+        "pitch_std_st": 3.29,
+        "pitch_range_st": 8.27,
+        "score": 5.36,
+        "duration_s": 5.84,
+        "whisper": {
+          "heard": "Rồi viết cột, trợ lý AI gợi ý từng đoạn nhưng mình vẫn phải đọc kỹ vì gợi ý không phải lúc nào cũng đúng",
+          "ratio": 0.9230769230769231,
+          "extra": 1
+        }
+      },
+      {
+        "take": 1,
+        "file": "07-t1.wav",
+        "pitch_std_st": 2.85,
+        "pitch_range_st": 7.68,
+        "score": 4.77,
+        "duration_s": 5.84
+      },
+      {
+        "take": 2,
+        "file": "07-t2.wav",
+        "pitch_std_st": 3.08,
+        "pitch_range_st": 8.48,
+        "score": 5.2,
+        "duration_s": 5.52
+      },
+      {
+        "take": 3,
+        "file": "07-t3.wav",
+        "pitch_std_st": 3.25,
+        "pitch_range_st": 8.64,
+        "score": 5.41,
+        "duration_s": 5.76,
+        "whisper": {
+          "heard": "Rồi viết code, trợ lý AI gợi ý từng đoạn nhưng mình vẫn phải đọc kỹ vì gợi ý không phải lúc nào cũng đúng.",
+          "ratio": 0.9615384615384616,
+          "extra": 0
+        }
+      }
+    ],
+    "chosen": 3,
+    "chosenOk": true
+  },
+  "08": {
+    "sceneId": "nhin-lai",
+    "voice": "Hải Đăng",
+    "ttsText": "Chạy thử, hỏng thì sửa. Nhìn lại mới thấy… viết code chỉ là một phần. Còn lại có sửa lỗi, họp, trả lời i meo…",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "08-t0.wav",
+        "pitch_std_st": 3.32,
+        "pitch_range_st": 8.87,
+        "score": 5.54,
+        "duration_s": 6.24
+      },
+      {
+        "take": 1,
+        "file": "08-t1.wav",
+        "pitch_std_st": 3.76,
+        "pitch_range_st": 9.62,
+        "score": 6.17,
+        "duration_s": 6.08,
+        "whisper": {
+          "heard": "Chạy thử hỏng thì sửa. Nhìn lại mới thấy, viết code chỉ là một phần, còn lại có sửa lỗi họp trả lời email.",
+          "ratio": 0.92,
+          "extra": 1
+        }
+      },
+      {
+        "take": 2,
+        "file": "08-t2.wav",
+        "pitch_std_st": 3.66,
+        "pitch_range_st": 9.67,
+        "score": 6.07,
+        "duration_s": 5.92,
+        "whisper": {
+          "heard": "Chạy thử hỏng thì sửa, nhìn lại mới thấy, viết cốt chỉ là một phần, còn lại có sửa lỗi học, trả lời email.",
+          "ratio": 0.88,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "08-t3.wav",
+        "pitch_std_st": 3.11,
+        "pitch_range_st": 7.53,
+        "score": 4.99,
+        "duration_s": 6.08
+      }
+    ],
+    "chosen": 1,
+    "chosenOk": true
+  },
+  "09": {
+    "sceneId": "trao-doi",
+    "voice": "Hải Đăng",
+    "ttsText": "Hai giờ chiều, gửi code cho đồng nghiệp xem lại. Được góp ý tám chỗ… sửa từng chỗ một.",
+    "temperature": 1,
+    "candidates": [
+      {
+        "take": 0,
+        "file": "09-t0.wav",
+        "pitch_std_st": 4.15,
+        "pitch_range_st": 10.5,
+        "score": 6.78,
+        "duration_s": 4.4,
+        "whisper": {
+          "heard": "2 giờ chiều gửi code cho đồng nghiệp xem lại. Được góp ý 8 chỗ, sửa từng chỗ một.",
+          "ratio": 0.8947368421052632,
+          "extra": 0
+        }
+      },
+      {
+        "take": 1,
+        "file": "09-t1.wav",
+        "pitch_std_st": 3.13,
+        "pitch_range_st": 7.94,
+        "score": 5.12,
+        "duration_s": 4.56
+      },
+      {
+        "take": 2,
+        "file": "09-t2.wav",
+        "pitch_std_st": 3.33,
+        "pitch_range_st": 9.07,
+        "score": 5.59,
+        "duration_s": 4.48,
+        "whisper": {
+          "heard": "Hai dây chiều gửi code cho đồng nghiệp xem lại, đưa góp ý 8 chỗ, sửa từng chỗ một.",
+          "ratio": 0.8421052631578947,
+          "extra": 2
+        }
+      },
+      {
+        "take": 3,
+        "file": "09-t3.wav",
+        "pitch_std_st": 3.26,
+        "pitch_range_st": 8.55,
+        "score": 5.4,
+        "duration_s": 4.96
+      }
+    ],
+    "chosen": 0,
+    "chosenOk": true
+  }
+}

@@ -16,7 +16,9 @@ videos/*/*/snapshots/
 content/*/*/qa/**/*.png
 content/*/*/qa/**/*.jpg
 
-# Renders are large binaries: keep them on disk or in external storage, not in git
+# Renders are large binaries: keep them on disk or in external storage, not in git.
+# Exception: a render the channel owner asks to keep goes through Git LFS (.gitattributes)
+# and is added with `git add -f` (e.g. mot-ngay-lap-trinh-vien-20261128-13.mp4).
 videos/*/*/renders/
 
 # Draft/preview audio (regenerable)
@@ -26,4 +28,5 @@ content/*/*/audio/**/*.mp4
 # Per-video raw/alternate voice takes and baked music beds (regenerate with the video's tools/: normalize-voice / make-bed)
 videos/*/*/voice-raw/
 videos/*/*/assets/voice-raw/
+# Mixed music beds: each video's tools/music-bed.mjs rebuilds them from assets/audio/music
 videos/*/*/assets/bgm/

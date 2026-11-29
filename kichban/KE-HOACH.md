@@ -6,13 +6,15 @@ Bảng này cho biết nội dung sắp làm: 10 nhóm ngành, mỗi nhóm 5 ngh
 - Mỗi nghề có một thư mục riêng. Kịch bản của các video về nghề đó nằm trong thư mục ấy.
 - Trạng thái đi theo thứ tự: **Ý tưởng → Kịch bản nháp → Đã duyệt → Đã có video → Đã đăng**. Claude tự cập nhật bảng này mỗi khi một video chuyển bước.
 
+**Từ 28/10/2026, mỗi nghề có một video "Một ngày làm [nghề]"**, dài 3–5 phút, gồm 4 phần: một ngày làm việc, khó khăn và thuận lợi, thăng tiến và lương ở từng bậc, học ngành gì và cần kỹ năng gì. Ý tưởng tình huống của mỗi nghề sẽ thành **điểm nhấn** trong phần "một ngày". Video kể riêng một tình huống vẫn làm được nếu bạn muốn.
+
 ## Công nghệ thông tin
 
 Nghiên cứu và nguồn: [it/top-5-nganh-hot.md](it/top-5-nganh-hot.md)
 
 | # | Nghề | Video | Trạng thái |
 |---|---|---|---|
-| 1 | [Lập trình viên phần mềm (web, mobile, back-end)](it/1-lap-trinh-vien/KE-HOACH.md) | Lỗi trên hệ thống thật sau khi phát hành; Lỗi khi chạy thử trên máy (dev-local-port-bug) | Kịch bản nháp, chờ duyệt; Đã có video |
+| 1 | [Lập trình viên phần mềm (web, mobile, back-end)](it/1-lap-trinh-vien/KE-HOACH.md) | Một ngày làm lập trình viên; Lỗi trên hệ thống thật sau khi phát hành; Lỗi khi chạy thử trên máy (dev-local-port-bug) | Kịch bản nháp; Đã có video (đã kiểm tra, chờ đăng); Đã có video |
 | 2 | [Kỹ sư trí tuệ nhân tạo (AI Engineer)](it/2-ky-su-ai/KE-HOACH.md) | 1 ý tưởng | Ý tưởng |
 | 3 | [Chuyên viên an ninh mạng](it/3-an-ninh-mang/KE-HOACH.md) | 1 ý tưởng | Ý tưởng |
 | 4 | [Chuyên viên phân tích dữ liệu / Kỹ sư dữ liệu](it/4-du-lieu/KE-HOACH.md) | 1 ý tưởng | Ý tưởng |

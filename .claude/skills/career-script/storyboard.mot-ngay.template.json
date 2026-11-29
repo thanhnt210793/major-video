@@ -1,0 +1,502 @@
+{
+  "title": "Một ngày làm <nghề>",
+  "series": "mot-ngay",
+  "status": "draft",
+  "language": "vi-VN",
+  "durationSeconds": 249,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "learningObjective": "<một câu: người xem hiểu nghề này làm gì mỗi ngày, khó và dễ ở đâu, lên cấp và lương ra sao, học ngành gì>",
+  "closingQuestion": "<câu hỏi tương tác cuối video, ví dụ: muốn xem một ngày của nghề nào tiếp theo>",
+  "format": "<mô tả ngắn bối cảnh POV và giọng điệu>",
+  "scenes": [
+    {
+      "id": "hook",
+      "part": "hook",
+      "start": 0,
+      "duration": 4,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ban-do",
+      "part": "hook",
+      "start": 4,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-1",
+      "part": "mot-ngay",
+      "start": 10.5,
+      "duration": 6,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-2",
+      "part": "mot-ngay",
+      "start": 16.5,
+      "duration": 5.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-3",
+      "part": "mot-ngay",
+      "start": 22,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-4",
+      "part": "mot-ngay",
+      "start": 28.5,
+      "duration": 7.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-5",
+      "part": "mot-ngay",
+      "start": 36,
+      "duration": 7.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-6",
+      "part": "mot-ngay",
+      "start": 43.5,
+      "duration": 6,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-7",
+      "part": "mot-ngay",
+      "start": 49.5,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-8",
+      "part": "mot-ngay",
+      "start": 56,
+      "duration": 6,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-9",
+      "part": "mot-ngay",
+      "start": 62,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-10",
+      "part": "mot-ngay",
+      "start": 68.5,
+      "duration": 6,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "ngay-11",
+      "part": "mot-ngay",
+      "start": 74.5,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "kho-khan-1",
+      "part": "kho-khan-thuan-loi",
+      "start": 81,
+      "duration": 7.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "kho-khan-2",
+      "part": "kho-khan-thuan-loi",
+      "start": 88.5,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "kho-khan-3",
+      "part": "kho-khan-thuan-loi",
+      "start": 95,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "thuan-loi-1",
+      "part": "kho-khan-thuan-loi",
+      "start": 102,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "thuan-loi-2",
+      "part": "kho-khan-thuan-loi",
+      "start": 108.5,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "thuan-loi-3",
+      "part": "kho-khan-thuan-loi",
+      "start": 115,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "thuan-loi-4",
+      "part": "kho-khan-thuan-loi",
+      "start": 121.5,
+      "duration": 6,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    },
+    {
+      "id": "luong-mo",
+      "part": "thang-tien-luong",
+      "start": 127.5,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bac-1",
+      "part": "thang-tien-luong",
+      "start": 134.5,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bac-2",
+      "part": "thang-tien-luong",
+      "start": 141.5,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bac-3",
+      "part": "thang-tien-luong",
+      "start": 148.5,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bac-4",
+      "part": "thang-tien-luong",
+      "start": 155.5,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bac-5",
+      "part": "thang-tien-luong",
+      "start": 162.5,
+      "duration": 7.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bac-6",
+      "part": "thang-tien-luong",
+      "start": 170,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "hai-huong",
+      "part": "thang-tien-luong",
+      "start": 177,
+      "duration": 8.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "luu-y-luong",
+      "part": "thang-tien-luong",
+      "start": 185.5,
+      "duration": 8.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "hoc-1",
+      "part": "nganh-hoc",
+      "start": 194,
+      "duration": 8.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "hoc-2",
+      "part": "nganh-hoc",
+      "start": 202.5,
+      "duration": 6,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "hoc-3",
+      "part": "nganh-hoc",
+      "start": 208.5,
+      "duration": 7.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "ky-nang-1",
+      "part": "nganh-hoc",
+      "start": 216,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "ky-nang-2",
+      "part": "nganh-hoc",
+      "start": 223,
+      "duration": 7,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "ky-nang-3",
+      "part": "nganh-hoc",
+      "start": 230,
+      "duration": 7.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "bat-dau",
+      "part": "nganh-hoc",
+      "start": 237.5,
+      "duration": 6.5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": [
+        "fact-001"
+      ]
+    },
+    {
+      "id": "question",
+      "part": "cau-hoi",
+      "start": 244,
+      "duration": 5,
+      "visual": "",
+      "narration": "",
+      "onScreenText": "",
+      "assets": [],
+      "sfx": [],
+      "factIds": []
+    }
+  ],
+  "research": [
+    {
+      "id": "fact-001",
+      "claim": "",
+      "sourceUrl": "",
+      "accessedAt": "",
+      "status": "unverified",
+      "confidence": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,1895 @@
+{
+  "title": "Một ngày làm lập trình viên",
+  "series": "mot-ngay",
+  "status": "approved",
+  "language": "vi-VN",
+  "durationSeconds": 406.4,
+  "lengthOverride": {
+    "maxSeconds": 420,
+    "approvedBy": "chủ kênh (trong chat)",
+    "date": "2026-11-02",
+    "note": "Thêm phần phân tích, giải pháp và hai tình huống gỡ lỗi: \"cứ làm hết tối đa theo kịch bản. không cần giới hạn thời gian.\""
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "learningObjective": "Người xem hiểu một ngày làm việc thật của lập trình viên (phân tích yêu cầu, đưa ra giải pháp, viết code, rồi tự kiểm thử và gỡ lỗi; viết code chỉ là một phần), những khó khăn và thuận lợi của nghề, ở mỗi bậc công việc và lương thay đổi ra sao, và cần học ngành gì, rèn kỹ năng gì để vào nghề.",
+  "closingQuestion": "Bạn muốn xem một ngày của nghề nào tiếp theo?",
+  "format": "Loạt \"Một ngày làm [nghề]\", video đầu tiên, dài khoảng 5 phút 45 giây (chủ kênh bỏ giới hạn độ dài cho video này, 02/11/2026). POV lập trình viên: buổi sáng đi làm (màn hình chia đôi: chạy xe máy lên văn phòng, hoặc làm ở nhà), ban ngày ở bàn làm việc và phòng họp (dùng lại bối cảnh, chị Mai và anh Quân của hai video trước); buổi tối trả lời tin nhắn em họ trên điện thoại, rồi gọi video và vẽ bậc thang lương lên bảng trắng. Mỗi phần mở bằng một thẻ tiêu đề \"Phần N/4\". Giọng vui, nhẹ nhàng.",
+  "hook": {
+    "pattern": "curiosity-question",
+    "promise": "Lương trăm triệu một tháng của người làm IT là thật hay đùa?",
+    "payoffSceneId": "tram-trieu",
+    "alternatives": [
+      "curiosity-question (bản 03/11, chủ kênh đổi sang câu về lương ngày 20/11): Một ngày làm lập trình viên… chỉ ngồi gõ code thôi à? (trả lời ở nhin-lai)",
+      "myth-vs-reality: Ai cũng bảo IT lương trăm triệu. Mới vào nghề thì… khoảng mười hai triệu. (fact-001; vòng mở: vậy ai được trăm triệu?)",
+      "oddly-specific: Mười hai triệu… và một trăm linh một triệu. Cùng một nghề? (fact-059)"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "part": "hook",
+      "start": 0,
+      "duration": 2.9,
+      "visual": "Khung đầu tiên (0,0 s): bàn làm việc buổi sáng, ly cà phê, tay POV trên bàn phím; trên màn hình là một bài đăng mạng xã hội chung chung (không logo, không tên thật): dòng \"Nghe nói: làm IT lương\" và con số \"100.000.000 đ/tháng?\" rất to (dấu hỏi nằm ngay trong bài đăng), chữ xanh ngọc hoặc trắng ngà trên nền navy, tương phản cao nhất khung hình; chữ \"POV: bạn là lập trình viên\" đã hiện sẵn. Từ 0,0 s máy quay đẩy vào bài đăng thật chậm (động tác duy nhất); con số đọc được trước 1,0 s. Tới \"thật hay đùa?\", hai nút bình chọn \"Thật\" và \"Đùa\" bật lên một lần dưới con số (không ghi phần trăm, không nảy); sau đó con trỏ chuột mới vào, dừng lưỡng lự giữa hai nút.",
+      "narration": "Nghe nói làm IT lương trăm triệu… thật hay đùa?",
+      "ttsNarration": "Nghe nói làm ai ti lương trăm triệu… thật hay đùa?",
+      "onScreenText": "POV: bạn là lập trình viên",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Một tiếng \"pốp\" duy nhất khi hai nút bình chọn bật lên; nhạc nền vui, nhịp nhanh vào ngay từ đầu.",
+      "factIds": [
+        "fact-023"
+      ]
+    },
+    {
+      "id": "ban-do",
+      "part": "hook",
+      "start": 2.9,
+      "duration": 6.1,
+      "visual": "Bài đăng của cảnh mở đầu thu nhỏ lại. Máy quay lùi nhẹ: trên viền màn hình dán bốn tờ giấy nhớ \"1 · Một ngày\", \"2 · Khó khăn, thuận lợi\", \"3 · Lương từng bậc\", \"4 · Học gì\". Khi lời đọc tới \"phần ba\", tờ 3 bật lên trước, kèm nhãn nhỏ \"100 triệu?\"; các tờ còn lại bật lên theo lời đọc, tới \"lương từng bậc\" tờ 3 chỉ sáng nhẹ, không bật lại. Chữ \"Video có 4 phần\" chỉ ở lại tới khi tờ giấy nhớ thứ hai bật lên. Cuối cảnh, bốn tờ thu nhỏ thành một dải ở góc trên, ô 1 sáng; dải này ở lại suốt video như thanh tiến độ. Từ cuối cảnh này tới cảnh tram-trieu, ô 3 của dải bốn phần ở góc trên mang một nhãn nhỏ \"100 triệu?\" (chữ trắng ngà trên nền navy, không dùng màu cảnh báo); tới tram-trieu nhãn đổi thành dấu tick.",
+      "narration": "Câu trả lời ở phần ba. Bốn phần nhé: một ngày làm việc, khó khăn, thuận lợi, lương từng bậc, và học gì.",
+      "onScreenText": "Video có 4 phần",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Bốn tiếng bật nhẹ cho bốn tờ giấy nhớ; nhạc nền vui tiếp tục.",
+      "factIds": [
+        "fact-023"
+      ],
+      "ttsNarration": "Câu trả lời ở phần ba. Bốn phần nhé. Một ngày làm việc, khó khăn, thuận lợi, lương từng bậc, và học gì."
+    },
+    {
+      "id": "di-lam",
+      "part": "mot-ngay",
+      "start": 9,
+      "duration": 6.7,
+      "visual": "Mở cảnh, trong 0,5 giây đầu: một đồng hồ lớn hiện 7:30 rồi thu vào góc thành đồng hồ góc; màn hình chia đôi trái, phải mở ra đúng lúc lời đọc tới \"Bảy rưỡi sáng\", cả hai nửa cùng sáng. Nửa trái \"Lên văn phòng\": góc nhìn của người lái xe máy, viền mũ bảo hiểm ở mép trên khung, hai tay luôn trên tay lái; gương chiếu hậu, hàng cây, nhà phố và những xe máy khác vẽ đơn giản, đứng yên; phần chính là cột đèn giao thông: xe dừng sau vạch, đèn đỏ đếm giây (số nhỏ, không phóng to), đèn xanh thì xe từ từ chạy tiếp. Nửa phải \"Làm ở nhà (nếu công ty cho)\", phòng buổi sáng (vẽ mới, không dùng nền bàn học ban đêm): hai nhịp, tay POV tắt chuông báo thức 7:30 trên điện thoại đầu giường, rồi cà phê phin nhỏ giọt vào ly. Khi lời đọc tới \"Hôm nào lên văn phòng\", nửa trái sáng, nửa phải tối đi còn khoảng một nửa; tới \"Hôm nào công ty cho làm ở nhà\" thì đổi lại. Phần chính của nửa phải đặt lệch sang trái, tránh chỗ các nút của TikTok và Shorts. Nhãn nhỏ góc dưới suốt Phần 1: \"Một ngày minh hoạ · mỗi nơi mỗi khác\".",
+      "narration": "Bảy rưỡi sáng. Hôm nào lên văn phòng, mình chạy xe máy đi làm. Hôm nào công ty cho làm ở nhà, mình dậy, pha ly cà phê.",
+      "onScreenText": "7:30 · Đi làm",
+      "assets": [
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "alarm"
+      ],
+      "sound": "Chuông báo thức nhỏ ở nửa phải; nhạc nền vui tiếp tục. Tiếng xe máy và tiếng phố chỉ thêm nếu tìm được âm thanh có giấy phép CC0.",
+      "factIds": [
+        "fact-023"
+      ]
+    },
+    {
+      "id": "vao-may",
+      "part": "mot-ngay",
+      "start": 15.7,
+      "duration": 7.3,
+      "visual": "Đồng hồ góc 8:20, màn hình vẫn chia đôi. Nửa trái: mũ bảo hiểm đặt trên bàn làm việc ở văn phòng, tay bấm nút mở máy. Nửa phải: ly cà phê cạnh máy tính xách tay ở nhà, tay mở máy. Hai nửa bật máy cùng lúc, đúng lúc lời đọc tới \"ngồi vào máy\". Rồi hai nửa tối đi, một thẻ hiện giữa: \"Văn phòng, ở nhà hay xen kẽ: tuỳ công ty\", dòng nhỏ bên dưới \"Ở Việt Nam, nhiều công ty hơn trước yêu cầu làm toàn thời gian ở văn phòng\", nhãn nguồn \"Nguồn: ITviec, 5/2025\". Khi lời đọc tới \"Hôm nay, mình lên văn phòng\", thẻ tắt, đường chia trượt sang phải, nửa văn phòng mở ra đầy khung hình; đồng hồ góc chạy 8:20 → 8:25.",
+      "narration": "Tám giờ hai mươi, dù ở đâu, mình cũng đã ngồi vào máy. Làm ở đâu là tuỳ công ty. Hôm nay, mình lên văn phòng.",
+      "onScreenText": "8:20 · Mở máy",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "tap",
+        "whoosh"
+      ],
+      "sound": "Tiếng bấm nút mở máy; tiếng vút nhẹ khi đường chia trượt sang.",
+      "factIds": [
+        "fact-023",
+        "fact-056"
+      ]
+    },
+    {
+      "id": "vong-doi",
+      "part": "mot-ngay",
+      "start": 23,
+      "duration": 8.8,
+      "narration": "Làm phần mềm thường đi theo một vòng: lập kế hoạch, phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai, bảo trì. Ở mỗi bước, lập trình viên làm gì?",
+      "ttsNarration": "Làm phần mềm thường đi theo một vòng… lập kế hoạch, phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai, bảo trì. Ở mỗi bước, lập trình viên làm gì?",
+      "onScreenText": "Vòng đời phát triển phần mềm (SDLC)",
+      "visual": "Đồng hồ góc 8:25, đã ngồi ở bàn văn phòng, máy vừa khởi động xong, chưa vào việc. Một thẻ lớn phủ lên màn hình: vòng tròn bảy bước hiện lần lượt theo lời đọc (1 Lập kế hoạch · 2 Phân tích yêu cầu · 3 Thiết kế · 4 Lập trình · 5 Kiểm thử · 6 Triển khai · 7 Bảo trì), đường vòng và mũi tên cho thấy vòng này lặp lại. Nhãn nguồn: 'Các bước theo IBM · mỗi mô hình gọi tên, chia bước khác nhau'. Cuối cảnh, vòng tròn ở lại giữa màn hình cho ba cảnh sau. Chữ \"(SDLC)\" nhỏ hơn, chỉ hiện trên màn hình, không đọc. Nhãn nguồn IBM chỉ ở cảnh này. Từ cảnh này tới hết buoc-5-7, nhãn \"Một ngày minh hoạ · mỗi nơi mỗi khác\" ẩn đi (phần này là kiến thức có nguồn, không phải ngày minh hoạ); hiện lại từ den-noi.",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ cho từng bước; nhạc nền vui tiếp tục.",
+      "factIds": [
+        "fact-045",
+        "fact-046"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 31.8,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi từng thẻ nhỏ hiện ra; nhạc nền vui tiếp tục.",
+      "factIds": [
+        "fact-058",
+        "fact-045",
+        "fact-023"
+      ],
+      "id": "buoc-1-2",
+      "duration": 7.7,
+      "visual": "Đồng hồ góc vẫn 8:25. Máy quay đẩy vào vòng tròn bảy bước, tới ô 1 rồi ô 2 (ô 2 sáng đúng lúc lời đọc tới \"phân tích yêu cầu\"); ô đang nói sáng lên, các ô khác mờ đi; thẻ của ô trước mờ đi cùng ô đó, mỗi lúc chỉ một thẻ sáng. Cạnh mỗi ô bật ra một thẻ nhỏ có biểu tượng: ô 1 \"Ước lượng, chọn việc làm trước\" (danh sách việc có số thứ tự), ô 2 \"Đọc kỹ, hỏi cho rõ\" (tờ giấy và bong bóng hỏi đáp). Dòng nhỏ dưới vòng tròn, ở lại suốt ba cảnh: \"Mỗi công ty chia việc khác nhau\".",
+      "narration": "Đầu tiên, lập kế hoạch: cùng nhóm ước lượng công việc, chọn việc làm trước. Chín giờ, mình sẽ phân tích yêu cầu: đọc kỹ, chưa rõ thì hỏi.",
+      "ttsNarration": "Đầu tiên, lập kế hoạch… cùng nhóm ước lượng công việc, chọn việc làm trước. Chín giờ, mình sẽ phân tích yêu cầu. Đọc kỹ, chưa rõ thì hỏi.",
+      "onScreenText": "Bước 1–2 · Lập trình viên làm gì?"
+    },
+    {
+      "part": "mot-ngay",
+      "start": 39.5,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi từng thẻ nhỏ hiện ra; nhạc nền vui tiếp tục.",
+      "factIds": [
+        "fact-058",
+        "fact-045"
+      ],
+      "id": "buoc-3-4",
+      "duration": 7.7,
+      "visual": "Máy quay đi tiếp trên vòng tròn tới ô 3 rồi ô 4 (ô 4 sáng đúng lúc lời đọc tới \"bước bốn\"); thẻ của ô trước mờ đi cùng ô đó. Ô 3 \"Chọn cách làm, phác thảo\" (các ô vuông nối bằng mũi tên và một ô lưu dữ liệu), ô 4 \"Viết code, nhờ xem lại\" (dấu </> và bong bóng góp ý). Dòng nhỏ dưới vòng tròn, ở lại suốt ba cảnh: \"Mỗi công ty chia việc khác nhau\".",
+      "narration": "Thiết kế: chọn cách làm, phác thảo những phần cần sửa. Tới bước bốn mới là lập trình: viết code, nhiều nơi còn nhờ đồng nghiệp xem lại.",
+      "ttsNarration": "Thiết kế, chọn cách làm, phác thảo những phần cần sửa. Tới bước bốn… mới là lập trình. Viết code, nhiều nơi còn nhờ đồng nghiệp xem lại.",
+      "onScreenText": "Bước 3–4 · Lập trình viên làm gì?"
+    },
+    {
+      "part": "mot-ngay",
+      "start": 47.2,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi từng thẻ nhỏ hiện ra; nhạc nền vui tiếp tục.",
+      "factIds": [
+        "fact-058",
+        "fact-045",
+        "fact-023"
+      ],
+      "id": "buoc-5-7",
+      "duration": 8.8,
+      "visual": "Máy quay đi tiếp tới ô 5, 6, 7; thẻ của ô trước mờ đi cùng ô đó. Ô 5 \"Thử, sửa lỗi tìm ra\" (con bọ và dấu tích), ô 6 \"Đưa bản mới tới người dùng\" (mũi tên vào điện thoại), ô 7 \"Sửa lỗi, làm tốt hơn\" (cờ lê). Khi lời đọc xong, máy quay lùi ra thấy cả vòng; sáu ô 1, 2, 3, 4, 5, 7 cùng hiện một chấm nhỏ, chú thích chung một lần \"• hôm nay\" (ô 6 không có chấm). Dòng nhỏ dưới vòng tròn, ở lại suốt ba cảnh: \"Mỗi công ty chia việc khác nhau\". Không thu thẻ thành nhãn. Từ doc-yeu-cau (9:00), nhãn nhỏ dưới dòng giờ có biểu tượng vòng tròn nhỏ, ghi số và tên bước của việc đang làm (ví dụ 'Bước 4 · Lập trình'); cảnh không thuộc bước nào thì ẩn nhãn.",
+      "narration": "Kiểm thử: nhiều nơi tự thử trước, rồi sửa các lỗi tìm ra. Cùng nhóm triển khai, đưa bản mới tới người dùng. Bảo trì: sửa lỗi khách báo. Chờ tới chiều nhé!",
+      "ttsNarration": "Kiểm thử… nhiều nơi tự thử trước, rồi sửa các lỗi tìm ra. Cùng nhóm triển khai, đưa bản mới tới người dùng. Bảo trì… sửa lỗi khách báo. Chờ tới chiều nhé!",
+      "onScreenText": "Bước 5–7 · Lập trình viên làm gì?"
+    },
+    {
+      "id": "den-noi",
+      "part": "mot-ngay",
+      "start": 56,
+      "duration": 5,
+      "visual": "Mở cảnh (0,4 s): thẻ vòng tròn trượt xuống khỏi khung, bàn văn phòng hiện lại đầy đủ; nhãn \"Một ngày minh hoạ · mỗi nơi mỗi khác\" hiện lại. Nhãn bước ẩn. Tay POV mở ứng dụng nhắn tin của nhóm: ba tin nhắn chưa đọc, một phiếu việc mới gắn \"@minh\".",
+      "narration": "Mới tám giờ hai lăm. Chưa code vội, đọc tin nhắn nhóm đã, xem hôm nay được giao gì.",
+      "ttsNarration": "Mới tám giờ hai lăm. Chưa code vội, đọc tin nhắn nhóm đã, xem hôm nay được giao gì.",
+      "onScreenText": "8:25 · Đọc tin nhắn nhóm",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "notification"
+      ],
+      "sound": "Tiếng thông báo tin nhắn.",
+      "factIds": [
+        "fact-023"
+      ]
+    },
+    {
+      "id": "sang",
+      "part": "mot-ngay",
+      "start": 61,
+      "duration": 4.6,
+      "visual": "Đồng hồ góc màn hình nhảy 8:25 → 8:30. Máy quay xoay ghế sang: cả nhóm đứng họp cạnh bàn (chị Mai cầm cốc, anh Quân cầm bút), đồng hồ đếm ngược 15:00 trên màn hình lớn chạy nhanh. Mỗi người một bong bóng ngắn: \"Hôm nay: trang đăng nhập\", \"Vướng: chờ thiết kế\". Nhãn bước ẩn.",
+      "narration": "Tám rưỡi, nhóm mình họp nhanh 15 phút: ai làm gì hôm nay, ai đang vướng.",
+      "ttsNarration": "Tám rưỡi, nhóm mình họp nhanh mười lăm phút. Ai làm gì hôm nay, ai đang vướng.",
+      "onScreenText": "8:30 · Họp đầu ngày, 15 phút",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "characters/coworker-mai.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "clock-tick"
+      ],
+      "sound": "Tiếng vút khi xoay ghế; tiếng tích tắc nhẹ của đồng hồ đếm ngược.",
+      "factIds": [
+        "fact-018",
+        "fact-023"
+      ]
+    },
+    {
+      "id": "doc-yeu-cau",
+      "part": "mot-ngay",
+      "start": 65.6,
+      "duration": 8.1,
+      "visual": "9:00. Màn hình mở phiếu yêu cầu \"Thêm đăng nhập bằng số điện thoại\" kèm hình phác giao diện và dòng \"Số điện thoại: 10 chữ số\". Tay POV gõ dần danh sách trường hợp bên cạnh: \"Số đúng\", \"Số sai\", \"Không nhận được mã\"; dòng thứ ba được tô vàng có dấu hỏi, mình gõ câu hỏi gửi anh phụ trách sản phẩm \"Không nhận được mã thì cho gửi lại không anh?\", câu trả lời hiện lên ngay: \"Có, cho gửi lại.\" Nhãn bước dưới dòng giờ: 'Bước 2 · Phân tích yêu cầu'.",
+      "narration": "Chín giờ, phân tích yêu cầu tính năng mới: đăng nhập bằng số điện thoại. Người dùng sẽ gặp những trường hợp nào? Chỗ nào chưa rõ, hỏi ngay người phụ trách sản phẩm.",
+      "onScreenText": "9:00 · Phân tích yêu cầu",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "tap",
+        "notification"
+      ],
+      "sound": "Tiếng gõ ngắn; tiếng thông báo khi có câu trả lời.",
+      "factIds": [
+        "fact-023",
+        "fact-045"
+      ],
+      "ttsNarration": "Chín giờ, phân tích yêu cầu tính năng mới… đăng nhập bằng số điện thoại. Người dùng sẽ gặp những trường hợp nào? Chỗ nào chưa rõ, hỏi ngay người phụ trách sản phẩm."
+    },
+    {
+      "part": "mot-ngay",
+      "start": 73.7,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "characters/coworker-quan.svg"
+      ],
+      "id": "giai-phap",
+      "duration": 7.3,
+      "narration": "Chín rưỡi, nghĩ giải pháp trước khi code: dữ liệu đi qua những đâu, phần nào phải sửa? Vẽ phác ra rồi hỏi anh Quân cho chắc.",
+      "ttsNarration": "Chín rưỡi, nghĩ giải pháp trước khi code. Dữ liệu đi qua những đâu, phần nào phải sửa? Vẽ phác ra rồi hỏi anh Quân cho chắc.",
+      "onScreenText": "9:30 · Đưa ra giải pháp",
+      "visual": "9:30. Màn hình mở một bảng vẽ trắng, tiêu đề \"Luồng đăng nhập\"; con trỏ kéo ra sáu ô nối nhau bằng mũi tên: \"Giao diện → Cổng kết nối → Đăng nhập → Gửi mã → Tài khoản → Thông báo\". Ô \"Đăng nhập\", \"Gửi mã\" và \"Tài khoản\" được khoanh xanh ngọc, ghi \"sửa ở đây\". Anh Quân ghé sang (thẻ tên \"Anh Quân · trưởng nhóm\"), nhìn sơ đồ rồi gật đầu, bong bóng \"Ổn, làm đi!\". Nhãn bước dưới dòng giờ: 'Bước 3 · Thiết kế'.",
+      "sfx": [
+        "tap",
+        "soft-pop"
+      ],
+      "sound": "Tiếng bấm chuột nhẹ khi kéo từng ô; tiếng bật nhẹ khi anh Quân gật đầu.",
+      "factIds": [
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "id": "viet-code",
+      "part": "mot-ngay",
+      "start": 81,
+      "duration": 6.3,
+      "visual": "10:00. Tay POV gõ code, dòng chữ xám mờ của trợ lý AI hiện ra gợi ý cả đoạn. Mình dừng lại, đọc, sửa một chỗ sai rồi mới nhận (trợ lý gợi ý số điện thoại 9 chữ số, mình sửa thành 10; sticker \"Yêu cầu ghi 10 số mà!\", nối với dòng trong phiếu yêu cầu lúc 9:00). Nhãn nhỏ: \"Hơn 93% người làm IT – phần mềm được hỏi có dùng AI trong công việc (ở các mức khác nhau) · TopCV 2025–2026\". Đồng hồ góc chạy 10:00 → 10:50 trong khi code dài dần. Nhãn bước dưới dòng giờ: 'Bước 4 · Lập trình'.",
+      "narration": "Rồi viết code. Trợ lý AI gợi ý từng đoạn, nhưng mình vẫn phải đọc kỹ, vì gợi ý không phải lúc nào cũng đúng.",
+      "ttsNarration": "Rồi viết code. Trợ lý ây ai gợi ý từng đoạn, nhưng mình vẫn phải đọc kỹ, vì gợi ý không phải lúc nào cũng đúng.",
+      "onScreenText": "Có AI gợi ý, vẫn phải tự kiểm tra",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "typing-fast"
+      ],
+      "sound": "Tiếng gõ phím dồn dập, khựng lại một nhịp khi mình sửa gợi ý sai.",
+      "factIds": [
+        "fact-047",
+        "fact-042",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 87.3,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "tu-kiem-thu",
+      "duration": 7.5,
+      "narration": "Mười một giờ, tự kiểm thử. Phần mềm này chia thành nhiều ứng dụng nhỏ; để thử cả luồng, mình bật cả sáu cái trên máy, cho chúng nối với nhau.",
+      "onScreenText": "11:00 · Tự kiểm thử: bật 6 ứng dụng",
+      "visual": "11:00. Màn hình chia thành sáu ô cửa sổ lệnh xếp 3×2, mỗi ô là một ứng dụng của \"Luồng đăng nhập\" lúc 9:30 (Giao diện, Cổng kết nối, Đăng nhập, Gửi mã, Tài khoản, Thông báo). Con trỏ bấm \"▶ Chạy\" lần lượt từng ô; mỗi ô chuyển chấm xanh \"đang chạy\" (riêng ô đầu có chữ nhỏ \"localhost:3000\"). Rồi các đường nối sáng lên giữa các ô theo đúng thứ tự sơ đồ. Khi cả sáu ô đã xanh, hiện nhãn nhỏ: \"Chia phần mềm thành nhiều dịch vụ nhỏ, chạy riêng như vậy gọi là kiến trúc microservices\". Nhãn bước dưới dòng giờ: 'Bước 5 · Kiểm thử'.",
+      "sfx": [
+        "tap",
+        "soft-pop",
+        "whoosh"
+      ],
+      "sound": "Sáu tiếng bấm chuột, mỗi ô bật lên một tiếng \"pốp\" nhỏ; tiếng vút nhẹ khi các đường nối sáng lên.",
+      "factIds": [
+        "fact-054",
+        "fact-023",
+        "fact-045"
+      ],
+      "ttsNarration": "Mười một giờ, tự kiểm thử. Phần mềm này chia thành nhiều ứng dụng nhỏ. Để thử cả luồng, mình bật cả sáu cái trên máy, cho chúng nối với nhau."
+    },
+    {
+      "part": "mot-ngay",
+      "start": 94.8,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "debug-buoc-3",
+      "duration": 7.8,
+      "narration": "Đặt điểm dừng ở từng ứng dụng, để code tạm dừng cho mình soi, rồi cho dữ liệu chạy qua. Bước một, ổn. Bước hai, ổn. Bước ba… bùm!",
+      "onScreenText": "11:10 · Lỗi ở bước 3!",
+      "visual": "11:10. Sáu ô của cảnh trước thu lại thành dải trên cùng màn hình, nối nhau, đánh số 1–6. Bên dưới là khung code có chấm đỏ ở lề, nhãn nhỏ \"điểm dừng (breakpoint)\". Theo lời đọc, dấu ⏸ nhảy từ ô 1 sang ô 2, mỗi ô sáng tick xanh; tới ô 3 \"Đăng nhập\" thì ô chuyển đỏ, khung code hiện dòng đỏ \"Lỗi: thiếu số điện thoại\", sticker \"Bùm!\" (không rung mạnh). Nhãn bước dưới dòng giờ ẩn đi trong cảnh này, để không lẫn với bước 1–6 của luồng.",
+      "sfx": [
+        "tap",
+        "error-beep"
+      ],
+      "sound": "Tiếng \"tách\" nhỏ mỗi lần dừng ở một bước; tiếng báo lỗi ở bước 3.",
+      "factIds": [
+        "fact-055",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 102.6,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "soi-bien",
+      "duration": 7.2,
+      "narration": "Soi giá trị thật của biến: số điện thoại trống trơn! Hoá ra mình gọi nhầm tên biến. Sửa xong, lại phải chạy từ bước một.",
+      "ttsNarration": "Soi giá trị thật của biến… số điện thoại trống trơn! Hoá ra mình gọi nhầm tên biến. Sửa xong, lại phải chạy từ bước một.",
+      "onScreenText": "11:15 · Biến trống: gọi nhầm tên",
+      "visual": "11:15. Khung \"Biến (ô chứa dữ liệu)\" của trình gỡ lỗi mở bên phải, hai dòng: \"soDienThoai = \"0912 xxx xxx\"\" có nhãn \"gửi sang\", và \"so = undefined\" nền đỏ có nhãn \"mình đọc · trống\". Hai tên được nối bằng đường vàng; tay POV sửa \"so\" thành \"soDienThoai\", dòng chuyển xanh. Sticker nhỏ \"Sai tên, chẳng ai thưa!\". Nhãn bước dưới dòng giờ ẩn đi trong cảnh này, để không lẫn với bước 1–6 của luồng.",
+      "sfx": [
+        "comedic-huh",
+        "typing-fast"
+      ],
+      "sound": "Tiếng \"hử?\" hài hước khi thấy biến trống; tiếng gõ phím ngắn khi sửa.",
+      "factIds": [
+        "fact-055",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 109.8,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "chay-lai",
+      "duration": 7.9,
+      "narration": "Một, hai, ba, bốn… bước năm lại lỗi, cũng gọi nhầm tên y như vậy! Sửa tiếp, chạy lại từ đầu lần nữa… sáu bước xanh hết!",
+      "onScreenText": "11:25 · Chạy lại từ bước 1",
+      "visual": "11:25. Dải sáu ô: dấu ⏸ chạy lại từ ô 1; ô 1–4 tick xanh theo lời đếm, ô 5 \"Tài khoản\" chuyển đỏ (cùng lỗi gọi nhầm tên biến ở chỗ thứ hai), bộ đếm ở góc ghi \"Lần chạy 2\". Sửa một dòng, bộ đếm thành \"Lần chạy 3\", cả sáu ô lần lượt tick xanh, rồi \"6/6 ✓\" thay chỗ bộ đếm. Đồng hồ góc nhảy 11:25 → 11:40. Tay POV thả chuột, ngả người ra sau một chút. Nhãn bước dưới dòng giờ ẩn đi trong cảnh này, để không lẫn với bước 1–6 của luồng.",
+      "sfx": [
+        "tap",
+        "error-beep",
+        "success-chime",
+        "relief-sigh"
+      ],
+      "sound": "Tiếng \"tách\" nhanh dần theo từng bước; tiếng báo lỗi ở bước 5; tiếng \"ting\" khi cả sáu bước xanh, rồi tiếng thở phào.",
+      "factIds": [
+        "fact-055",
+        "fact-023",
+        "fact-045"
+      ],
+      "ttsNarration": "Một. Hai. Ba. Bốn… bước năm lại lỗi, cũng gọi nhầm tên y như vậy! Sửa tiếp, chạy lại từ đầu lần nữa… sáu bước xanh hết!"
+    },
+    {
+      "id": "nhin-lai",
+      "part": "mot-ngay",
+      "start": 117.7,
+      "duration": 6.9,
+      "visual": "11:45. Máy quay đẩy vào khung bên phải màn hình, tiêu đề \"Một tuần bình thường, cứ 10 người thì…\"; bốn hàng, mỗi hàng 10 hình người, lần lượt sáng theo lời đọc, không nảy: \"Viết code 9/10\", \"Gỡ lỗi 8/10\", \"Xem lại code 7/10\", \"Trả lời đồng nghiệp, khách hàng 6/10\". Nhãn nguồn: \"Khảo sát Stack Overflow 2026 ở 169 nước · câu này có 24.714 người trả lời\" và dòng \"Tính số người, không phải số giờ\" cỡ chữ bằng nhãn nguồn. Khi máy quay đẩy vào bảng, nhãn bước dưới dòng giờ ẩn đi; bảng đứng yên khoảng 2 giây sau câu cuối cho kịp đọc.",
+      "narration": "Nhìn lại mới thấy: viết code chỉ là một phần. Còn có gỡ lỗi, xem lại code, trả lời câu hỏi…",
+      "ttsNarration": "Nhìn lại mới thấy… viết code chỉ là một phần. Còn có gỡ lỗi, xem lại code, trả lời câu hỏi…",
+      "onScreenText": "Đâu chỉ có viết code",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "soft-pop"
+      ],
+      "sound": "Tiếng vút nhẹ khi máy quay đẩy vào bảng; tiếng bật nhẹ khi từng hàng sáng lên.",
+      "factIds": [
+        "fact-053",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "id": "trao-doi",
+      "part": "mot-ngay",
+      "start": 124.6,
+      "duration": 5,
+      "visual": "14:00. Màn hình mở trang xem lại code: đồng nghiệp để các bình luận vàng cạnh từng dòng, ô đếm góp ý tăng lên 8. Tay POV sửa từng chỗ, mỗi bình luận được tick xanh. Anh Quân ló đầu từ bàn bên giơ ngón cái. Nhãn bước dưới dòng giờ: 'Bước 4 · Lập trình'.",
+      "narration": "Hai giờ chiều, gửi code cho đồng nghiệp xem lại. Được góp ý 8 chỗ… sửa từng chỗ một.",
+      "ttsNarration": "Hai giờ chiều, gửi code cho đồng nghiệp xem lại. Được góp ý tám chỗ… sửa từng chỗ một.",
+      "onScreenText": "14:00 · 8 góp ý → 8 dấu tích",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "characters/coworker-quan.svg"
+      ],
+      "sfx": [
+        "notification",
+        "tap"
+      ],
+      "sound": "Tiếng thông báo mỗi khi có góp ý mới; tiếng bấm nhẹ khi tick xong từng chỗ.",
+      "factIds": [
+        "fact-022",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "id": "hop-nhom",
+      "part": "mot-ngay",
+      "start": 129.6,
+      "duration": 5.6,
+      "visual": "15:00. Phòng họp nhỏ (dùng lại phòng họp của video trước): chị Mai và anh Quân cùng nhìn bảng việc trên màn hình lớn, ba thẻ việc được kéo qua lại để xếp thứ tự. Tay POV ghi chú vào sổ. Nhãn nhỏ dưới chị Mai: \"Kiểm thử · tìm lỗi trước khi phát hành\". Nhãn bước dưới dòng giờ: 'Bước 1 · Lập kế hoạch'.",
+      "narration": "Ba giờ, họp với chị Mai bên kiểm thử và anh Quân, chốt việc nào làm trước, việc nào để tuần sau.",
+      "onScreenText": "15:00 · Họp chốt việc",
+      "assets": [
+        "characters/coworker-mai.svg",
+        "characters/coworker-quan.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "tap"
+      ],
+      "sound": "Tiếng vút khi chuyển cảnh sang phòng họp; tiếng kéo thẻ việc lách cách.",
+      "factIds": [
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 135.2,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "khach-bao",
+      "duration": 7.2,
+      "narration": "Bốn giờ chiều, khách báo lỗi: đơn 120 nghìn, tới bước thanh toán lại hiện 120 triệu! Lỗi từ đâu ra nhỉ?",
+      "ttsNarration": "Bốn giờ chiều, khách báo lỗi. Đơn một trăm hai mươi nghìn, tới bước thanh toán lại hiện một trăm hai mươi triệu! Lỗi từ đâu ra nhỉ?",
+      "onScreenText": "16:00 · Khách báo lỗi!",
+      "visual": "16:00. Về chỗ ngồi, ly trà sữa đá trên bàn. Phiếu báo lỗi nền đỏ bật lên, tiêu đề \"Khách báo: số tiền sai!\"; vai chính là ảnh chụp màn hình của khách: giỏ hàng \"1 áo · 120.000 đ\", màn hình thanh toán \"120.000.000 đ\" với ba số 0 thừa tô đỏ, dòng nhỏ \"Khách đã dừng lại, chưa trả tiền\". Khi lời đọc tới \"Lỗi từ đâu ra nhỉ?\", sơ đồ \"Luồng đặt hàng\" hiện bên cạnh: \"Giao diện → Cổng kết nối → Giỏ hàng → Đặt hàng → Thanh toán → Hoá đơn\" (hai ô đầu cùng tên, cùng chỗ với \"Luồng đăng nhập\" buổi sáng), dấu hỏi hiện trên vài ô. Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "error-beep",
+        "comedic-huh"
+      ],
+      "sound": "Tiếng báo lỗi khi phiếu đỏ bật lên; tiếng \"hử?\" hài hước khi thấy 120 triệu.",
+      "factIds": [
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 142.4,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "xem-log",
+      "duration": 7,
+      "narration": "Mở nhật ký hệ thống, lọc theo mã đơn của khách. Các dòng cảnh báo đều chỉ về một chỗ: dịch vụ thanh toán. Nghi nó trước.",
+      "ttsNarration": "Mở nhật ký hệ thống, lọc theo mã đơn của khách. Các dòng cảnh báo đều chỉ về một chỗ… dịch vụ thanh toán. Nghi nó trước.",
+      "onScreenText": "16:10 · Xem log, khoanh vùng",
+      "visual": "16:10. Cửa sổ nhật ký (log) cuộn rất nhiều dòng của mọi dịch vụ. Tay POV gõ mã đơn \"DH-0412\" vào ô lọc: chỉ còn vài dòng; các dòng vàng, đỏ đều mang nhãn [thanh-toan], ví dụ \"CẢNH BÁO thanh-toan: số tiền vượt hạn mức 120000000\". Trên sơ đồ \"Luồng đặt hàng\", ô \"Thanh toán\" được khoanh đỏ bằng nét vẽ tay, ô \"Đặt hàng\" bên cạnh có dấu hỏi nhỏ. Ly trà sữa bắt đầu tan đá. Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "scroll-ticks",
+        "typing-fast"
+      ],
+      "sound": "Tiếng cuộn nhật ký nhanh, dừng lại khi lọc xong; tiếng gõ ngắn khi nhập mã đơn.",
+      "factIds": [
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 149.4,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "chay-nhu-khach",
+      "duration": 7.2,
+      "narration": "Bật các dịch vụ trên máy, làm lại y như khách: một chiếc áo, 120 nghìn. Điểm dừng ở dịch vụ đặt hàng: tổng tiền vẫn đúng.",
+      "ttsNarration": "Bật các dịch vụ trên máy, làm lại y như khách… một chiếc áo, một trăm hai mươi nghìn. Điểm dừng ở dịch vụ đặt hàng… tổng tiền vẫn đúng.",
+      "onScreenText": "16:20 · Làm lại y như khách",
+      "visual": "16:20. Sáu ô cửa sổ lệnh của \"Luồng đặt hàng\" bật xanh trong khoảng 1 giây (đã quen từ buổi sáng). Trang thử trên máy: giỏ hàng 1 áo · 120.000 đ, con trỏ bấm \"Đặt hàng\". Trình gỡ lỗi dừng ở ô 4 \"Đặt hàng\": khung Biến hiện \"tongTien = 120000\" với tick xanh \"đúng\". Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "tap",
+        "soft-pop"
+      ],
+      "sound": "Tiếng bấm chuột khi đặt hàng thử; tiếng \"tách\" khi trình gỡ lỗi dừng lại.",
+      "factIds": [
+        "fact-055",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 156.6,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "ra-thu-pham",
+      "duration": 6.8,
+      "narration": "Bước sang thanh toán… số tiền thành 120 triệu! Dòng này nhân thêm một nghìn, như thể tiền vẫn tính bằng nghìn đồng.",
+      "ttsNarration": "Bước sang thanh toán… số tiền thành một trăm hai mươi triệu! Dòng này nhân thêm một nghìn, như thể tiền vẫn tính bằng nghìn đồng.",
+      "onScreenText": "16:30 · Thủ phạm: nhân 1000",
+      "visual": "16:30. Dấu ⏸ nhảy sang ô 5 \"Thanh toán\": khung Biến hiện \"soTien = 120000000\" nền đỏ. Khung code tô vàng dòng \"soTien = tongTien * 1000 // đổi nghìn đồng → đồng\"; vai chính là phần \"* 1000\" được khoanh đỏ bằng nét vẽ tay. Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "record-scratch"
+      ],
+      "sound": "Một tiếng \"rẹt\" hài hước khi số 120 triệu hiện ra.",
+      "factIds": [
+        "fact-055",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 163.4,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "id": "kiem-chung",
+      "duration": 7,
+      "narration": "Đoán vậy có chắc không? Thử thêm đơn 50 nghìn: thành 50 triệu. Cả hai đơn đều gấp đúng một nghìn lần. Đúng là nó!",
+      "ttsNarration": "Đoán vậy có chắc không? Thử thêm đơn năm mươi nghìn… thành năm mươi triệu. Cả hai đơn đều gấp đúng một nghìn lần. Đúng là nó!",
+      "onScreenText": "16:40 · Kiểm chứng phán đoán",
+      "visual": "16:40. Bảng nhỏ hai cột \"Đơn → Thanh toán\" điền dần theo lời đọc: \"120.000 → 120.000.000\", \"50.000 → 50.000.000\"; bên phải mỗi dòng hiện \"×1000\". Khi đọc \"Đúng là nó!\", phần \"* 1000\" trong dòng code sáng lên lần nữa và hiện tick \"Phán đoán đúng\". Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "soft-pop",
+        "success-chime"
+      ],
+      "sound": "Tiếng bật nhẹ khi từng dòng của bảng hiện ra; tiếng \"tinh\" nhỏ ở \"Đúng là nó!\".",
+      "factIds": [
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 170.4,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "characters/coworker-mai.svg"
+      ],
+      "id": "sua-loi",
+      "duration": 6.3,
+      "narration": "Bỏ phép nhân thừa, chạy lại một đơn y hệt của khách: 120 nghìn. Chuẩn rồi! May mà đoán đúng.",
+      "ttsNarration": "Bỏ phép nhân thừa, chạy lại một đơn y hệt của khách… một trăm hai mươi nghìn. Chuẩn rồi! May mà đoán đúng.",
+      "onScreenText": "16:50 · Sửa và chạy lại",
+      "visual": "16:50. Tay POV xoá \"* 1000\", dòng code thành \"soTien = tongTien\" nền xanh. Chạy lại cùng đơn: màn hình thanh toán hiện \"120.000 đ\" với tick xanh; sáu ô của luồng đặt hàng tick xanh lần lượt. Hai tay POV nắm lại giơ lên mừng nhẹ; chị Mai ở bàn bên nói vọng sang, bong bóng \"Để chị kiểm thử lại!\". Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "typing-fast",
+        "success-chime",
+        "relief-sigh"
+      ],
+      "sound": "Tiếng gõ phím ngắn; tiếng \"ting\" khi số tiền đúng; tiếng thở phào.",
+      "factIds": [
+        "fact-055",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "part": "mot-ngay",
+      "start": 176.7,
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg",
+        "characters/coworker-quan.svg"
+      ],
+      "id": "tao-pr",
+      "duration": 7.7,
+      "narration": "Kiểm tra thêm những chỗ liên quan, như hoàn tiền và hoá đơn. Ổn cả thì tạo yêu cầu gộp code, nhờ anh Quân, trưởng nhóm, xem lại.",
+      "onScreenText": "16:55 · Tạo Pull Request",
+      "visual": "16:55. Danh sách kiểm tra hiện bên phải: \"Hoàn tiền ✓\", \"Hoá đơn ✓\" (hai chỗ cùng dùng số tiền, mình chạy thử từng chỗ). Rồi trang yêu cầu gộp code mở ra (không có logo thật): tiêu đề \"Sửa lỗi số tiền bị nhân 1000 ở thanh toán\", hai dòng mô tả là vạch xám (không cần đọc), ô người xem lại \"Anh Quân · trưởng nhóm\", trạng thái \"Đang chờ xem lại\". Nhãn nhỏ: \"Pull Request: nhờ xem lại code trước khi gộp vào code chung\". Anh Quân ló đầu từ bàn bên: \"Để anh xem!\". Nhãn bước dưới dòng giờ: 'Bước 7 · Bảo trì'.",
+      "sfx": [
+        "tap",
+        "notification"
+      ],
+      "sound": "Tiếng bấm nhẹ khi tick từng mục; tiếng thông báo khi gửi yêu cầu gộp code.",
+      "factIds": [
+        "fact-022",
+        "fact-023",
+        "fact-045"
+      ]
+    },
+    {
+      "id": "tu-hoc",
+      "part": "mot-ngay",
+      "start": 184.4,
+      "duration": 6.2,
+      "visual": "17:00. Màn hình mở trang tài liệu chính thức của một công cụ mới, tay POV kéo đọc, đánh dấu vài dòng. Nhãn nhỏ: \"Học kỹ năng AI liên tục: 55,6% người làm IT được hỏi thấy ngày càng cần · ITviec 2025\". Nhãn bước ẩn.",
+      "narration": "Năm giờ, dành ít phút đọc tài liệu về một công cụ mới. Công nghệ đổi nhanh, nên nghề này phải học thêm thường xuyên.",
+      "onScreenText": "17:00 · Học thêm",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "scroll-ticks"
+      ],
+      "sound": "Tiếng cuộn trang nhẹ; nhạc dịu lại.",
+      "factIds": [
+        "fact-048",
+        "fact-023",
+        "fact-050"
+      ]
+    },
+    {
+      "id": "cuoi-ngay",
+      "part": "mot-ngay",
+      "start": 190.6,
+      "duration": 7.1,
+      "visual": "17:30. Tay POV gõ ba dòng \"Việc ngày mai\" (chữ nguệch ngoạc, không cần đọc) vào ghi chú rồi tắt màn hình. Khi dòng chữ chính đã đứng yên, thẻ nhỏ hiện lên: \"Làm thêm: phải được người lao động đồng ý · Bộ luật Lao động 2019\". Màn hình tối đi thì điện thoại trên bàn sáng lên, xem trước tin nhắn của em họ: \"Làm lập trình viên khó không ạ?\". Nhãn bước ẩn.",
+      "narration": "Năm rưỡi, tắt máy. Theo luật, giờ làm bình thường không quá 8 tiếng một ngày. Làm thêm phải được mình đồng ý.",
+      "ttsNarration": "Năm rưỡi, tắt máy. Theo luật, giờ làm bình thường không quá tám tiếng một ngày. Làm thêm phải được mình đồng ý.",
+      "onScreenText": "Giờ làm bình thường: không quá 8 giờ/ngày",
+      "assets": [
+        "backgrounds/office-wall-wide.svg",
+        "backgrounds/office-desk-band.svg",
+        "devices/desktop-monitor.svg",
+        "devices/keyboard-mouse.svg",
+        "hands/pov-hands-keyboard.svg"
+      ],
+      "sfx": [
+        "tap",
+        "soft-pop",
+        "phone-buzz"
+      ],
+      "sound": "Tiếng bấm tắt máy; tiếng bật nhẹ khi thẻ hiện lên; tiếng điện thoại rung ở cuối cảnh.",
+      "factIds": [
+        "fact-020",
+        "fact-021",
+        "fact-023"
+      ]
+    },
+    {
+      "id": "kho-khan-1",
+      "part": "kho-khan-thuan-loi",
+      "start": 197.7,
+      "duration": 7,
+      "visual": "Dải bốn giấy nhớ ở góc trên sáng ô 2, kèm lớp chữ 1,5 giây \"2 · Khó khăn, thuận lợi\" chạy đè lên hình đang chuyển động; lời đọc bắt đầu ngay dưới lớp chữ. Tối ở nhà, điện thoại trong tay POV, đồng hồ 21:00, khung chat \"Em họ\": \"Làm lập trình viên khó không ạ?\". Thẻ khó khăn 1 trượt lên: con chip đổi màu liên tục, \"Tin tuyển dụng IT cần kỹ năng AI: +94,4%\", dòng nhỏ \"6 tháng đầu 2026 so với 6 tháng đầu 2025 · Saramin Vietnam (TopDev)\".",
+      "narration": "Khó khăn? Công nghệ đổi nhanh: trên một trang việc làm, số tin tuyển IT cần kỹ năng AI đã tăng gần gấp đôi so với năm trước.",
+      "ttsNarration": "Khó khăn? Công nghệ đổi nhanh. Trên một trang việc làm, số tin tuyển ai ti cần kỹ năng ây ai đã tăng gần gấp đôi so với năm trước.",
+      "onScreenText": "Khó khăn 1/4 · Công nghệ đổi nhanh",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "phone-buzz",
+        "soft-pop"
+      ],
+      "sound": "Tiếng vút cho thẻ tiêu đề; tiếng rung khi em họ nhắn; tiếng bật nhẹ khi thẻ hiện lên.",
+      "factIds": [
+        "fact-049",
+        "fact-023",
+        "fact-050"
+      ]
+    },
+    {
+      "id": "kho-khan-2",
+      "part": "kho-khan-thuan-loi",
+      "start": 204.7,
+      "duration": 10.1,
+      "visual": "Thẻ 2: cánh cửa hẹp với hàng người xếp hàng, hai dòng \"Việc làm IT +2,58%\" và \"Đơn xin việc +21,3%\", nguồn \"Saramin Vietnam (TopDev) · 6 tháng đầu 2026\".",
+      "narration": "Cạnh tranh cũng cao: cũng trên trang đó, nửa đầu năm 2026, việc làm IT chỉ tăng khoảng 2,6%, còn số đơn xin việc tăng hơn 21%.",
+      "onScreenText": "Khó khăn 2/4 · Cạnh tranh cao",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi thẻ hiện lên.",
+      "factIds": [
+        "fact-049"
+      ],
+      "ttsNarration": "Cạnh tranh cũng cao. Cũng trên trang đó, nửa đầu năm hai nghìn không trăm hai mươi sáu, việc làm ai ti chỉ tăng khoảng hai phẩy sáu phần trăm, còn số đơn xin việc tăng hơn hai mươi mốt phần trăm."
+    },
+    {
+      "id": "kho-khan-3",
+      "part": "kho-khan-thuan-loi",
+      "start": 214.8,
+      "duration": 7.8,
+      "visual": "Thẻ 3: những khối code giống hệt nhau mờ dần, một khối được tô sáng: \"Người làm IT có dùng AI hằng ngày: viết code lặp lại theo mẫu ít được cần hơn sau khi công ty dùng AI · khảo sát ITviec 2025\". Em họ thả biểu tượng mặt ngạc nhiên.",
+      "narration": "Và theo một khảo sát, nhiều người làm IT thấy việc viết code lặp lại theo mẫu đang ít được cần đến, từ khi công ty dùng AI.",
+      "onScreenText": "Khó khăn 3/4 · Code theo mẫu ít được cần",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi thẻ hiện lên; nhạc trầm xuống một chút.",
+      "factIds": [
+        "fact-048"
+      ],
+      "ttsNarration": "Và theo một khảo sát, nhiều người làm ai ti thấy việc viết code lặp lại theo mẫu đang ít được cần đến, từ khi công ty dùng ây ai."
+    },
+    {
+      "id": "kho-khan-4",
+      "part": "kho-khan-thuan-loi",
+      "start": 222.6,
+      "duration": 9,
+      "visual": "Thẻ khó khăn 4 trượt lên, cùng kiểu ba thẻ trước. Hình người nhìn nghiêng ngồi trước máy tính, lưng cong, đầu đưa ra trước; hai chấm đỏ nhẹ sáng lần lượt theo lời đọc, ở cổ (tới \"đau cổ\") và lưng dưới (tới \"đau lưng\"), cạnh mỗi chấm có nhãn nhỏ \"cổ\", \"lưng\". Tới \"đứng dậy đi lại\", hình người đứng thẳng dậy, bước một bước; hai chấm đỏ tắt, đường lưng chuyển màu trắng ngà (không dùng màu xanh ngọc của thẻ thuận lợi, và không vẽ như lưng được chữa thẳng); một dòng chữ hiện: \"Cứ ngồi 40–50 phút: đứng dậy đi lại 5 phút\". Nhãn nguồn nhỏ: \"NHS · CCOHS · WHO 2020\". Cuối cảnh, em họ thả biểu tượng giơ ngón cái.",
+      "narration": "Cuối cùng là sức khoẻ. Ngồi lâu, sai tư thế dễ đau cổ, đau lưng. Gù lưng cũng hay do sai tư thế. Nhớ đứng dậy đi lại, và chơi thể thao cho thư giãn.",
+      "onScreenText": "Khó khăn 4/4 · Sức khoẻ khi ngồi lâu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi thẻ hiện lên và khi hình người đứng dậy; nhạc vẫn trầm, để phần tươi lại dành cho thuan-loi-1.",
+      "factIds": [
+        "fact-057",
+        "fact-023"
+      ]
+    },
+    {
+      "id": "thuan-loi-1",
+      "part": "kho-khan-thuan-loi",
+      "start": 231.6,
+      "duration": 5.4,
+      "visual": "Đổi sang thẻ màu xanh ngọc. Biểu tượng chiếc cúp: \"Lương cao nhất các ngành · TopCV 2025–2026\". Không vẽ biểu đồ so sánh các ngành, vì nguồn chỉ nêu thứ hạng.",
+      "narration": "Còn thuận lợi? Ngành IT, phần mềm có lương cao nhất trong các ngành, theo một báo cáo tuyển dụng.",
+      "onScreenText": "Thuận lợi 1/3 · Lương cao",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" vui khi đổi sang thẻ xanh; nhạc tươi lại.",
+      "factIds": [
+        "fact-013"
+      ],
+      "ttsNarration": "Còn thuận lợi? Ngành ai ti, phần mềm có lương cao nhất trong các ngành, theo một báo cáo tuyển dụng."
+    },
+    {
+      "id": "thuan-loi-2",
+      "part": "kho-khan-thuan-loi",
+      "start": 237,
+      "duration": 6.8,
+      "visual": "Thẻ 2: kính lúp trên tờ hồ sơ, \"Khó tuyển nhất: kỹ sư AI, lập trình ứng dụng di động, kiến trúc sư phần mềm… · TopCV 2025–2026\".",
+      "narration": "Dù cạnh tranh cao, nhiều công ty vẫn khó tuyển người giỏi, trong đó có người làm ứng dụng điện thoại và thiết kế hệ thống phần mềm.",
+      "onScreenText": "Thuận lợi 2/3 · Người giỏi vẫn thiếu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi thẻ hiện lên.",
+      "factIds": [
+        "fact-014"
+      ]
+    },
+    {
+      "id": "thuan-loi-3",
+      "part": "kho-khan-thuan-loi",
+      "start": 243.8,
+      "duration": 9.5,
+      "visual": "Thẻ 3: các cột tăng dần cạnh biểu tượng AI: \"Kỹ sư AI, khoa học dữ liệu, an ninh mạng được săn đón; có trường hợp lương các mảng này tăng tới 30% · Adecco Việt Nam 2026\". Cuối cảnh, khung chat hiện bong bóng đang gõ của em họ: \"Thế lương trăm triệu… thật hay đùa ạ?\".",
+      "narration": "AI vừa là khó khăn, vừa là cơ hội: nhu cầu tuyển kỹ sư AI, khoa học dữ liệu, an ninh mạng tăng mạnh, có trường hợp lương tăng tới 30%.",
+      "onScreenText": "Thuận lợi 3/3 · AI, dữ liệu được săn đón",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "soft-pop",
+        "phone-buzz"
+      ],
+      "sound": "Tiếng bật nhẹ khi thẻ hiện lên; tiếng rung khi em họ đang gõ.",
+      "factIds": [
+        "fact-050"
+      ],
+      "ttsNarration": "Ây ai vừa là khó khăn, vừa là cơ hội. Nhu cầu tuyển kỹ sư ây ai, khoa học dữ liệu, an ninh mạng tăng mạnh, có trường hợp lương tăng tới ba mươi phần trăm."
+    },
+    {
+      "id": "luong-mo",
+      "part": "thang-tien-luong",
+      "start": 253.3,
+      "duration": 7,
+      "visual": "Dải bốn giấy nhớ ở góc trên sáng ô 3, kèm lớp chữ 1,5 giây \"3 · Lương từng bậc\" chạy đè lên hình đang chuyển động; lời đọc bắt đầu ngay dưới lớp chữ. Đổi bối cảnh: mình gọi video cho em họ, cầm bút vẽ một bậc thang lên tấm bảng trắng nhỏ trên bàn (máy quay nhìn qua vai, điện thoại dựng bên cạnh). Dòng chữ nhỏ: \"Trung vị = mức đứng giữa: một nửa cao hơn, một nửa thấp hơn · khảo sát ITviec 2025–2026\".",
+      "narration": "Trăm triệu à? Để mình vẽ từng bậc nhé. Mình lấy mức đứng giữa của một khảo sát: một nửa số người cao hơn, một nửa thấp hơn.",
+      "onScreenText": "Bậc thang lương · trung vị",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "phone-buzz"
+      ],
+      "sound": "Tiếng chuông gọi video; tiếng bút dạ kẽo kẹt trên bảng.",
+      "factIds": [
+        "fact-001",
+        "fact-023"
+      ],
+      "ttsNarration": "Trăm triệu à? Để mình vẽ từng bậc nhé. Mình lấy mức đứng giữa của một khảo sát. Một nửa số người cao hơn, một nửa thấp hơn."
+    },
+    {
+      "id": "bac-thuc-tap",
+      "part": "thang-tien-luong",
+      "start": 260.3,
+      "duration": 4.6,
+      "visual": "Bậc đầu được vẽ lên bảng: \"Thực tập (Intern) · học việc · chọn nơi có người kèm\", không ghi lương vì chưa có số liệu mới. Từ bậc này, dòng nhỏ cố định ở đầu bảng: \"Tên cấp bậc và việc từng bậc theo blog TopDev, ITviec · mỗi công ty mỗi khác\".",
+      "narration": "Thực tập: như thợ học việc, chủ yếu là học. Nên chọn nơi có người kèm.",
+      "ttsNarration": "Thực tập, như thợ học việc, chủ yếu là học. Nên chọn nơi có người kèm.",
+      "onScreenText": "Thực tập · học việc",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ khi vẽ thêm bậc.",
+      "factIds": [
+        "fact-035",
+        "fact-023",
+        "fact-044"
+      ]
+    },
+    {
+      "id": "bac-moi",
+      "part": "thang-tien-luong",
+      "start": 264.9,
+      "duration": 6.1,
+      "visual": "Bậc 2: \"Dưới 1 năm (Fresher) · ~12 triệu\". Từ bậc này, nhãn nguồn cố định ở đầu bảng: \"Lương trung vị lập trình viên back-end (phần chạy trên máy chủ) · ITviec 2025–2026 · triệu đồng/tháng\". Số hiện ra đều, không nảy.",
+      "narration": "Dưới một năm kinh nghiệm: khoảng 12 triệu một tháng. Làm việc được giao, gặp chỗ khó thì hỏi anh chị đi trước.",
+      "ttsNarration": "Dưới một năm kinh nghiệm, khoảng mười hai triệu một tháng. Làm việc được giao, gặp chỗ khó thì hỏi anh chị đi trước.",
+      "onScreenText": "Dưới 1 năm · ~12 triệu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ khi vẽ thêm bậc; số hiện ra đều, không nảy.",
+      "factIds": [
+        "fact-001",
+        "fact-044",
+        "fact-035"
+      ]
+    },
+    {
+      "id": "bac-junior",
+      "part": "thang-tien-luong",
+      "start": 271,
+      "duration": 5.7,
+      "visual": "Bậc 3: \"1–2 năm (Junior) · ~25 triệu\". Hình người nhỏ tự cầm một hộp việc nhỏ, hộp việc lớn vẫn có người lớn đỡ cùng.",
+      "narration": "Một đến hai năm: khoảng 25 triệu. Tự làm được việc đơn giản, việc phức tạp vẫn cần người hướng dẫn.",
+      "ttsNarration": "Một đến hai năm, khoảng hai mươi lăm triệu. Tự làm được việc đơn giản, việc phức tạp vẫn cần người hướng dẫn.",
+      "onScreenText": "1–2 năm · ~25 triệu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ khi vẽ thêm bậc; số hiện ra đều, không nảy.",
+      "factIds": [
+        "fact-001",
+        "fact-032"
+      ]
+    },
+    {
+      "id": "bac-middle",
+      "part": "thang-tien-luong",
+      "start": 276.7,
+      "duration": 5.6,
+      "visual": "Bậc 4: \"3–4 năm (Middle) · ~30 triệu\". Hình người tự làm, quay sang chỉ cho một người nhỏ hơn.",
+      "narration": "Ba đến bốn năm: khoảng 30 triệu. Làm độc lập, không cần kèm sát, bắt đầu chỉ việc cho người mới.",
+      "ttsNarration": "Ba đến bốn năm, khoảng ba mươi triệu. Làm độc lập, không cần kèm sát, bắt đầu chỉ việc cho người mới.",
+      "onScreenText": "3–4 năm · ~30 triệu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ khi vẽ thêm bậc; số hiện ra đều, không nảy.",
+      "factIds": [
+        "fact-001",
+        "fact-033"
+      ]
+    },
+    {
+      "id": "bac-senior",
+      "part": "thang-tien-luong",
+      "start": 282.3,
+      "duration": 5.4,
+      "visual": "Bậc 5: \"5–8 năm (Senior) · ~40 triệu\". Hình người đứng cạnh một bản vẽ hệ thống, vài người nhỏ quanh đó.",
+      "narration": "Năm đến tám năm: khoảng 40 triệu. Nhận bài toán khó, tìm giải pháp, xem lại code và kèm người khác.",
+      "ttsNarration": "Năm đến tám năm, khoảng bốn mươi triệu. Nhận bài toán khó, tìm giải pháp, xem lại code và kèm người khác.",
+      "onScreenText": "5–8 năm · ~40 triệu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ khi vẽ thêm bậc; số hiện ra đều, không nảy.",
+      "factIds": [
+        "fact-001",
+        "fact-034",
+        "fact-039"
+      ]
+    },
+    {
+      "id": "bac-tren-8",
+      "part": "thang-tien-luong",
+      "start": 287.7,
+      "duration": 4.6,
+      "visual": "Bậc trên cùng: \"Trên 8 năm · ~55 triệu\". Hình người leo tới bậc trên cùng, em họ trong khung gọi video tròn mắt. Cuối cảnh, em họ trong khung gọi video giơ một tờ giấy nhỏ: \"Chưa tới 100 triệu ạ?\".",
+      "narration": "Trên tám năm: khoảng 55 triệu một tháng. Nhưng khoan, đừng chỉ nhìn con số.",
+      "ttsNarration": "Trên tám năm, khoảng năm mươi lăm triệu một tháng. Nhưng khoan… đừng chỉ nhìn con số.",
+      "onScreenText": "Trên 8 năm · ~55 triệu",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ khi vẽ thêm bậc; số hiện ra đều, không nảy.",
+      "factIds": [
+        "fact-001",
+        "fact-038"
+      ]
+    },
+    {
+      "id": "luu-y-luong",
+      "part": "thang-tien-luong",
+      "start": 292.3,
+      "duration": 9.4,
+      "visual": "Bậc thang mờ đi, một thẻ vàng nhạt phủ lên, hai dòng: \"ITviec 2025–2026 (back-end, trung vị) · dưới 1 năm: ~12,4 triệu\" và \"Navigos 2026 (phát triển phần mềm, trước thuế) · mới ra trường: 13–32 triệu\". Rồi thẻ lùi xuống, ba biểu tượng nhỏ hiện lần lượt: toà nhà (công ty), ghim bản đồ (thành phố), cờ lê (tay nghề). Dòng chữ nhỏ: \"Tên cấp bậc và số năm mỗi công ty mỗi khác.\" Mỗi lúc chỉ một khối chữ.",
+      "narration": "Các số trên bậc thang là mức đứng giữa của một khảo sát. Báo cáo khác ghi người mới ra trường từ 13 đến 32 triệu. Lương còn tuỳ công ty, thành phố và tay nghề.",
+      "ttsNarration": "Các số trên bậc thang là mức đứng giữa của một khảo sát. Báo cáo khác ghi người mới ra trường từ mười ba đến ba mươi hai triệu. Lương còn tuỳ công ty, thành phố và tay nghề.",
+      "onScreenText": "Mỗi báo cáo một số · mỗi nơi một mức",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Nhạc nhỏ lại cho phần lưu ý; tiếng bật nhẹ khi từng biểu tượng hiện.",
+      "factIds": [
+        "fact-001",
+        "fact-051"
+      ]
+    },
+    {
+      "id": "gioi-do-1",
+      "part": "thang-tien-luong",
+      "start": 301.7,
+      "duration": 9.1,
+      "narration": "Chênh lệch bao nhiêu? Dưới 5 năm trong nghề, báo cáo đó ghi từ 23 đến 82 triệu một tháng, tuỳ kinh nghiệm, kỹ năng, trách nhiệm công việc và công ty.",
+      "ttsNarration": "Chênh lệch bao nhiêu? Dưới năm năm trong nghề, báo cáo đó ghi từ hai mươi ba đến tám mươi hai triệu một tháng, tuỳ kinh nghiệm, kỹ năng, trách nhiệm công việc và công ty.",
+      "onScreenText": "Dưới 5 năm kinh nghiệm: 23–82 triệu",
+      "visual": "Trên bảng, dòng chữ \"Đi làm dưới 5 năm\", bút dạ kẻ một thanh dài: đầu trái \"23 triệu\" có hình người cầm một hộp việc nhỏ, đầu phải \"82 triệu\" có hình người cầm một hộp việc lớn; thanh tô dần từ trái sang phải, không nảy. Dưới thanh: \"tuỳ kinh nghiệm · kỹ năng · trách nhiệm · công ty\". Nhãn nguồn: \"Phát triển phần mềm · dưới 5 năm kinh nghiệm · lương trung bình trước thuế, chưa gồm thưởng (mức thấp – mức cao) · Navigos Group 2026\". Em họ tròn mắt.",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng bút dạ kẻ thanh; số hiện ra đều.",
+      "factIds": [
+        "fact-051"
+      ]
+    },
+    {
+      "id": "gioi-do-2",
+      "part": "thang-tien-luong",
+      "start": 310.8,
+      "duration": 7.4,
+      "narration": "Lên cấp cũng vậy: số năm không quyết định tất cả. Nhà tuyển dụng ngày càng coi trọng người đã chứng tỏ được khả năng giải quyết vấn đề.",
+      "onScreenText": "Lên cấp: không chỉ nhờ số năm",
+      "visual": "Trên bảng, hai hình người cầm cùng một tấm thẻ \"3 năm\" nhưng đứng ở hai bậc khác nhau. Bên cạnh, một dấu tick hiện lên: \"Giải quyết vấn đề\". Nhãn nguồn: \"Số năm không quyết định tất cả · blog ITviec\" và \"Nhà tuyển dụng coi trọng khả năng giải quyết vấn đề · Adecco Việt Nam 2026\".",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "success-chime"
+      ],
+      "sound": "Tiếng 'ting' nhẹ khi dấu tick hiện lên.",
+      "factIds": [
+        "fact-038",
+        "fact-050"
+      ],
+      "ttsNarration": "Lên cấp cũng vậy… số năm không quyết định tất cả. Nhà tuyển dụng ngày càng coi trọng người đã chứng tỏ được khả năng giải quyết vấn đề."
+    },
+    {
+      "id": "hai-huong",
+      "part": "thang-tien-luong",
+      "start": 318.2,
+      "duration": 9.4,
+      "visual": "Bảng thu nhỏ lại cho cả thang, từ giữa thang rẽ ra hai nhánh, không ghi lương: \"Chuyên gia · thiết kế hệ thống\" và \"Quản lý · dẫn dắt nhóm\", tên chức danh viết nhỏ bên dưới (Tech Lead, Kiến trúc sư phần mềm / Trưởng nhóm, Quản lý kỹ thuật). Một mũi tên nhỏ nối hai nhánh: \"Đổi hướng được\".",
+      "narration": "Leo thêm một đoạn sẽ gặp ngã rẽ: làm chuyên gia, thiết kế hệ thống cho cả nhóm, hay làm quản lý, dẫn dắt và giúp mọi người tiến bộ. Chọn chưa hợp thường vẫn đổi được.",
+      "ttsNarration": "Leo thêm một đoạn sẽ gặp ngã rẽ. Làm chuyên gia, thiết kế hệ thống cho cả nhóm… hay làm quản lý, dẫn dắt và giúp mọi người tiến bộ. Chọn chưa hợp thường vẫn đổi được.",
+      "onScreenText": "Hai hướng phổ biến: chuyên gia hoặc quản lý",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "whoosh"
+      ],
+      "sound": "Tiếng bút dạ vẽ hai nhánh; tiếng vút nhẹ khi nhánh rẽ ra.",
+      "factIds": [
+        "fact-036",
+        "fact-037",
+        "fact-040",
+        "fact-041"
+      ]
+    },
+    {
+      "id": "tram-trieu",
+      "part": "thang-tien-luong",
+      "start": 327.6,
+      "duration": 9.3,
+      "visual": "Trên bảng trắng, hai nhánh vừa vẽ được nối lên một đỉnh chung phía trên: \"Giám đốc công nghệ (CTO) · ~101 triệu\" (mức đứng giữa); đỉnh riêng của hai nhánh ghi \"Kiến trúc sư phần mềm\" và \"Quản lý\", không ghi số. Ở chân thang, dòng \"Mới vào nghề: ~12 triệu\" cùng cỡ chữ với dòng CTO, sáng lên đúng lúc lời đọc tới \"mới vào nghề\". Thẻ bình chọn của cảnh mở đầu hiện lại nhỏ ở góc trên: nút \"Thật\" được tick, kèm chữ \"ở vị trí cao nhất\"; nhãn \"100 triệu?\" trên dải góc đổi thành dấu tick. Nhãn nguồn: \"ITviec 2025–2026 (trung vị)\". Dòng nhỏ dưới cùng, nói thẳng chỗ các báo cáo vênh nhau: \"Báo cáo khác · Adecco 2026, TP.HCM, trên 5 năm, lương cơ bản trước thuế (thấp–cao): CTO 270–350 triệu · mỗi báo cáo một cách tính\".",
+      "narration": "Vậy lương trăm triệu: thật hay đùa? Thật, nhưng thường ở vị trí cao nhất: giám đốc công nghệ, mức đứng giữa nhỉnh hơn trăm triệu một tháng. Còn mới vào nghề, khoảng 12 triệu.",
+      "ttsNarration": "Vậy lương trăm triệu… thật hay đùa? Thật, nhưng thường ở vị trí cao nhất. Giám đốc công nghệ, mức đứng giữa nhỉnh hơn trăm triệu một tháng. Còn mới vào nghề… khoảng mười hai triệu.",
+      "onScreenText": "100 triệu: có thật, ở vị trí cao nhất",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "pen-strike",
+        "success-chime"
+      ],
+      "sound": "Tiếng bút dạ vẽ nối thang; tiếng \"ting\" khi nút \"Thật\" được tick.",
+      "factIds": [
+        "fact-059",
+        "fact-001",
+        "fact-036",
+        "fact-037",
+        "fact-062"
+      ]
+    },
+    {
+      "id": "cong-ty-nuoc-ngoai",
+      "part": "thang-tien-luong",
+      "start": 336.9,
+      "duration": 7.6,
+      "visual": "Bảng xoá phần thang, vẽ bốn cột lương trung bình theo gốc công ty, từ trái sang phải, cột lớn dần đều, không nảy: \"Gốc Việt ~37\", \"Gốc Nhật ~41\", \"Gốc châu Âu ~55\", \"Gốc Mỹ, Canada ~59\" (triệu/tháng); cột gốc Việt rồi cột gốc Mỹ, Canada sáng theo lời đọc. Dòng nhỏ: \"Lương trung bình, tính chung mọi bậc, chưa tách theo kinh nghiệm · ITviec, khảo sát 9–10/2024\". Em họ trong khung gọi video gật đầu, ghi chép (không tròn mắt).",
+      "narration": "Ở công ty nước ngoài, lương trung bình cũng cao hơn. Tính chung mọi bậc: công ty gốc Việt khoảng 37 triệu, gốc Mỹ, Canada khoảng 59 triệu.",
+      "ttsNarration": "Ở công ty nước ngoài, lương trung bình cũng cao hơn. Tính chung mọi bậc, công ty gốc Việt khoảng ba mươi bảy triệu, gốc Mỹ, Ca-na-đa khoảng năm mươi chín triệu.",
+      "onScreenText": "Lương trung bình theo gốc công ty · khảo sát 2024",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "pen-strike"
+      ],
+      "sound": "Tiếng bút dạ tô cột.",
+      "factIds": [
+        "fact-060"
+      ]
+    },
+    {
+      "id": "ra-nuoc-ngoai",
+      "part": "thang-tien-luong",
+      "start": 344.5,
+      "duration": 12.6,
+      "visual": "Bảng xoá, vẽ nhanh bản đồ thế giới đơn giản, ghim hai nước kèm con số (triệu đồng/tháng): \"Mỹ ~290\" (mức đứng giữa) và \"Nhật ~76\" (trung bình, gồm thưởng); mỗi ghim sáng theo lời đọc. Dòng nhỏ: \"Lương chưa trừ thuế, quy ra tháng · tỷ giá Vietcombank 20/11/2026 · Mỹ: BLS 5/2025 · Nhật: Bộ Y tế, Lao động và Phúc lợi, khảo sát 2025\". Tới \"giá cả\", một nhãn hiện: \"Mặt bằng giá chung: gấp khoảng 2–3,5 lần Việt Nam · World Bank, số liệu 2024\". Cuối cảnh, em họ trong khung gọi video hỏi (bong bóng lời nói): \"Vậy em nên học ngành gì ạ?\".",
+      "narration": "Còn làm ở nước ngoài? Ở Mỹ, mức đứng giữa khoảng 290 triệu một tháng; ở Nhật, trung bình khoảng 76 triệu, tính cả thưởng. Nhưng đó là lương chưa trừ thuế, và giá cả bên đó cũng gấp vài lần ở mình.",
+      "ttsNarration": "Còn làm ở nước ngoài? Ở Mỹ, mức đứng giữa khoảng hai trăm chín mươi triệu một tháng. Ở Nhật, trung bình khoảng bảy mươi sáu triệu, tính cả thưởng. Nhưng đó là lương chưa trừ thuế… và giá cả bên đó cũng gấp vài lần ở mình.",
+      "onScreenText": "Làm ở nước ngoài · lương chưa trừ thuế",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg"
+      ],
+      "sfx": [
+        "pen-strike",
+        "soft-pop"
+      ],
+      "sound": "Tiếng bút dạ cắm ghim; tiếng bật nhẹ khi em họ hỏi.",
+      "factIds": [
+        "fact-064",
+        "fact-067",
+        "fact-069",
+        "fact-070"
+      ]
+    },
+    {
+      "id": "hoc-dai-hoc",
+      "part": "nganh-hoc",
+      "start": 357.1,
+      "duration": 6.2,
+      "visual": "Dải bốn giấy nhớ ở góc trên sáng ô 4, kèm lớp chữ 1,5 giây \"4 · Học gì\" chạy đè lên hình đang chuyển động; lời đọc bắt đầu ngay dưới lớp chữ. Quay lại khung chat, em họ: \"Vậy em nên học ngành gì ạ?\". Bốn tên ngành hiện lần lượt như các thẻ tab: Khoa học máy tính · Kỹ thuật phần mềm · Công nghệ thông tin · Hệ thống thông tin, nhãn \"Danh mục ngành của Bộ Giáo dục và Đào tạo, áp dụng tuyển sinh từ 2027\". Không có tên trường, không có mã ngành.",
+      "narration": "Học gì? Ở đại học có các ngành như Khoa học máy tính, Kỹ thuật phần mềm, Công nghệ thông tin, Hệ thống thông tin.",
+      "onScreenText": "Ngành đại học (danh mục từ 2027)",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "whoosh",
+        "phone-buzz",
+        "tap"
+      ],
+      "sound": "Tiếng vút cho thẻ tiêu đề; tiếng rung khi em họ hỏi; tiếng gõ nhẹ cho mỗi tên ngành.",
+      "factIds": [
+        "fact-015",
+        "fact-016"
+      ]
+    },
+    {
+      "id": "hoc-ai-du-lieu",
+      "part": "nganh-hoc",
+      "start": 363.3,
+      "duration": 5.4,
+      "visual": "Hai thẻ tab nữa trượt vào: \"Trí tuệ nhân tạo\", \"Khoa học dữ liệu\" (nhãn nhỏ: cùng danh mục ngành).",
+      "narration": "Nếu thích AI hay dữ liệu, có ngành Trí tuệ nhân tạo và Khoa học dữ liệu.",
+      "ttsNarration": "Nếu thích ây ai hay dữ liệu, có ngành Trí tuệ nhân tạo và Khoa học dữ liệu.",
+      "onScreenText": "Thích AI, dữ liệu?",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "tap"
+      ],
+      "sound": "Tiếng gõ nhẹ cho mỗi thẻ.",
+      "factIds": [
+        "fact-016"
+      ]
+    },
+    {
+      "id": "hoc-cao-dang",
+      "part": "nganh-hoc",
+      "start": 368.7,
+      "duration": 8,
+      "visual": "Thẻ \"Cao đẳng, trung cấp: Lập trình máy tính\" (nhãn Thông tư 77/2026) và ba thanh ngang: \"Đại học 77,4% · Cao đẳng 13,4% · Chuyển từ ngành khác 11,3% · TopCV 2025–2026\" (tổng hơn 100%).",
+      "narration": "Cao đẳng, trung cấp cũng có ngành Lập trình máy tính. Theo một báo cáo, gần 8 trong 10 người làm IT được hỏi học đại học, hơn 1 trong 10 học cao đẳng.",
+      "onScreenText": "Cao đẳng, trung cấp: Lập trình máy tính",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "soft-pop"
+      ],
+      "sound": "Tiếng bật nhẹ khi các thanh hiện lên.",
+      "factIds": [
+        "fact-017",
+        "fact-052"
+      ],
+      "ttsNarration": "Cao đẳng, trung cấp cũng có ngành Lập trình máy tính. Theo một báo cáo, gần tám trong mười người làm ai ti được hỏi học đại học, hơn một trong mười học cao đẳng."
+    },
+    {
+      "id": "ky-nang-1",
+      "part": "nganh-hoc",
+      "start": 376.7,
+      "duration": 5.5,
+      "visual": "Thẻ \"Kỹ năng\" với ba ô tick. Ô 1 sáng lên: bong bóng chữ \"Tiếng Anh · tiêu chí tuyển dụng quan trọng, bên cạnh chuyên môn · Adecco Việt Nam 2026\".",
+      "narration": "Kỹ năng thì sao? Ngoài chuyên môn, tiếng Anh là tiêu chí tuyển dụng quan trọng, theo một báo cáo lương mới đây.",
+      "ttsNarration": "Kỹ năng thì sao? Ngoài chuyên môn, tiếng Anh là tiêu chí tuyển dụng quan trọng, theo một báo cáo lương mới đây.",
+      "onScreenText": "Kỹ năng 1/3 · Tiếng Anh",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" khi ô đầu tiên được tick.",
+      "factIds": [
+        "fact-050"
+      ]
+    },
+    {
+      "id": "ky-nang-2",
+      "part": "nganh-hoc",
+      "start": 382.2,
+      "duration": 5.4,
+      "visual": "Ô 2: ba người cùng nhóm, một bong bóng chung: \"Ứng viên IT hay thiếu: giao tiếp, truyền đạt · TopCV 2025–2026\" và \"Nhà tuyển dụng coi trọng giao tiếp, làm việc nhóm · Adecco Việt Nam 2026\".",
+      "narration": "Rồi giao tiếp và làm việc nhóm. Theo một báo cáo, nhiều ứng viên IT còn thiếu kỹ năng giao tiếp.",
+      "onScreenText": "Kỹ năng 2/3 · Giao tiếp, làm việc nhóm",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" khi ô thứ hai được tick.",
+      "factIds": [
+        "fact-031",
+        "fact-050"
+      ],
+      "ttsNarration": "Rồi giao tiếp và làm việc nhóm. Theo một báo cáo, nhiều ứng viên ai ti còn thiếu kỹ năng giao tiếp."
+    },
+    {
+      "id": "ky-nang-3",
+      "part": "nganh-hoc",
+      "start": 387.6,
+      "duration": 5.4,
+      "visual": "Ô 3: thư mục \"Dự án thật\" và tấm thẻ: \"Nhà tuyển dụng ngày càng coi trọng sản phẩm đã làm (portfolio) · Adecco Việt Nam 2026\" và \"Doanh nghiệp IT ưu tiên ứng viên có dự án cụ thể · TopCV 2025–2026\".",
+      "narration": "Và dự án thật: nhà tuyển dụng ngày càng coi trọng sản phẩm bạn đã làm được.",
+      "onScreenText": "Kỹ năng 3/3 · Làm dự án thật",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "success-chime"
+      ],
+      "sound": "Tiếng \"ting\" khi ô thứ ba được tick.",
+      "factIds": [
+        "fact-050",
+        "fact-014"
+      ],
+      "ttsNarration": "Và dự án thật. Nhà tuyển dụng ngày càng coi trọng sản phẩm bạn đã làm được."
+    },
+    {
+      "id": "bat-dau",
+      "part": "nganh-hoc",
+      "start": 393,
+      "duration": 6,
+      "visual": "Em họ gửi biểu tượng mắt sáng. Thẻ cuối là hình phác một trang web giới thiệu lớp học, dòng nhắc nhỏ \"Nhớ xin phép trước khi đăng ảnh bạn bè\".",
+      "narration": "Còn đang đi học? Bắt đầu từ tiếng Anh, và thử làm một dự án nhỏ, như trang web giới thiệu lớp bạn.",
+      "onScreenText": "Bắt đầu: tiếng Anh + 1 dự án nhỏ",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "phone-buzz",
+        "soft-pop"
+      ],
+      "sound": "Tiếng tin nhắn đến; tiếng bật nhẹ khi thẻ hiện lên.",
+      "factIds": [
+        "fact-050",
+        "fact-023"
+      ],
+      "ttsNarration": "Còn đang đi học? Bắt đầu từ tiếng Anh, và thử làm một dự án nhỏ, như trang oép giới thiệu lớp bạn."
+    },
+    {
+      "id": "question",
+      "part": "cau-hoi",
+      "start": 399,
+      "duration": 7.4,
+      "visual": "Màn hình chat: em họ gửi \"Em cảm ơn ạ! Còn nghề khác thì sao?\". Thẻ câu hỏi lớn hiện lên kèm biểu tượng bình luận nhấp nháy. Khung cuối giữ rõ câu hỏi.",
+      "narration": "Viết code chỉ là một phần của nghề này. Bạn muốn xem một ngày của nghề nào tiếp theo? Bình luận cho mình nhé!",
+      "onScreenText": "Muốn xem nghề nào tiếp theo?",
+      "assets": [
+        "backgrounds/study-desk-night.svg",
+        "devices/smartphone.svg",
+        "hands/pov-hands-phone.svg"
+      ],
+      "sfx": [
+        "notification"
+      ],
+      "sound": "Tiếng tin nhắn đến; nhạc vui khép lại.",
+      "factIds": [
+        "fact-023"
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "fact-001",
+      "claim": "Theo báo cáo lương IT 2025-2026 của ITviec, lương trung vị của Back-end Developer ở Việt Nam là 12,4 triệu đồng/tháng với dưới 1 năm kinh nghiệm; 25,35 triệu với 1–2 năm; 30,1 triệu với 3–4 năm; 39,9 triệu với 5–8 năm và 54,9 triệu với trên 8 năm (trung vị chung của vị trí: 37,8 triệu).",
+      "sourceUrl": "https://itviec.com/bao-cao/luong-it-va-thi-truong-tuyen-dung-it-vietnam",
+      "accessedAt": "2026-10-29",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Bảng 'MỨC LƯƠNG TRUNG VỊ (TRIỆU VND)' trên trang: Back-end Developer | Tổng 37,8 | <1 năm 12,4 | 1-2 năm 25,35 | 3-4 năm 30,1 | 5-8 năm 39,9 | >8 năm 54,9. Câu trên trang: 'Back-end Developer tăng từ 12,4 triệu VND ở ít năm kinh nghiệm lên 54,9 triệu VND ở cấp độ cao'. Đã đối chiếu với ảnh bảng lương tiếng Anh ITviec đăng trên trang (https://itviec.com/assets/salary_report/landing_page/2025-salary-table-en-9c2fd86cf3b5f2c49b1e740cfdf5a98f4450069a24a9208c3ea373e3512e6903.png, tiêu đề 'Median Salary (million VND)'): cùng số. Đơn vị: triệu VND/tháng, trung vị. Mẫu: 'Được xây dựng từ góc nhìn của 1.839 người tham gia – chuyên gia IT, freelancer, sinh viên IT, quản lý HR và CxOs'; 'Khảo sát được thực hiện trực tuyến trong 2 giai đoạn, từ 27/05 đến 31/07 và từ 21/10 đến 11/11/2025'. Số người trong từng ô không công bố. Lưu ý: (1) trang không ghi gross hay net (bản 2024-2025 ghi gross, xem fact-003); (2) không ghi rõ 'năm kinh nghiệm' là tổng số năm làm IT hay số năm ở vị trí hiện tại; (3) đây là lương tự khai của người dùng ITviec, nghiêng về lập trình viên ở công ty sản phẩm/gia công tại thành phố lớn; (4) báo cáo đầy đủ phải điền form để nhận qua email, chưa đọc được bản đầy đủ 2025-2026. Cập nhật 29/10/2026: khảo sát trực tuyến 27/05–31/07 và 21/10–11/11/2025, 1.839 người tham gia (theo trang báo cáo); trang không ghi gross hay net. Chưa có ấn bản mới hơn."
+    },
+    {
+      "id": "fact-013",
+      "claim": "Theo báo cáo 'Xu hướng tuyển dụng 2026' của TopCV (tóm tắt trên VietBao), IT – Phần mềm tiếp tục là ngành có mức lương bình quân cao nhất giai đoạn 2025-2026 và chiếm 8,64% nhu cầu tuyển dụng, trong khi Kinh doanh/Bán hàng dẫn đầu với 47,5%.",
+      "sourceUrl": "https://vietbao.vn/cong-nghe-thong-tin-van-la-vua-cua-moi-nghe-578220.html",
+      "accessedAt": "2026-10-29",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Bài tóm tắt đăng '15:37 02/01/2026', chưa mở báo cáo gốc. Trích: 'Công nghệ thông tin – Phần mềm tiếp tục là ngành có mức lương bình quân cao nhất giai đoạn 2025 - 2026.'; Kinh doanh/Bán hàng 'chiếm tới 47,5% nhu cầu toàn thị trường'; 'Các nhóm ngành khác duy trì nhu cầu tuyển dụng cao bao gồm: IT - Phần mềm (8,64%), Marketing / Truyền thông / Quảng cáo (8,22%), Dịch vụ khách hàng (6,1%)'. Bài không nói thẳng IT 'đứng thứ hai', nên không nên nói 'thứ hai' trên màn hình. Mẫu: hơn 3.000 đại diện tuyển dụng và người lao động, quý 3/2025, gần 300.000 tin tuyển dụng (báo cáo thường niên lần thứ 6). VietnamNet tiếng Anh (04/01/2026) xác nhận cùng số: https://vietnamnet.vn/en/ai-reshapes-vietnam-s-job-market-but-it-still-dominates-on-salary-and-demand-2478524.html. 29/10/2026: VietBao ghi 'mức lương bình quân cao nhất', VnExpress tóm tắt cùng báo cáo ghi 'lương trung vị … cao nhất'; video chỉ nói 'lương cao nhất'."
+    },
+    {
+      "id": "fact-014",
+      "claim": "Cũng theo TopCV (tóm tắt trên VietBao), 40,7% doanh nghiệp đã đưa AI vào chiến lược phát triển; Lập trình viên ứng dụng di động (Mobile App Developer) và Kiến trúc sư phần mềm (Software Architect) nằm trong 5 vị trí khó tuyển nhất, lý do hàng đầu là thiếu ứng viên có kỹ năng cao (55%).",
+      "sourceUrl": "https://vietbao.vn/cong-nghe-thong-tin-van-la-vua-cua-moi-nghe-578220.html",
+      "accessedAt": "2026-10-29",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Bài tóm tắt. Trích: 'có tới 40,7% doanh nghiệp đã đưa công nghệ này vào chiến lược phát triển thời kỳ mới'; 'top 5 vị trí khó tuyển dụng nhất gồm: Kỹ sư trí tuệ nhân tạo (AI Engineer), Kỹ sư cầu nối (Bridge Engineer)', 'Lập trình viên ứng dụng di động (Mobile App Developer) và Kiến trúc sư phần mềm (Software Architect)'; lý do: 'thiếu hụt ứng viên có kỹ năng cao (55%), sự cạnh tranh gay gắt với các công ty công nghệ lớn (49,6%)', 'nguồn cung ứng viên hạn chế (34,3%)'. Nhà tuyển dụng ưu tiên 'những ứng viên có năng lực thực tế thông qua các dự án cụ thể và kinh nghiệm với bộ công nghệ (Tech Stack) tương ứng'. Ứng viên IT thiếu 'giao tiếp/truyền đạt (47,3%), tư duy phản biện (39,7%) và tư duy sản phẩm (33,6%)'. Claude mở lại bài VietBao ngày 28/10/2026: \"Trong ngành IT - Phần mềm, top 5 vị trí khó tuyển dụng nhất gồm: Kỹ sư trí tuệ nhân tạo (AI Engineer), Kỹ sư cầu nối (Bridge Engineer), Kiến trúc sư giải pháp (Solution Architect), Lập trình viên ứng dụng di động (Mobile App Developer) và Kiến trúc sư phần mềm (Software Architect).\"; \"có tới 40,7% doanh nghiệp đã đưa công nghệ này vào chiến lược phát triển\"; \"Riêng đối với ngành IT, các doanh nghiệp đặc biệt ưu tiên những ứng viên có năng lực thực tế thông qua các dự án cụ thể\"."
+    },
+    {
+      "id": "fact-015",
+      "claim": "Thông tư 74/2026/TT-BGDĐT (ban hành 28/8/2026, hiệu lực từ 12/10/2026) thay thế Thông tư 09/2022/TT-BGDĐT và áp dụng cho các khóa tuyển sinh từ ngày 01/01/2027; mã ngành mới gồm 6 chữ số.",
+      "sourceUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/74-bgddt.signed.pdf",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Bản PDF quét có chữ ký số (Văn phòng Chính phủ ký 14.09.2026); tôi trích ảnh trang và đọc trực tiếp. Điều 10: '1. Thông tư này có hiệu lực thi hành kể từ ngày [để trống] tháng [để trống] năm 2026 và áp dụng đối với các khóa tuyển sinh từ ngày 01 tháng 01 năm 2027. 2. Thông tư này thay thế Thông tư số 09/2022/TT-BGDĐT ngày 06 tháng 6 năm 2022...'. Điều 11 khoản 2: các ngành 'đã được cập nhật tên ngành mới, mã ngành mới... cơ sở đào tạo tiếp tục tổ chức tuyển sinh và đào tạo với tên gọi mới và mã ngành mới từ ngày 01 tháng 01 năm 2027'. Ngày hiệu lực 12-10-2026 và ngày ban hành 28-08-2026, người ký Lê Quân lấy từ trang https://vanban.chinhphu.vn/?classid=1&docid=219455&pageid=27160; trang xaydungchinhsach.chinhphu.vn (20/09/2026) cũng ghi 'Thông tư này thay thế Thông tư số 09/2022/TT-BGDĐT'. Mã 6 chữ số thấy trực tiếp trong Phụ lục I (fact-016); không đọc trang có khoản 5 Điều 2 (luatvietnam trích: 'mã ngành đào tạo là mã gồm 6 ký tự số')."
+    },
+    {
+      "id": "fact-016",
+      "claim": "Theo Phụ lục I Thông tư 74/2026/TT-BGDĐT (Danh mục ngành đào tạo các trình độ của giáo dục đại học), lĩnh vực 48 'Máy tính và công nghệ thông tin' gồm: 480101 Khoa học máy tính, 480102 Mạng máy tính và truyền thông dữ liệu, 480103 Kỹ thuật phần mềm, 480104 Hệ thống thông tin, 480106 Kỹ thuật máy tính, 480107 Trí tuệ nhân tạo, 480108 Công nghệ kỹ thuật máy tính, 480201 Công nghệ thông tin và 480208 An ninh mạng; ngành 460108 Khoa học dữ liệu thuộc lĩnh vực 46 'Toán và thống kê'.",
+      "sourceUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/74-bgddt.signed.pdf",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Đọc từ ảnh quét trang 6 của Phụ lục I (tiêu đề phụ lục: 'Phụ lục I – DANH MỤC NGÀNH ĐÀO TẠO CÁC TRÌNH ĐỘ CỦA GIÁO DỤC ĐẠI HỌC (Ban hành kèm theo Thông tư số 74/2026/TT-BGDĐT ngày 28 tháng 8 năm 2026...)'). Dòng: '48 MÁY TÍNH VÀ CÔNG NGHỆ THÔNG TIN'; '4801 Máy tính'; '480101 Khoa học máy tính'; '480102 Mạng máy tính và truyền thông dữ liệu'; '480103 Kỹ thuật phần mềm'; '480104 Hệ thống thông tin'; '480106 Kỹ thuật máy tính'; '480107 Trí tuệ nhân tạo'; '480108 Công nghệ kỹ thuật máy tính'; '4802 Công nghệ thông tin'; '480201 Công nghệ thông tin'; '480208 An ninh mạng'; '4890 Khác'. Khoa học dữ liệu nằm ở lĩnh vực Toán: '460108 Khoa học dữ liệu'. Lưu ý: (1) 'An toàn thông tin' (7480202 cũ) không còn trong nhóm 4802, thay bằng '480208 An ninh mạng'; tôi chưa mở Phụ lục II nên chưa xác minh đây là đổi tên hay ngành khác; (2) bảng không có cột trình độ, danh mục dùng chung cho đại học, thạc sĩ, tiến sĩ; (3) cách đọc mã: bỏ chữ số trình độ '7' ở đầu so với mã cũ đối với bốn ngành chính. Mở lại ngày 28/10/2026: tách ảnh quét từ PDF (13,3 MB) và xem trực tiếp. Trang đầu Phụ lục I ghi \"Phụ lục I – DANH MỤC NGÀNH ĐÀO TẠO CÁC TRÌNH ĐỘ CỦA GIÁO DỤC ĐẠI HỌC (Ban hành kèm theo Thông tư số 74/2026/TT-BGDĐT ngày 28 tháng 8 năm 2026…)\"; trang 6 có các dòng \"480101 Khoa học máy tính\", \"480103 Kỹ thuật phần mềm\", \"480104 Hệ thống thông tin\", \"4802 Công nghệ thông tin\", \"480201 Công nghệ thông tin\". Mã ngành ở Thông tư 74 và Thông tư 77 không so được với nhau (ở Thông tư 77, 480103 là một ngành khác), nên video không hiện mã. Trang 6 cũng có dòng \"46 TOÁN VÀ THỐNG KÊ\" … \"460108 Khoa học dữ liệu\" (Claude xem ảnh quét ngày 28/10/2026). VOV (17/10/2026, https://vov.vn/xa-hoi/hang-loat-nganh-dao-tao-doi-ten-trong-mua-tuyen-sinh-2027-post1342071.vov) xác nhận thêm: \"Ngành Quản lý hệ thống thông tin đổi thành Hệ thống thông tin.\""
+    },
+    {
+      "id": "fact-017",
+      "claim": "Theo Thông tư 77/2026/TT-BGDĐT (danh mục ngành, nghề đào tạo trong giáo dục nghề nghiệp, hiệu lực từ 01/12/2026), ngành 'Lập trình máy tính' (mã 480207) được đào tạo ở các trình độ cao đẳng, trung cấp và giáo dục trung học nghề.",
+      "sourceUrl": "https://moet.gov.vn/upload/2007219/20260926/77.2026TT-BGDDT_c8179.pdf",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Trang văn bản trên moet.gov.vn: 'Thông tư Ban hành danh mục ngành, nghề đào tạo trong giáo dục nghề nghiệp', số 77/2026/TT-BGDĐT, ban hành 25/09/2026, Thứ trưởng Lê Quân ký. PDF có lớp chữ nhưng mất dấu khi trích; tên ngành đọc rõ. Điều 8: '1. Thông tư này có hiệu lực kể từ ngày 01 tháng 12 năm 2026. 2. Các quy định về danh mục ngành, nghề đào tạo cấp IV trình độ trung cấp, trình độ cao đẳng quy định tại Thông tư số 26/2020/TT-BLĐTBXH... hết hiệu lực...' (trừ lĩnh vực an ninh, quốc phòng). Phụ lục I: 'DANH MỤC NGÀNH, NGHỀ ĐÀO TẠO TRONG GIÁO DỤC NGHỀ NGHIỆP (Trình độ cao đẳng, trung cấp, giáo dục trung học nghề)'. Dòng '480207 Lập trình máy tính ... THN, TC, CĐ'; chú thích '(*) THN, TC, CĐ trong cột trình độ' chỉ trình độ giáo dục trung học nghề, trung cấp, cao đẳng. Cùng nhóm còn 480201 Công nghệ thông tin, 480205 Tin học ứng dụng, 480214 Thiết kế trang web. Cột 'Ghi chú' (mã và tên cũ) bị lệch bố cục khi trích nên không dùng. Độ tin cậy medium vì đọc từ văn bản trích bị mất dấu và lệch cột. Fact-checker 28/10/2026 đọc được dòng \"480207 Lập trình máy tính … THN, TC, CĐ\" và Điều 8 khoản 1, nên nâng độ tin cậy lên cao."
+    },
+    {
+      "id": "fact-018",
+      "claim": "Theo Scrum Guide 2020, Daily Scrum là sự kiện dài 15 phút dành cho các Developer trong nhóm Scrum, diễn ra cùng giờ, cùng địa điểm mỗi ngày làm việc của Sprint, để xem tiến độ hướng tới mục tiêu Sprint và điều chỉnh kế hoạch công việc.",
+      "sourceUrl": "https://scrumguides.org/scrum-guide.html",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Scrum Guide (November 2020, Ken Schwaber & Jeff Sutherland): 'The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary'; 'The Daily Scrum is a 15-minute event for the Developers of the Scrum Team.'; 'To reduce complexity, it is held at the same time and place every working day of the Sprint.'; 'The Developers can select whatever structure and techniques they want'. Scrum chỉ là một khung làm việc; không phải công ty nào cũng dùng. Trong video nên nói 'nhiều nhóm có buổi họp ngắn đầu ngày', không nói mọi lập trình viên đều họp 15 phút."
+    },
+    {
+      "id": "fact-020",
+      "claim": "Theo Điều 105 Bộ luật Lao động 2019, thời giờ làm việc bình thường không quá 08 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần; Nhà nước khuyến khích người sử dụng lao động thực hiện tuần làm việc 40 giờ.",
+      "sourceUrl": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/11/30232/29070-1-2019993-99445-2019-qh14.pdf",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Công báo số 993+994 ngày 26/12/2019, Bộ luật Lao động số 45/2019/QH14 (hiệu lực 01/01/2021). Điều 105 'Thời giờ làm việc bình thường': '1. Thời giờ làm việc bình thường không quá 08 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần. 2. Người sử dụng lao động có quyền quy định thời giờ làm việc theo ngày hoặc tuần nhưng phải thông báo cho người lao động biết; trường hợp theo tuần thì thời giờ làm việc bình thường không quá 10 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần. Nhà nước khuyến khích người sử dụng lao động thực hiện tuần làm việc 40 giờ đối với người lao động.' (Trích bằng pdftotext, dấu bị mất một phần, đã đối chiếu từng chữ.) Có văn bản hợp nhất 125/VBHN-VPQH ngày 27/08/2025 trên thuvienphapluat.vn nhưng trang này trả lỗi 403, chưa mở được; tôi chưa xác nhận Điều 105 không bị sửa, dù tìm kiếm không thấy sửa đổi nào về giới hạn 8 giờ/48 giờ. Khoản 2 cùng điều cho phép quy định theo tuần: không quá 10 giờ/ngày và 48 giờ/tuần, nên video nói đúng thuật ngữ \"giờ làm bình thường không quá 8 tiếng một ngày\". Fact-checker 28/10/2026 đối chiếu thêm trên bản toàn văn ở hoatieu.vn (không phải trang chính thức). Có kiến nghị sửa Bộ luật Lao động (lsvn.vn, 9/6/2026: giảm xuống 40–44 giờ/tuần), nên kiểm tra lại ngay trước khi đăng."
+    },
+    {
+      "id": "fact-021",
+      "claim": "Theo Điều 107 Bộ luật Lao động 2019, làm thêm giờ phải được người lao động đồng ý và không quá 50% số giờ làm việc bình thường trong 01 ngày, không quá 40 giờ trong 01 tháng, không quá 200 giờ trong 01 năm (một số ngành, nghề, trường hợp được tới 300 giờ/năm).",
+      "sourceUrl": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/11/30232/29070-1-2019993-99445-2019-qh14.pdf",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Điều 107 khoản 2: 'a) Phải được sự đồng ý của người lao động; b) Bảo đảm số giờ làm thêm của người lao động không quá 50% số giờ làm việc bình thường trong 01 ngày; trường hợp áp dụng quy định thời giờ làm việc bình thường theo tuần thì tổng số giờ làm việc bình thường và số giờ làm thêm không quá 12 giờ trong 01 ngày; không quá 40 giờ trong 01 tháng; c) Bảo đảm số giờ làm thêm của người lao động không quá 200 giờ trong 01 năm, trừ trường hợp quy định tại khoản 3 Điều này.' Khoản 3 cho phép tới 300 giờ/năm với một số ngành và trường hợp (gồm 'giải quyết công việc đòi hỏi lao động có trình độ chuyên môn, kỹ thuật cao mà thị trường lao động không cung ứng đầy đủ, kịp thời'). Chưa kiểm tra các nghị quyết, văn bản hợp nhất sau 2019. Fact-checker 28/10/2026 đối chiếu thêm trên bản toàn văn ở hoatieu.vn (không phải trang chính thức). Có kiến nghị sửa Bộ luật Lao động (lsvn.vn, 9/6/2026: giảm xuống 40–44 giờ/tuần), nên kiểm tra lại ngay trước khi đăng. Điều 108 cho phép yêu cầu làm thêm mà người lao động không được từ chối trong trường hợp đặc biệt (quốc phòng, an ninh, thiên tai, hỏa hoạn, dịch bệnh); video nói quy định chung."
+    },
+    {
+      "id": "fact-022",
+      "claim": "Trên các nền tảng như GitHub, lập trình viên dùng pull request để đề xuất thay đổi và cho đồng nghiệp xem lại code trước khi gộp vào nhánh chính.",
+      "sourceUrl": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+      "accessedAt": "2026-10-28",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "GitHub Docs: \"Pull requests are proposals to merge code changes into a project.\"; \"A pull request is GitHub's key collaboration feature, letting you discuss and review changes before merging them.\" GitLab gọi tính năng tương tự là merge request (https://docs.gitlab.com/user/project/merge_requests/). Fact-checker mở lại hai trang này ngày 28/10/2026 khi kiểm tra video it/loi-production-sau-release (fact-011 của video đó). Tám góp ý trong cảnh là hư cấu (fact-023)."
+    },
+    {
+      "id": "fact-023",
+      "claim": "Nhân vật \"mình\" (lập trình viên), chị Mai (kiểm thử), anh Quân (trưởng nhóm), em họ học sinh nhắn tin hỏi, mọi giờ giấc (7:30–17:30, 21:00 ở nhà), đồng hồ tua nhanh ở cảnh mở đầu, buổi sáng đi làm (hôm lên văn phòng chạy xe máy, hôm nào công ty cho làm ở nhà thì dậy pha cà phê; hôm nay lên văn phòng), tin nhắn nhóm và phiếu việc lúc 8:25, nội dung buổi họp đầu ngày, phiếu yêu cầu \"đăng nhập bằng số điện thoại\" và danh sách trường hợp, câu hỏi gửi người phụ trách sản phẩm, sơ đồ giải pháp sáu ô lúc 9:30, gợi ý sai của trợ lý AI mà mình sửa trước khi nhận, việc tự kiểm thử trên sáu ứng dụng chạy trên máy (Giao diện, Cổng kết nối, Đăng nhập, Gửi mã, Tài khoản, Thông báo), lỗi ở bước 3 và bước 5 do gọi nhầm tên biến và ba lần chạy, tám góp ý khi xem lại code, buổi họp chốt việc lúc 15:00, báo lỗi của khách lúc 16:00 (đơn 120.000 đ hiện 120.000.000 đ ở bước thanh toán, khách chưa trả tiền), mã đơn DH-0412, các dòng nhật ký, dòng code nhân thêm 1000 ở dịch vụ thanh toán, đơn thử 50.000 đ, việc kiểm tra hoàn tiền và hoá đơn, yêu cầu gộp code gửi anh Quân, việc đọc tài liệu lúc 17:00, cuộc gọi video và tấm bảng trắng, trang web giới thiệu lớp, ly cà phê, ly trà sữa, các tin nhắn trên điện thoại là tình huống hư cấu để dẫn chuyện.",
+      "sourceUrl": "",
+      "accessedAt": "",
+      "status": "simulation",
+      "confidence": "",
+      "notes": "Không ngụ ý ngày nào cũng như vậy, công ty nào cũng họp đầu ngày hay làm theo Scrum; không nêu tên công ty hay ứng dụng thật. Lỗi buổi chiều lấy từ ý tưởng của nghề trong kichban/it/1-lap-trinh-vien/KE-HOACH.md, chuyển sang một buổi chiều bình thường (không phải chiều thứ Sáu) để không trùng video it/loi-production-sau-release. Bản xem thử 11 (02/11/2026) dùng lỗi hai phần code xung đột nghiệp vụ (số +84, sửa chỗ này hỏng chỗ kia); sau đó chủ kênh chọn một lỗi mới từ khách (xem dưới). Chị Mai và anh Quân là nhân vật đã có ở hai video trước của nghề này. Ngày 02/11/2026 (sau bản xem thử 11) chủ kênh muốn phần 1 tập trung vào việc chính của lập trình viên (phân tích yêu cầu, đưa ra giải pháp, viết code, rồi tự kiểm thử và sửa lỗi) và thêm hai tình huống gỡ lỗi: buổi sáng tự kiểm thử qua sáu ứng dụng, lỗi ở bước 3 phải chạy lại từ bước 1; buổi chiều một lỗi mới từ khách (thay cho chuyện số +84), đi theo đúng các bước chủ kênh mô tả: xem nhật ký, khoanh vùng, đoán dịch vụ gây lỗi, chạy lại đúng như khách trong trình gỡ lỗi, xem giá trị thật của biến, kiểm chứng phán đoán, sửa, chạy lại, kiểm tra chỗ liên quan, tạo yêu cầu gộp code cho trưởng nhóm. Câu \"may mà đúng\" của chủ kênh bỏ phần nói tục vì người xem là học sinh. Ngày 03/11/2026 chủ kênh muốn mở đầu bằng một câu hỏi về một ngày của lập trình viên, rồi cảnh đi làm chia đôi màn hình (một bên chạy xe máy lên văn phòng, một bên làm ở nhà: thức dậy, pha cà phê, ngồi vào máy), sau đó mới tới vòng đời phát triển phần mềm. Người lái xe đội mũ bảo hiểm và dừng đèn đỏ. Ngày 03/11/2026 chủ kênh thêm khó khăn thứ tư: ngồi nhiều thì dễ đau cổ, lưng, nên đi chơi thể thao, thư giãn (nguồn ở fact-057). Ngày 20/11/2026 chủ kênh đổi câu mở đầu sang \"IT lương 100 triệu thật hay đùa\": bài đăng mạng xã hội và hai nút bình chọn ở cảnh mở đầu là hình minh hoạ (không có số phần trăm bình chọn), câu trả lời ở cảnh tram-trieu dựa trên fact-059, fact-062."
+    },
+    {
+      "accessedAt": "2026-10-29",
+      "id": "fact-031",
+      "claim": "Báo cáo 'Xu hướng tuyển dụng 2026' của TopCV (tóm tắt trên VietBao) cho thấy nhiều ứng viên, đặc biệt là ngành IT, còn thiếu các kỹ năng như giao tiếp/truyền đạt (47,3%), tư duy phản biện (39,7%) và tư duy sản phẩm (33,6%).",
+      "sourceUrl": "https://vietbao.vn/cong-nghe-thong-tin-van-la-vua-cua-moi-nghe-578220.html",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Claude mở ngày 28/10/2026: \"Báo cáo cho thấy nhiều ứng viên hiện nay, đặc biệt là ngành IT, vẫn còn thiếu các kỹ năng quan trọng như giao tiếp/truyền đạt (47,3%), tư duy phản biện (39,7%) và tư duy sản phẩm (33,6%).\" Bài không nói rõ con số % đo cái gì, nên video không đưa % lên màn hình, chỉ nói \"nhiều ứng viên IT còn thiếu\"."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-032",
+      "claim": "Theo một bài trên blog tuyển dụng TopDev, Junior đã tự làm được các việc đơn giản nhưng vẫn cần Senior hoặc quản lý hướng dẫn khi gặp tình huống phức tạp, và thường hỗ trợ Senior trong các dự án lớn hơn.",
+      "sourceUrl": "https://topdev.vn/blog/fresher-junior-senior-la-gi/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Bài 'Các cấp bậc: Fresher, Junior, Senior là gì?' (tác giả 'TopDev', mô tả 'Ban Biên Tập Blog TopDev'; chuyên mục HR; metadata trang: datePublished 2022-09-28, dateModified 2024-09-11). Trích nguyên văn: 'Junior là level thường có ít hơn 2 năm kinh nghiệm làm việc, đã có một số kiến thức cơ bản về công việc. Junior lúc này đã có khả năng thực hiện các nhiệm vụ đơn giản một cách độc lập nhưng vẫn cần sự hướng dẫn từ các Senior hoặc quản lý khi gặp các tình huống phức tạp.' Mục 'Mức độ thực hiện nhiệm vụ': 'Nhân viên Junior có thể tự hoàn thành các công việc cơ bản nhưng vẫn cần sự hỗ trợ từ các cấp trên đối với các vấn đề phức tạp. Họ có thể làm việc độc lập trong các nhiệm vụ được giao nhưng thường không chịu trách nhiệm cho các phần quan trọng trong dự án'; 'Tự mình giải quyết các vấn đề đơn giản.'; 'Hỗ trợ Senior trong việc thực hiện các dự án lớn hoặc phức tạp hơn.' Ví dụ lập trình trong bài: 'Ví dụ trong lập trình, mối quan tâm của các bạn Junior Developer xoay quanh việc làm sao để code chạy được.' Lưu ý: bài viết chung cho nhiều nghề ('đây là những từ chỉ mức độ kinh nghiệm của người lao động trong nhiều ngành nghề. Những tên gọi này thay đổi tùy theo công ty và tùy theo công việc'). Đây là bài blog của một trang tuyển dụng, không phải khảo sát; không dùng mốc '2 năm' của bài này vì khác với báo cáo TopDev 2024-2025 (fact-005)."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-033",
+      "claim": "Theo cùng bài TopDev, Middle làm việc độc lập với nhiều nhiệm vụ hơn, xử lý việc từ đơn giản đến phức tạp mà không cần giám sát nhiều, tự quyết các vấn đề ở mức trung bình và có thể hướng dẫn Junior, nhưng vẫn cần leader cố vấn.",
+      "sourceUrl": "https://topdev.vn/blog/fresher-junior-senior-la-gi/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Mục 'Middle là gì?': 'Middle là cấp độ trung bình, nằm giữa Junior và Senior. Nhân viên Middle có kinh nghiệm làm việc từ 2-4 năm, đã tích lũy được kỹ năng chuyên môn đáng kể và có khả năng làm việc độc lập với nhiều nhiệm vụ hơn. Họ có thể xử lý các dự án từ đơn giản đến phức tạp mà không cần nhiều sự giám sát.' 'Tất nhiên, các task được giao cho Middle không đòi hỏi quá nhiều kiến thức kỹ thuật chuyên sâu, mặc dù đã làm việc độc lập tuy nhiên cũng cần cố vấn của leader.' Yêu cầu: 'Khả năng tự quản lý thời gian và tiến độ công việc.'; 'Có thể hướng dẫn Junior hoặc hỗ trợ họ khi cần.' Mức độ nhiệm vụ: 'Có thể tự đưa ra quyết định cho các vấn đề ở mức độ trung bình.'; 'Hỗ trợ và hướng dẫn Junior, đồng thời có thể tư vấn cho Senior trong một số trường hợp.' Lưu ý: bài ghi Middle '2-4 năm', báo cáo TopDev 2024-2025 ghi 'Middle 3-4 years' (fact-005); không đưa số năm của bài blog lên màn hình."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-034",
+      "claim": "Theo cùng bài TopDev, Senior đưa ra giải pháp công nghệ cho những bài toán khó, xây dựng kiến trúc code, review code của cấp dưới, đào tạo và giao việc cho các thành viên ít kinh nghiệm hơn; Senior thường chịu trách nhiệm các quyết định quan trọng trong dự án và có thể lãnh đạo nhóm.",
+      "sourceUrl": "https://topdev.vn/blog/fresher-junior-senior-la-gi/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Mục 'Senior là ai?': 'Senior không chỉ có khả năng hoàn thành công việc độc lập mà còn đảm nhận vai trò hướng dẫn, đào tạo, và quản lý các dự án phức tạp. Họ thường chịu trách nhiệm về các quyết định quan trọng trong dự án và có thể lãnh đạo nhóm.' Công việc: 'Xây dựng kiến trúc code, trực tiếp code, review code của cấp dưới và hạn chế lỗi code.' Mức độ nhiệm vụ: 'Đưa ra giải pháp công nghệ cho những bài toán khó.'; 'Traning và giao nhiệm vụ cho các thành viên trong nhóm (Fresher, Junior, Middle).' (nguyên văn, lỗi chính tả 'Traning' của bài); 'Tạo tài liệu kỹ thuật cho các chương trình phần mềm mới.' Bài cũng ghi 'Quản lý con người, thời gian, đảm bảo dự án hoàn thành đúng tiến độ.' cho Senior, tức là gộp việc quản lý vào Senior; GitLab tách việc quản lý con người sang hướng Engineering Manager (fact-040, fact-041), nên không nói 'Senior quản lý con người'. Số năm trong bài không thống nhất: '(thường từ 3-5 năm trở lên)', 'nhìn chung có kinh nghiệm làm việc từ 5 đến 8 năm', 'với kinh nghiệm làm việc từ 5 năm trở lên'."
+    },
+    {
+      "accessedAt": "2026-10-29",
+      "id": "fact-035",
+      "claim": "Theo blog ITviec, ở mức Fresher/Junior người mới giống 'thợ học việc', còn thiếu nhiều thứ để làm việc độc lập; ở mức Developer (bài ghi 1–3 năm kinh nghiệm) không còn cần 'cầm tay chỉ việc', đã có kỹ năng cơ bản để làm việc độc lập và làm việc nhóm như họp, review code.",
+      "sourceUrl": "https://itviec.com/blog/con-duong-su-nghiep/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Bài '21+ con đường sự nghiệp (career path) cho Developer' (ITviec Blog; tác giả Thang Tran; metadata: datePublished 2017-12-07, dateModified 2024-10-17). 'Level 1: Fresher/Junior Developer' – '0-1 năm kinh nghiệm (thường là sinh viên đang đi thực tập/vừa mới ra trường).'; 'Ở giai đoạn này, bạn chỉ đang là “thợ học việc”. Bạn thiếu hầu như mọi thứ để có thể làm việc độc lập, từ kinh nghiệm lập trình, khả năng xử lý vấn đề, đến quy trình làm việc, kĩ năng làm việc nhóm.v.v…'; lời khuyên: 'Chọn môi trường và leader tốt để đi theo học hỏi.' 'Level 2: Developer' – '1-3 năm kinh nghiệm.'; 'Đã code được một số module phức tạp hơn.'; 'Ở giai đoạn này, bạn không còn là “thợ học việc” cần cầm tay chỉ việc nữa. Bạn đã có những kĩ năng cơ bản để làm việc độc lập và làm việc nhóm (meeting, review code.v.v…).' Lưu ý: bài ITviec không có cấp 'Middle'; mức 'Developer' tương ứng gần với Junior/Middle của TopDev nhưng đây là nhận định biên tập. Mốc năm khác TopDev."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-036",
+      "claim": "Theo blog ITviec, lập trình viên đến một lúc sẽ gặp 'ngã rẽ nghề nghiệp': hai hướng đi chuyên sâu phổ biến là quản lý (Team Leader, Project Manager, Manager/Director) và kỹ thuật (Senior Developer, Technical Lead, Software Architect); bài viết nói không có con đường nào 'đóng', chọn chưa hợp vẫn có thể chuyển hướng.",
+      "sourceUrl": "https://itviec.com/blog/con-duong-su-nghiep/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Tiêu đề mục: 'Ngã rẽ nghề nghiệp: chọn theo hướng Management (quản lý) hay Technical (kĩ thuật)?' Trích: '2 hướng đi chuyên sâu phổ biến cho developer là quản lý (management) và kĩ thuật (technical).'; 'Không có con đường sự nghiệp “đóng”. Nếu chọn lối rẽ không phù hợp, bạn luôn có thể dừng lại để chuyển sang một hướng mới.'; câu hỏi tự xét: 'Bạn thích làm việc với con người hay máy móc hơn?' Nhánh 'Hướng Management': 'Level 3: Team Leader', 'Level 4: Project Manager', 'Level 5: Manager/Director'. Nhánh 'Hướng Technical': 'Level 3: Senior Developer', 'Level 4: Technical Lead', 'Level 5: Software Architect'. 'Level 6: CTO' – 'vị trí quản lý cấp cao này có thể coi là sự dung hòa của cả hai hướng đi nói trên: quản lý – kĩ thuật.' Lưu ý: trong bài ITviec, ngã rẽ đến sau mức Developer và Senior nằm trên nhánh kỹ thuật; ở GitLab ngã rẽ đến sau Senior (fact-041). Không có mốc thời gian chính xác cho ngã rẽ."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-037",
+      "claim": "Theo blog ITviec, Team Leader dẫn dắt một nhóm nhỏ (3–6 người), ngoài việc kỹ thuật còn quản lý và đào tạo các thành viên; Technical Lead chịu trách nhiệm về mặt kỹ thuật cho cả nhóm, quyết định dùng công nghệ nào và thiết kế hệ thống ra sao, nhưng không quản lý nhân sự; Software Architect đưa ra giải pháp, thiết kế các hệ thống phức tạp để các lập trình viên hiện thực hóa.",
+      "sourceUrl": "https://itviec.com/blog/con-duong-su-nghiep/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Team Leader: 'Team Leader có thể coi là là một vị trí trung gian giúp bạn “tập dượt” trước khi theo con đường quản lý chuyên nghiệp. Đôi khi, vị trí này cũng nhập nhằng với Technical Lead.'; 'Bạn sẽ dẫn dắt một team nhỏ (3-6 thành viên). Ngoài công việc kĩ thuật, bạn sẽ cần quản lý và đào tạo các thành viên khác trong team.' Technical Lead: 'Là người quyết định chọn sử dụng công nghệ nào, thiết kế hệ thống ra sao.v.v…'; 'Chịu trách nhiệm về khía cạnh kĩ thuật cho cả team.'; 'Dù không đảm nhiệm việc quản lý con người (ví dụ: tuyển dụng, sa thải nhân viên), song Technical Lead vẫn cần có kĩ năng mềm tốt, đặc biệt là khả năng hướng dẫn, giải thích, thuyết trình.v.v… để dẫn dắt các thành viên khác.' Software Architect: 'Nhiệm vụ chính: đưa ra giải pháp, thiết kế các hệ thống phức tạp (nghiêng về lập trình patterns và anti-patterns) mà từ đó, nhóm lập trình junior, senior developer sẽ hiện thực hóa.'; 'Đây có thể coi là nấc thang cao nhất của con đường sự nghiệp phát triển theo hướng kĩ thuật dành cho developer.' Bài ghi Architect 'Ít nhất 10–20 năm kinh nghiệm.' – không nên đưa con số này lên video vì chỉ là một bài blog và khoảng rất rộng. Quy mô '3-6 thành viên' là ví dụ của bài, không phải quy định."
+    },
+    {
+      "accessedAt": "2026-10-29",
+      "id": "fact-038",
+      "claim": "Theo blog ITviec, có những người chọn làm Senior Developer suốt sự nghiệp lập trình, và số năm kinh nghiệm không quyết định một người có phải là Senior hay không.",
+      "sourceUrl": "https://itviec.com/blog/con-duong-su-nghiep/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "'Level 3: Senior Developer' (nhánh 'Hướng Technical'): '3 – 5+ năm kinh nghiệm (có thể hơn hoặc kém, vì số năm kinh nghiệm không đóng vai trò quyết định bạn có phải là senior developer hay không).'; 'Có khả năng xây dựng những ứng dụng phức tạp ở quy mô lớn.'; 'Senior developer có thể coi là hình ảnh điển hình của lập trình viên nói chung. Trên thực tế, có những người lựa chọn làm một senior developer trong suốt con đường sự nghiệp lập trình của mình.' Khớp ý với GitLab coi Senior là 'destination role' (lv-015 (ghi chép nghiên cứu gốc))."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-039",
+      "claim": "Theo khung năng lực của GitLab, kỹ sư Senior nhận được những việc lớn ngay cả khi yêu cầu còn mơ hồ, giải quyết các thử thách phức tạp, kèm cặp người khác (coach, mentor) và tìm cách cải tiến quy trình của nhóm.",
+      "sourceUrl": "https://handbook.gitlab.com/handbook/engineering/careers/matrix/senior/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Trang 'Engineering Function Competencies: Senior' ('Last modified March 12, 2026'). 'All competencies exhibited by an Intermediate'. Leadership: 'Able to deliver work, even when given unclear requirements, within the context of their team.'; 'Demonstrates knowledge about how their group and stage fit into the larger business.'; 'Looks for opportunities for process improvements within their team and works with others to implement process changes.' Technical: 'Able to take on large issues with vague requirements.'; 'Able to resolve complex challenges.'; 'Acts as a Coach and Mentor to others.' Cùng lưu ý như lv-008 (ghi chép nghiên cứu gốc). Fact-checker 28/10/2026 không tải được nội dung trang này; mã nguồn trang ghi \"Please refer to Engineering Job Levels… for current competencies\", nên nội dung có thể đã cũ. Cảnh bac-senior vẫn có fact-034 làm nguồn chính."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-040",
+      "claim": "Theo mô tả công việc Engineering Manager của GitLab, người quản lý kỹ thuật quản lý một nhóm kỹ sư: giúp kỹ sư phát triển kỹ năng, gặp riêng (1:1) đều đặn từng thành viên, góp ý thường xuyên, tuyển người và chịu trách nhiệm hoàn thành các cam kết sản phẩm; họ vẫn hiểu kỹ thuật nhưng phần lớn thời gian dành cho nhóm.",
+      "sourceUrl": "https://handbook.gitlab.com/job-description-library/engineering/development/management/engineering-manager/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "'Last modified March 12, 2026'. 'The Engineering Manager specializes in Engineering Management as a manager of people.'; 'Engineering Managers at GitLab see their team as their product.'; 'While they are technically credible and know the details of what engineers work on, their time is spent safeguarding their team’s health, hiring a world-class team, and putting them in the best position to succeed.'; 'They own the delivery of product commitments and are always looking to improve productivity.' Responsibilities: 'Manage a team of engineers.'; 'Help your engineers grow their skills and experience'; 'Hold regular 1:1s with all members of their team'; 'Give regular and clear feedback around the individual’s performance'; 'Foster technical decision making on the team, but make final decisions when necessary'; 'Actively seek and hire globally-distributed talent'. Mục 'Levels' của trang liệt kê 'Senior Frontend, Backend, or Fullstack Engineer' rồi 'Engineering Manager'. Một công ty; ở Việt Nam tên gọi thường gặp là Team Leader/Project Manager (fact-036, fact-037), và bảng lương ITviec 2025-2026 không có dòng Engineering Manager."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-041",
+      "claim": "Theo trang phát triển nghề nghiệp kỹ thuật của GitLab, khi đã lên Senior và muốn tiến xa hơn, kỹ sư phải chọn giữa tiếp tục làm thuần kỹ thuật (lên Staff) hoặc quản lý các nhóm kỹ thuật (Engineering Manager); ở GitLab hai vai trò này ngang nhau về lương cơ bản và uy tín, và người thử làm quản lý thấy không hợp có thể quay lại hướng chuyên môn.",
+      "sourceUrl": "https://handbook.gitlab.com/handbook/engineering/careers/",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Trang 'Engineering Career Development' ('Last modified October 16, 2026'). Mục 'Individual Contribution vs. Management': 'Most important is the fork between purely technical work and managing teams. It’s important that Engineering Managers self-select into that track and don’t feel pressured.'; 'Once someone reaches a Senior-level role, and wants to progress, they will need to decide whether they want to remain purely technical or pursue managing technical teams. Their manager can provide opportunities to try tasks from both tracks if they wish. Staff-level roles and Engineering Manager roles are equivalent in terms of base compensation and prestige.' Mục 'Opportunity': 'On the engineering track, there must be a position of need to be promoted from a Senior Engineer to either a Staff Engineer or an Engineering Manager, depending on your chosen path.' Mục 'Trying the Management Track': '...with the understanding that, if the role is not for them, they can return to the IC track.' Độ tin cậy cao về việc GitLab viết như vậy, nhưng đây là chính sách của MỘT công ty: không được nói 'Staff và quản lý lương bằng nhau' như một sự thật chung, nhất là ở Việt Nam."
+    },
+    {
+      "accessedAt": "2026-10-28",
+      "id": "fact-042",
+      "claim": "Tài liệu chính thức của GitHub về gợi ý code của Copilot nói code do Copilot tạo có thể trông hợp lệ nhưng thực ra không đúng, và người dùng phải tự xem lại, kiểm tra gợi ý trước khi nhận.",
+      "sourceUrl": "https://docs.github.com/en/copilot/responsible-use/copilot-code-completion",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Fact-checker mở ngày 28/10/2026: \"Copilot may generate code that appears to be valid but may not actually be semantically or syntactically correct\"; \"Users are responsible for reviewing and validating suggestions before accepting them\". Dùng cho câu \"gợi ý không phải lúc nào cũng đúng\" ở cảnh viet-code; trợ lý AI trong truyện là chung chung, không nêu tên sản phẩm."
+    },
+    {
+      "accessedAt": "2026-10-29",
+      "id": "fact-044",
+      "claim": "Theo blog tuyển dụng TopDev, Fresher là người đã có kiến thức chuyên môn nhưng chưa có kinh nghiệm thực chiến, hoặc đã tham gia dự án thật dưới sự giám sát và giúp đỡ của người có kinh nghiệm; Junior và Fresher tập trung học hỏi và hoàn thành nhiệm vụ được giao; tên gọi các cấp bậc thay đổi tùy công ty và công việc.",
+      "sourceUrl": "https://topdev.vn/blog/fresher-junior-senior-la-gi/",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Bài 'Các cấp bậc: Fresher, Junior, Senior là gì?' (Ban Biên Tập Blog TopDev, cập nhật 11/9/2024; nghiên cứu viên tải ngày 28/10/2026, fact-checker đọc bản đã tải). Trích: \"Fresher chỉ những bạn đã có kiến thức chuyên môn nhưng chưa có kinh nghiệm thực chiến. Hoặc các bạn đã tham gia vào dự án thực tế, tuy nhiên đều được giám sát và giúp đỡ bởi những người có kinh nghiệm.\"; \"Junior và Fresher tập trung vào học hỏi và hoàn thành các nhiệm vụ được giao\"; \"Những tên gọi này thay đổi tùy theo công ty và tùy theo công việc.\" Không dùng mốc năm của bài (khác với báo cáo TopDev ở fact-005)."
+    },
+    {
+      "id": "fact-045",
+      "claim": "Theo IBM ('What is SDLC?'), vòng đời phát triển phần mềm có bảy giai đoạn chính: lập kế hoạch (Planning), phân tích (Analysis), thiết kế (Design), viết code (Coding), kiểm thử (Testing), triển khai (Deployment) và bảo trì (Maintenance); có nhiều mô hình SDLC, mỗi mô hình triển khai các giai đoạn theo cách riêng.",
+      "sourceUrl": "https://www.ibm.com/think/topics/sdlc",
+      "confidence": "high",
+      "notes": "Trang IBM Think (tác giả Jackson, Holdsworth, Kosinski; không ghi ngày): 'the software development lifecycle has seven key phases' và 'There are various SDLC models, and each approaches the phases of the SDLC in its own way.' Video dùng đúng bảy bước này, gọi 'Coding' là 'Lập trình', 'Deployment' là 'Triển khai'.",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-046",
+      "claim": "Bài giảng 'Nhập môn Công nghệ Phần mềm – Chương 2: Vòng đời phần mềm' của Viện Công nghệ Thông tin và Truyền thông, Đại học Bách khoa Hà Nội nêu các pha chính (phân tích, thiết kế, chế tạo, kiểm thử, bảo trì) và ghi rằng cách biểu diễn các pha có thể khác nhau theo từng mô hình.",
+      "sourceUrl": "https://users.soict.hust.edu.vn/trungtt/uploads/slides/CNPM02%20-%20Vong%20doi%20PM.pdf",
+      "confidence": "high",
+      "notes": "Slide 9: 'các pha chính: phân tích, thiết kế, chế tạo, kiểm thử, bảo trì. Biểu diễn các pha có thể khác nhau theo từng mô hình'. Dùng để nói trên màn hình rằng mỗi mô hình gọi tên, chia bước khác nhau; danh sách bảy bước theo IBM (fact-045). Tệp PDF tạo ngày 15/05/2021.",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-047",
+      "claim": "Báo cáo thị trường tuyển dụng 2025–2026 của TopCV: 93,49% người lao động ngành IT – Phần mềm đang ứng dụng AI trong công việc hiện tại (ở các mức độ khác nhau).",
+      "sourceUrl": "https://insights.topcv.vn/recruitment-report-2025-2026-vie",
+      "confidence": "high",
+      "notes": "Trang insights của chính TopCV: '93,49% người lao động IT - Phần mềm đang ứng dụng AI trong công việc hiện tại (ở các mức độ khác nhau)'. Mẫu khảo sát (quý 3/2025, hơn 3.000 phản hồi) không ghi trên trang này, lấy từ các bài báo tóm tắt báo cáo 'Xu hướng tuyển dụng 2026'. Thay số 68,5% của ITviec 2024–2025 (câu hỏi khác).",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-048",
+      "claim": "Báo cáo 'Vietnam AI Adoption Status & IT Hiring Insight 2025' của ITviec (khảo sát tháng 6–7/2025, 694 chuyên gia IT và 152 doanh nghiệp): theo góc nhìn của chuyên gia IT có dùng AI hằng ngày, việc viết code lặp lại theo mẫu (routine boilerplate coding) ít được cần hơn sau khi công ty dùng AI (57,3%); 55,6% chuyên gia IT được hỏi thấy nhu cầu nâng cấp kỹ năng AI liên tục tăng.",
+      "sourceUrl": "https://drive.google.com/file/d/1JmlOVr4UzA6cKWKlJ1QFC7jxjlUwIdEV/view",
+      "confidence": "medium",
+      "notes": "PDF bản tiếng Anh (thư mục Drive công khai của ITviec: https://drive.google.com/drive/folders/1I-sCbllhyBIKjpii_eiytlaQNpL3ukOX; bài tóm tắt: https://itviec.com/blog/tom-tat-chinh-bao-cao-ung-dung-ai-va-tuyen-dung-it-tai-vietnam/, không có số %). Trang 19: 'Skills / Expertise With DECREASED Demand After Company's AI Adoption (from IT Professionals' perspective)', 'Base: IT professionals who use AI in their daily work', 'Routine boilerplate coding 57.3%'; biểu đồ INCREASED: 'Continuous AI upskilling 55.6%', thấp hơn 'AI/ML development 57.3%'. Trang 03 lại gọi 55,6% là nhu cầu của doanh nghiệp, mâu thuẫn với biểu đồ; video theo biểu đồ (chuyên gia IT). Cảnh báo: hai cột 'giảm' (57,3%, 50,7%) trùng đúng giá trị hai cột 'tăng', có thể là lỗi của báo cáo, nên video không đọc số 57,3%, chỉ nói 'nhiều người làm IT'. Mẫu: 'Base: Total companies (152)', 'Base: Total IT Professional (694)'; blog: 846 phản hồi trực tuyến tháng 6–7/2025.",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-049",
+      "claim": "Theo dữ liệu tuyển dụng nội bộ của Saramin Vietnam (tiền thân là TopDev), 6 tháng đầu năm 2026 tổng số việc làm ngành IT chỉ tăng 2,58% trong khi số đơn ứng tuyển tăng 21,3%; số tin tuyển dụng IT yêu cầu kỹ năng AI tăng 94,4% so với cùng kỳ năm trước.",
+      "sourceUrl": "https://topdev.vn/blog/nhan-luc-it/",
+      "confidence": "medium",
+      "notes": "Bài blog của Saramin Vietnam (TopDev): 'Tổng số việc làm ngành IT chỉ tăng 2,58%, trong khi số lượng đơn ứng tuyển lại tăng 21,3%'; tin yêu cầu kỹ năng AI 'tăng 94,4% so với cùng kỳ năm trước'. Dựa trên dữ liệu nền tảng Saramin.vn, không chia theo cấp bậc. Video ghi rõ nguồn và kỳ dữ liệu. Tiêu đề bài: 'AI tái định hình cuộc cạnh tranh nhân lực IT nửa đầu 2026'; trong bài: 'trong 6 tháng đầu năm nay'. Trang không ghi ngày đăng (ảnh nằm trong /uploads/2026/07/), tác giả 'Ban biên tập Saramin Vietnam'. Câu 2,58% không ghi so với kỳ nào. Đây là số đếm trên một trang việc làm, nên lời đọc nói 'trên một trang việc làm'.",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-050",
+      "claim": "Adecco Vietnam Salary Guide 2026 (ấn bản 13, phát hành 03/2026): nhu cầu tuyển AI/ML, Prompt Engineer, Data Scientist và an ninh mạng tăng, lương ở các mảng này tăng tới 30% ở một số trường hợp; kỹ năng mềm như tiếng Anh, giao tiếp và giải quyết vấn đề là tiêu chí tuyển dụng quan trọng bên cạnh chuyên môn; nhà tuyển dụng ngày càng coi trọng năng lực giải quyết vấn đề đã được chứng minh và portfolio mạnh.",
+      "sourceUrl": "https://www.adecco.com/-/jssmedia/project/adecco/adeccovn/pdf/adecco-vietnam-salary-guide-2026.pdf",
+      "confidence": "high",
+      "notes": "Trang 47: '…with salaries in these segments rising by up to 30% in some cases'; 'Soft skills, including English proficiency, communication, and problem-solving, emerged as critical hiring criteria alongside technical expertise.' Trang 50: 'employers increasingly value demonstrated problem-solving abilities and strong portfolios' và 'communication, collaboration, and English proficiency'. Dữ liệu từ khách hàng và ứng viên của Adecco. Câu 'tăng tới 30%' là phần tổng quan thị trường, viết ở thì quá khứ về năm 2025 (khảo sát cuối 2025), không phải số thống kê; tên bốn nhóm: AI/ML Engineers, Prompt Engineers, Data Scientists, Cybersecurity Specialists. Trang 47 còn có: 'reinforcing the need for continuous learning and adaptability among professionals' (dùng cho câu 'công nghệ đổi nhanh, phải học thêm').",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-051",
+      "claim": "Báo cáo Lương và Thị trường Lao động 2026 (Talent Guide 2026) của Navigos Group, nhóm Phát triển phần mềm, lương trung bình gross (trước thuế, chưa gồm thưởng), mức thấp – mức cao: mới ra trường 13–32 triệu đồng/tháng; nhân sự có kinh nghiệm dưới 5 năm 23–82 triệu đồng/tháng; khoảng giữa mức thấp nhất và cao nhất phản ánh khác biệt về kinh nghiệm, kỹ năng và trách nhiệm công việc.",
+      "sourceUrl": "https://www.navigossearch.com/en/articles/talent-guide-2026-vietnam-labor-market-report-2026-is-officially-launched",
+      "confidence": "high",
+      "notes": "PDF tiếng Anh và tiếng Việt trong thư mục Google Drive công khai của Navigos (https://drive.google.com/drive/folders/10mxsd8gGNk5XGLlKcHr_DY3R_6iMcnWn). Bản EN trang 88 'Software Development, Low average – High average (VND)': Entry level 13.000.000–32.000.000; Experienced <5YOE 23.000.000–82.000.000. Trang 86: 'Salaries are average, gross (before-tax) figures', 'exclude bonuses', 'Minimum and maximum salary levels that reflect variations in experience, skills, and job responsibilities across different seniority levels'. Mẫu: hơn 250 doanh nghiệp và hơn 1.600 ứng viên; một phần dữ liệu từ doanh nghiệp là khách hàng của Navigos, nên nghiêng về công ty lớn và có vốn nước ngoài. Khác cách tính với trung vị ITviec (fact-001). Trang 8 (EN): 'These salary figures may differ based on factors such as geographic location, company size, and the company's nationality.' Ghi chú bản tiếng Việt: 'Mức lương tối thiểu và tối đa trong bảng phản ánh sự đa dạng về kinh nghiệm, kỹ năng và trách nhiệm công việc trong từng cấp bậc' và 'Chênh lệch lớn giữa mức lương tối thiểu và tối đa cũng thể hiện sự linh hoạt trong cơ chế đàm phán'.",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-052",
+      "claim": "Theo báo cáo 2025–2026 của TopCV (VnExpress tóm tắt ngày 04/01/2026), phần lớn nhân sự IT được đào tạo bài bản tại đại học (77,4%) và cao đẳng (13,4%); 11,3% chuyển từ các ngành khác sang.",
+      "sourceUrl": "https://vnexpress.net/luong-nhan-su-nganh-it-tiep-tuc-tang-5001560.html",
+      "confidence": "medium",
+      "notes": "Chỉ đọc được qua bài báo; trang báo cáo của TopCV cần đăng ký. Các nhóm có thể chồng nhau (tổng vượt 100%), nên video dùng thanh ngang, không dùng biểu đồ tròn. Thay số 52%/22% của TopDev 2024–2025 (mẫu khác). Tổng các nhóm là 102,1%, nên trên màn hình ghi '(tổng hơn 100%)'.",
+      "accessedAt": "2026-10-29",
+      "status": "verified"
+    },
+    {
+      "id": "fact-053",
+      "claim": "Khảo sát lập trình viên Stack Overflow 2026 (thu từ 23/6 đến 5/8/2026; 30.903 câu trả lời từ 169 nước): với câu hỏi về một tuần làm việc bình thường, trong 24.714 người trả lời có 89,9% viết, sửa hoặc tạo code; 83,2% gỡ lỗi hoặc xử lý sự cố; 66,7% xem lại code; 59,7% trả lời câu hỏi của đồng nghiệp, khách hàng, người dùng hoặc các bên liên quan. Làm tròn trên màn hình: cứ 10 người thì 9, 8, 7, 6 người.",
+      "sourceUrl": "https://survey.stackoverflow.co/2026/work/data/role-functions",
+      "accessedAt": "2026-11-02",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Câu hỏi: \"In a typical week, which of the following activities are part of your work? Select all that apply.\" (All Respondents, n = 24,714). Kết quả: \"Writing, editing, or generating code\" 89.9% (22,221); \"Debugging or troubleshooting\" 83.2% (20,573); \"Reviewing code, pull requests, or technical changes\" 66.7% (16,494); \"Answering questions from teammates, customers, users, or stakeholders\" 59.7% (14,754); \"Planning, scoping, or estimating work\" 57.5%; \"Coordinating work across teams or functions\" 32.3%. Phương pháp (https://survey.stackoverflow.co/2026/methodology): \"from June 23, 2026 through August 5, 2026\"; \"30,903 responses from 169 countries are used in these survey results\". Blog công bố 6/10/2026 (https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/): \"more than 30,000 people took the survey\". Lưu ý: đây là tỉ lệ số người có làm việc đó trong một tuần bình thường, không phải tỉ lệ thời gian; cộng lại hơn 100%. Người trả lời tự chọn tham gia qua trang Stack Overflow; nghiêng về Mỹ 22,3%, Đức 9,3%, Anh 6,4%, Ấn Độ 6,1% (n = 21.370 cho câu hỏi quốc gia); Việt Nam không nằm trong 10 nước đông nhất. Không có lựa chọn \"họp\" hay \"email\". Có 75,5% tự nhận viết code là phần chính của công việc. Fact-checker 02/11/2026 mở trang role-functions, work/data, methodology, country và code-main: khẳng định đúng như ghi; dặn nói \"người làm phần mềm\" hoặc \"người được khảo sát\", \"một tuần bình thường\", và ghi rõ là số người, không phải số giờ. Vì sao chọn nguồn này (02/11/2026): chủ kênh muốn số liệu Việt Nam hoặc thế giới thay cho fact-019 (Microsoft, Mỹ, 2019). Không tìm thấy khảo sát nào của Việt Nam (TopDev, ITviec, VietnamWorks, Navigos) đo thời gian viết code. Hai nguồn có con số thời gian đã xem nhưng không dùng: Chainguard \"2026 Engineering Reality Report\" (600 kỹ sư ở Mỹ, Anh, Đức, Pháp, 8/2025: khoảng 16% thời gian trong tuần cho viết code và làm tính năng mới; https://www.chainguard.dev/2026-engineering-reality-report) và IDC \"How Do Software Developers Spend Their Time?\" (2/2025, 16% cho phát triển ứng dụng năm 2024; chỉ đọc được qua InfoWorld, không rõ phạm vi khảo sát). Chủ kênh chọn số liệu nhiều nước nhất, chấp nhận không còn con số thời gian. Nguồn cũ đã bỏ (fact-019): Meyer và cộng sự, \"Today was a Good Day: The Daily Life of Software Developers\", IEEE TSE 2019, khảo sát ở Microsoft (Mỹ), https://www.microsoft.com/en-us/research/wp-content/uploads/2019/04/devtime-preprint-TSE19.pdf."
+    },
+    {
+      "id": "fact-054",
+      "claim": "Theo Microsoft (Azure Architecture Center) và AWS, kiến trúc microservices xây dựng một ứng dụng từ nhiều dịch vụ nhỏ, độc lập; mỗi dịch vụ lo một chức năng nghiệp vụ, có thể triển khai riêng, và các dịch vụ giao tiếp với nhau qua API được định nghĩa rõ.",
+      "sourceUrl": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices",
+      "accessedAt": "2026-11-02",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Fact-checker mở ngày 02/11/2026. Microsoft Learn 'Microservices Architecture Style' (ms.date 30/6/2025, cập nhật 6/8/2026): 'A microservices architecture consists of a collection of small, autonomous services. Each service is self-contained and should implement a single business capability within a bounded context.'; 'Because services can be deployed independently, teams can update existing services without rebuilding or redeploying the entire application.'; 'They communicate through well-defined APIs, which keeps internal implementations hidden from other services.' Trang cũng viết 'It goes beyond decomposing an application into smaller services.', nên nhãn trên màn hình có ý 'chạy riêng', không chỉ 'chia nhỏ'. Nguồn phụ: AWS https://aws.amazon.com/microservices/ ('These services communicate via a well-defined interface using lightweight APIs.'; 'each service performs a single function.'); Lewis & Fowler 25/3/2014 https://martinfowler.com/articles/microservices.html ('each running in its own process and communicating with lightweight mechanisms'). Trong sơ đồ của Microsoft, cổng API là thành phần đi kèm, còn giao diện là phía người dùng; video gọi cả sáu ô là 'ứng dụng nhỏ' là cách nói giản lược. Microsoft ghi khó khăn 'It's also challenging to test service dependencies', khớp với cảnh tự kiểm thử, và 'Centralized logging brings logs together to support easier diagnostics.', khớp với cảnh xem nhật ký; video không nói công ty nào cũng dùng microservices hay lúc nào cũng phải bật hết các dịch vụ trên máy (lời đọc: 'để thử cả luồng, mình bật cả sáu cái')."
+    },
+    {
+      "id": "fact-055",
+      "claim": "Trình gỡ lỗi (debugger), ví dụ trong VS Code hay Chrome DevTools, cho phép đặt điểm dừng (breakpoint) ở một dòng code để chương trình tạm dừng, xem giá trị hiện tại của các biến lúc đó, rồi chạy tiếp tới điểm dừng sau hoặc chạy từng dòng; VS Code còn cho gỡ lỗi nhiều tiến trình cùng lúc (ví dụ client và server).",
+      "sourceUrl": "https://code.visualstudio.com/docs/debugtest/debugging",
+      "accessedAt": "2026-11-02",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Fact-checker mở ngày 02/11/2026. VS Code 'Debug code with Visual Studio Code' (trang ghi 28/10/2026): 'A breakpoint pauses your application at a specific point so that you can inspect its state.'; 'inspect values in the VARIABLES section'; 'You can also hover over an expression in the editor to inspect its current value.'; Continue: 'Resume execution until the next breakpoint, or pause a running program.'; Step Over: 'Run the current line without stepping into function calls on that line.'; 'For applications with multiple processes, such as a client and a server, start one debug session and then start another.' Trang cấu hình: 'A compound starts two or more launch configurations together.' (https://code.visualstudio.com/docs/debugtest/debugging-configuration). Chrome DevTools (https://developer.chrome.com/docs/devtools/javascript): 'A breakpoint lets you pause your code in the middle of its execution, and examine all values at that moment in time.' Các loại điểm dừng khác nhau tùy trình gỡ lỗi. Trên màn hình không có tên hay logo sản phẩm thật. 'Bước' trong video là thứ tự ứng dụng trong luồng, không phải chạy từng dòng của trình gỡ lỗi; nhãn bước của vòng đời ẩn đi trong các cảnh này để không lẫn."
+    },
+    {
+      "id": "fact-056",
+      "claim": "Tuỳ công ty, lập trình viên làm tại văn phòng, làm từ xa (ở nhà) hoặc xen kẽ cả hai. Ở Việt Nam, ITviec (5/2025) ghi nhận các hình thức hybrid và remote bên cạnh làm toàn thời gian tại văn phòng, và số công ty yêu cầu làm toàn thời gian tại văn phòng cao hơn những năm trước.",
+      "sourceUrl": "https://itviec.com/blog/khao-sat-luong-it-2025/",
+      "accessedAt": "2026-11-03",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "ITviec, bài công bố khảo sát lương IT 2025 (Thang Tran, datePublished 2025-05-27): \"Song song đó, các mô hình làm việc linh hoạt như freelance, hybrid, và remote cũng có sự chuyển biến đáng chú ý, khi số ngày làm việc tại nhà trung bình có dấu hiệu giảm xuống và số công ty yêu cầu nhân viên làm việc toàn thời gian tại văn phòng cao hơn những năm trước.\" Đây là bài giới thiệu khảo sát, không có tỉ lệ; báo cáo đầy đủ 2024–2025 và 2025–2026 cần điền biểu mẫu nên không dùng. Nguồn thứ hai, nhiều nước: khảo sát Stack Overflow 2026, https://survey.stackoverflow.co/2026/work/data/work-setting, câu \"Which best describes your current work situation?\" (All Respondents, n = 24,602): Remote 34.8%; Hybrid (leans in-person) 19.9%; In-person 17.6%; Hybrid (leans flexibility) 15.5%; Your choice 12.2%. Trang ghi \"Geography strongly shapes work arrangements\" (Mỹ 48% remote, Pháp 21%, Ấn Độ 28% làm tại văn phòng). Việt Nam không nằm trong 10 nước đông nhất, mẫu tự chọn, nghiêng về Mỹ và châu Âu, nên không đưa con số phần trăm lên màn hình. Nguồn phụ cho \"tuỳ công ty\" ở Việt Nam: trang việc làm ITviec (https://itviec.com/viec-lam-it) có bộ lọc \"Hình thức làm việc\" với \"Tại văn phòng\", \"Làm từ xa\", \"Linh hoạt\". Không tìm thấy báo cáo TopDev từ 2025 trở đi; không thấy dữ liệu của Navigos, Adecco, VietnamWorks. Đây là bài ra mắt, mời tham gia khảo sát 2025 (khảo sát chạy 27/05–31/07/2025), không phải kết quả; câu trên là bối cảnh, không kèm số liệu. Trang công khai của báo cáo 2025–2026 (https://itviec.com/bao-cao/luong-it-va-thi-truong-tuyen-dung-it-vietnam) không có chữ nào về hình thức làm việc; bản đầy đủ phải điền biểu mẫu. Fact-checker 03/11/2026 mở cả năm trang (bài ITviec, trang báo cáo, trang việc làm, hai trang Stack Overflow): đúng như ghi. Làm theo: dòng trên màn hình \"nhiều công ty hơn trước yêu cầu làm toàn thời gian ở văn phòng\" (không nói \"cả tuần\"); nhãn nguồn chỉ ghi \"ITviec, 5/2025\", không ghi Stack Overflow vì khảo sát đó không nói về Việt Nam và nghiêng về làm từ xa; nhãn nửa phải \"Làm ở nhà (nếu công ty cho)\" để không ngụ ý làm ở nhà phổ biến ngang văn phòng. Lý do thêm (03/11/2026): chủ kênh muốn cảnh đi làm chia đôi, một bên lên văn phòng, một bên làm ở nhà; ngày 29/10 con số \"làm ở nhà hay văn phòng\" của ITviec 2024 đã bỏ vì không có bản mới, nên lần này chỉ nói \"tuỳ công ty\", không kèm con số."
+    },
+    {
+      "id": "fact-057",
+      "claim": "Ngồi lâu, nhất là sai tư thế, dễ gây đau cổ và lưng; người làm IT có tỉ lệ rối loạn cơ xương cao. Gù lưng thường do sai tư thế hoặc do vấn đề cấu trúc cột sống; loại do tư thế hay gặp ở tuổi thiếu niên (nguồn không nói riêng về ngồi máy tính). Nên vận động khoảng 5 phút sau mỗi 40–50 phút ngồi; người lớn 18–64 tuổi nên vận động aerobic cường độ vừa ít nhất 150–300 phút (hoặc cường độ mạnh ít nhất 75–150 phút) mỗi tuần và hạn chế thời gian ngồi.",
+      "sourceUrl": "https://www.ccohs.ca/oshanswers/ergonomics/sitting/sitting_overview.html",
+      "accessedAt": "2026-11-03",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "CCOHS (Canada), \"Working in a Sitting Position – Overview\" (bài cập nhật 2022-09-28, trang sửa 2026-10-20): \"A poor body position is largely responsible for the ill effects of prolonged sitting.\"; \"The neck and lower back are the regions usually most affected.\"; \"Five minutes of a moderate to vigorous activity, such as walking for every 40 to 50 minutes of sitting, can help protect an employee.\" (lời khuyên đi lại gắn với tuần hoàn ở chân và sức khoẻ chung, không riêng đau cổ). NHS, Neck pain (https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/, xem lại 27/4/2023): nguyên nhân thường gặp \"bad posture – for example, when sitting at a desk for a long time\"; khuyên \"do not keep your neck in the same position for a long time – for example, when sitting at a desk\". NHS, Kyphosis (https://www.nhs.uk/conditions/kyphosis/, xem lại 30/12/2025): \"Kyphosis is often caused by bad posture or a problem with the structure of your spine.\"; \"Usually caused by bad posture, postural kyphosis often affects teenagers.\" (không nói riêng về máy tính). WHO 2020 (Bull và cộng sự, Br J Sports Med, doi 10.1136/bjsports-2020-102955, https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/): \"Adults should do at least 150–300 min of moderate-intensity aerobic physical activity, or at least 75–150 min of vigorous-intensity aerobic physical activity… throughout the week\"; \"Adults should limit the amount of time spent being sedentary. Replacing sedentary time with physical activity of any intensity (including light intensity) provides health benefits\". Nguồn tiếng Việt: Vinmec, \"7 thói quen giúp dân văn phòng…\" (Cập nhật: 22-07-2024, https://www.vinmec.com/vie/bai-viet/7-thoi-quen-giup-dan-van-phong-lam-viec-ca-ngay-khong-bi-dau-moi-vi): \"ngồi làm việc với máy tính 8 tiếng mỗi ngày và ngồi sai tư thế sẽ khiến cơ thể chịu những ảnh hưởng không nhỏ như đau lưng, mỏi cổ vai gáy và các bệnh về mắt\"; \"Sau khoảng 30p - 1h ngồi làm việc với máy tính thì bạn nên vận động\" (blog bệnh viện, không phải hướng dẫn). Tổng quan có bình duyệt (Narra J, 11/12/2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC11731946/): tỉ lệ rối loạn cơ xương ở người làm IT \"a maximum rate of 89% and a minimum rate of 20%\"; yếu tố nguy cơ gồm \"prolonged sitting\", \"body posture\", \"physical inactivity\", \"breaks during work\" (không đưa con số lên màn hình vì chênh quá rộng). Vì sao không nói \"vẹo cột sống\" (chủ kênh đề nghị 03/11/2026): NHS, Scoliosis (https://www.nhs.uk/conditions/scoliosis/): \"In around 8 in every 10 cases, the cause of scoliosis is unknown.\"; \"Idiopathic scoliosis cannot be prevented and is not thought to be linked to things such as bad posture, exercise or diet.\" Bài Vinmec nói ngồi đúng giúp giảm \"cong vẹo cột sống\", trái với NHS, nên không dùng ý đó. Không dùng \"gù cổ\": nguồn duy nhất tìm được là bài Vinmec dịch về dùng điện thoại, quá yếu để gắn với việc viết code. Mỏi mắt không có nguồn mở được (trang Mayo Clinic trả lỗi 403), nên không nói. Trang WHO (fact sheet và trang ấn phẩm) trả lỗi 403; đọc bản đăng trên Br J Sports Med qua PMC. Trợ lý tìm nguồn mở các trang và đối chiếu câu trích với HTML gốc ngày 03/11/2026. Fact-checker 03/11/2026 mở lại tất cả (thêm Cleveland Clinic kyphosis: \"It usually happens during your teenage years.\"; VnExpress dẫn BS Tâm Anh khuyên nghỉ 5 phút sau mỗi 25 phút, và cũng nói \"cong vẹo cột sống\", trái với NHS): đúng như ghi. Phần gù lưng chỉ ở mức tin cậy vừa cho cách dùng này, vì NHS không nói về máy tính hay người lớn ngồi bàn. Làm theo: lời đọc \"Gù lưng cũng hay do sai tư thế\" (cùng chiều với \"often caused by bad posture\", không gắn với máy tính); không vẽ lưng được chữa thẳng; con số 150–300 phút của WHO không lên màn hình (đó là mức cho người lớn, với 5–17 tuổi là trung bình ít nhất 60 phút mỗi ngày); bỏ \"vẹo cột sống\" và \"gù cổ\". vi-script-reviewer: mở bằng \"Cuối cùng là sức khoẻ\"; con số 40–50 phút chỉ hiện trên màn hình; bỏ tin nhắn của em họ và các biểu tượng môn thể thao; \"chơi thể thao cho thư giãn\" thay cho \"relax\" của chủ kênh."
+    },
+    {
+      "id": "fact-058",
+      "claim": "Phần việc thường gặp của lập trình viên ở từng bước (mỗi nhóm làm một khác): lập kế hoạch (cùng nhóm ước lượng công việc, chọn việc làm); phân tích yêu cầu (tìm hiểu yêu cầu, làm rõ với người phụ trách sản phẩm); thiết kế (chọn cách làm; bước này gồm cả phác thảo giao diện, dữ liệu); lập trình (viết code; nhiều nhóm xem lại code của nhau); kiểm thử (nhiều nhóm tự kiểm thử code vừa viết; lập trình viên dùng kết quả kiểm thử để sửa lỗi); triển khai (cùng nhóm đưa phần mềm tới người dùng; có nơi dùng công cụ tự động, ví dụ theo DevOps); bảo trì (sửa lỗi người dùng báo, cập nhật, cải tiến).",
+      "sourceUrl": "https://www.ibm.com/think/topics/sdlc",
+      "accessedAt": "2026-11-03",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "IBM \"What is SDLC?\": \"the development team collects and analyzes information on the project's requirements\"; \"Software engineers review requirements to determine the best way to build the desired software\"; \"Core steps include outlining the software's navigation, user interfaces, database design and more\"; \"the team starts writing the code\"; \"some teams might perform code reviews and other tests during the development stage\"; \"A quality assurance team might perform unit testing, integration testing, system testing, acceptance testing…\"; \"Developers use the test results to fix bugs and implement improvements, and then they send the software back to be tested again\"; \"software is deployed to the production environment where users can access it\"; \"Developers might deploy software in phases\"; với DevOps, code được \"automatically deployed to the production environment\"; bảo trì: \"pushing updates and optimizations… and squashing any bugs that users find\"; \"While different teams might implement SDLC methodology in different ways…\". AWS \"What is SDLC?\" (https://aws.amazon.com/what-is/sdlc/; không có bước phân tích riêng, yêu cầu nằm trong \"Plan\"): \"The team estimates costs, creates a schedule, and has a detailed plan to achieve their goals\"; \"make technology choices\"; \"many teams immediately test the code they write\"; \"The development team combines automation and manual testing\"; \"the team fixes bugs, resolves customer issues… to identify new ways to improve the existing software\"; \"The details of the SDLC process vary for different teams.\" Scrum Guide 2020 (https://scrumguides.org/scrum-guide.html): \"The Developers who will be doing the work are responsible for the sizing.\"; Product Owner chịu trách nhiệm \"Creating and clearly communicating Product Backlog items\"; \"Through discussion with the Product Owner, the Developers select items\" (câu này ở phần Sprint Planning, nói về chọn việc, không phải làm rõ yêu cầu); cho bước phân tích yêu cầu: \"Scope may be clarified and renegotiated with the Product Owner as more is learned.\" Khảo sát Stack Overflow 2026 (https://survey.stackoverflow.co/2026/work/data/role-functions, n = 24.714, toàn cầu, không riêng Việt Nam), việc có trong một tuần bình thường: lập kế hoạch, ước lượng 57,5%; quyết định thiết kế, kiến trúc 63,4%; viết code 89,9%; xem lại code 66,7%; viết hoặc duy trì bài kiểm thử 51,1%; triển khai, phát hành 51,8%; gỡ lỗi 83,2%; điều tra sự cố 46,5%. Không đưa các con số này lên ba cảnh bước 1–7. Không có nguồn Việt Nam. Trợ lý tìm nguồn tải bốn trang và đối chiếu câu trích ngày 03/11/2026. Fact-checker 03/11/2026 mở lại cả bốn trang (thêm SD Times 12/2021 về báo cáo CD Foundation: \"less than 18% employ both practices to fully automate their delivery processes\", và SlashData 2024, chỉ để thử chữ \"thường\"): câu trích đúng. Làm theo: bỏ \"thường bằng công cụ tự động\" (IBM chỉ gắn tự động với \"some development models, such as DevOps models\"); \"nhiều nơi tự thử trước, rồi sửa các lỗi tìm ra\" thay \"tự thử trước, rồi sửa lỗi người kiểm thử tìm ra\" (không phải nhóm nào cũng có người kiểm thử); \"nhiều nơi còn nhờ đồng nghiệp xem lại\" (IBM: \"some teams might perform code reviews\"); \"ước lượng công việc, chọn việc làm trước\" (Scrum nói \"sizing\", không phải giờ); \"phác thảo những phần cần sửa\" thay \"phác thảo màn hình\" (trong câu chuyện, hình phác giao diện đi kèm phiếu yêu cầu). Các ô 1, 2, 3, 4, 5, 7 có chấm \"hôm nay\" khớp nhãn bước của các cảnh trong ngày; không cảnh nào là bước 6. vi-script-reviewer: đổi kiểu câu cho đỡ giống đọc danh sách (\"Đầu tiên…\", \"Chín giờ, mình sẽ…\", \"Tới bước bốn mới là lập trình\", \"Chờ tới chiều nhé!\"); bỏ \"chạy thử\" ở bước 4 cho khỏi trùng bước 5; chỉ còn bốn chỗ ngắt \"…\"; ẩn nhãn \"Một ngày minh hoạ\" trong phần vòng đời; den-noi mở bằng \"Mới tám giờ hai lăm\". Lý do (03/11/2026): chủ kênh muốn thêm ở chỗ vòng đời \"developer cần làm những gì trong từng bước\"."
+    },
+    {
+      "id": "fact-059",
+      "claim": "Theo khảo sát lương ITviec 2025–2026, CTO/CIO/VPoE có lương trung vị 101,25 triệu đồng/tháng, vị trí duy nhất trong bảng có trung vị trên 100 triệu; back-end developer dưới 1 năm kinh nghiệm: 12,4 triệu; Tech Lead: 51,8 triệu (68,45 triệu với trên 8 năm).",
+      "sourceUrl": "https://itviec.com/bao-cao/luong-it-va-thi-truong-tuyen-dung-it-vietnam",
+      "accessedAt": "2026-11-20",
+      "status": "unverified",
+      "confidence": "high",
+      "notes": "Quote: 'CTO/CIO/VPoE tiếp tục dẫn đầu mặt bằng lương IT tại Việt Nam với mức trung vị 101,25 triệu VND/tháng'. Table 'Mức lương trung vị (triệu VND)': CTO/CIO/VPoE Tổng 101,25; Tech Lead 51,8, >8 năm 68,45; Back-end 12,4 (ít năm nhất). 1.839 người tham gia; khảo sát 27/05–31/07 và 21/10–11/11/2025. The 2024–25 edition defines these as median gross monthly salary excluding bonus. WebFetch returns 403; open in a browser. Trợ lý tìm nguồn mở trang ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: không mở được trang ITviec (403 với công cụ tự động); nguồn phụ Employsome (cập nhật 23/08/2026, https://employsome.com/?p=6787): \"CTO and VPoE positions command a median of about 101.25 million VND a month\". Còn chờ một người mở trang trong trình duyệt và chép lại dòng CTO/CIO/VPoE (đã nhờ chủ kênh ngày 20/11/2026). Mâu thuẫn: Adecco 2026 ghi CIO - CTO TP.HCM trên 5 năm 270–350 triệu (thấp–cao, fact-062); cảnh tram-trieu ghi cả hai."
+    },
+    {
+      "id": "fact-060",
+      "claim": "Theo báo cáo ITviec 2024–2025, lương trung bình của chuyên gia IT ở công ty gốc Việt Nam là 37,3 triệu đồng/tháng, gốc Nhật 40,7 triệu, châu Âu 54,7 triệu, Mỹ & Canada 59,3 triệu, Úc & New Zealand 60,7 triệu; công ty sản phẩm 47,4 triệu, công ty outsourcing 38,4 triệu.",
+      "sourceUrl": "https://itviec.com/salary-reports/download/5c4723f6-a99a-4884-be8e-40f42d71fb0b",
+      "accessedAt": "2026-11-20",
+      "status": "unverified",
+      "confidence": "medium",
+      "notes": "EN PDF p.68 'AVERAGE SALARY BY COMPANY ORIGIN' and 'BY COMPANY TYPE'. Survey 10/09–10/10/2024, 2,324 respondents; 54.0% work at Vietnam-origin firms. Raw averages, not adjusted for experience or role: the gap shows correlation, not cause. Older data; the 2025–26 split is gated behind an email form. Landing page: itviec.com/bao-cao/luong-it-va-thi-truong-tuyen-dung-it-vietnam-2024-2025. Trợ lý tìm nguồn mở PDF ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: không mở được PDF ITviec (403). Còn chờ một người mở báo cáo 2024–2025 trong trình duyệt, xem biểu đồ lương trung bình theo gốc công ty có nhóm nước ngoài nào thấp hơn gốc Việt không, và báo cáo 2025–2026 có tách như vậy không (đã nhờ chủ kênh ngày 20/11/2026). Lời đọc nói \"tính chung mọi bậc\" vì đây là trung bình chưa tách theo kinh nghiệm."
+    },
+    {
+      "id": "fact-061",
+      "claim": "Navigos Talent Guide 2026, khối phát triển phần mềm: Team leader 51–91 triệu đồng/tháng; Engineering Manager/Tech Lead 64–116 triệu; Giám đốc phần mềm/Head of Engineering/CTO 90–152 triệu (lương cơ bản, trước thuế).",
+      "sourceUrl": "https://www.navigossearch.com/en/articles/talent-guide-2026-vietnam-labor-market-report-2026-is-officially-launched",
+      "accessedAt": "2026-11-20",
+      "status": "unverified",
+      "confidence": "high",
+      "notes": "PDF 'ENG_NAVIGOS GROUP_TALENT GUIDE 2026' (Drive folder linked from the article: drive.google.com/drive/folders/10mxsd8gGNk5XGLlKcHr_DY3R_6iMcnWn), p.88, Low/High average (VND): 'EM/ SW Manager/ Tech Lead 64.000.000 116.000.000'; 'SW Director/ Head of Engineering/CTO 90.000.000 152.000.000'. Notes p.87: 'Basic salaries from Vietnamese and foreign enterprises operating in Vietnam; Salaries are average, gross (before-tax)… exclude bonuses'. No split by ownership. Not used on screen (kept as a cross-check for fact-059). Trợ lý tìm nguồn mở PDF ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: không mở được PDF 94,9 MB trên Drive. Không dùng trên màn hình."
+    },
+    {
+      "id": "fact-062",
+      "claim": "Adecco Vietnam Salary Guide 2026 (lương cơ bản gộp, trước thuế, thấp–cao, triệu đồng/tháng): tại TP.HCM, trên 5 năm kinh nghiệm, kỹ sư phần mềm 70–130, kiến trúc sư phần mềm/giải pháp 130–180, CIO - CTO 270–350 (Hà Nội: 80–160 và 180–350).",
+      "sourceUrl": "https://www.adecco.com/-/jssmedia/project/adecco/adeccovn/pdf/adecco-vietnam-salary-guide-2026.pdf",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "p.48, checked visually: 'Software Engineer 20-70 | 70-130 | 35-45 | 40-80'; 'Software/Solution Architect/Enterprises Architect 80-130 | 130-180 | 60-100 | 80-160' (columns: HCMC 1–5 yrs, 5+, Hanoi 1–5, 5+). p.16: 'base salaries… gross monthly wages (in VND million)'; 'Actual salaries may vary depending on company size, benefits, and market conditions.' Based on Adecco clients and candidates, with no split by ownership. Conflict: a news summary of TopCV 2025–2026 (job postings) puts a Software Architect with 5+ years at a 28–36,5 million median; TopCV's report itself could not be reached, so it is not cited; the video says only the Adecco range with its city and experience. Trợ lý tìm nguồn mở PDF ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: p.48: \"Software/Solution Architect/Enterprises Architect 80 - 130 130 - 180 60 - 100 80 - 160\", \"*Min - Max gross monthly salary in VND million\"; p.16: \"All figures represent base salaries and are stated as gross monthly wages (in VND million).\" Fact-checker chỉ ra dòng \"CIO - CTO 180 - 270 270 - 350 140 - 180 180 - 350\" mâu thuẫn với trung vị CTO 101,25 của ITviec. Luồng chính tải lại PDF ngày 20/11/2026 và xem ảnh trang 48: đúng các dòng trên (cột: TP.HCM 1–5 năm, trên 5 năm; Hà Nội 1–5 năm, trên 5 năm). Video chỉ dùng dòng CIO - CTO, ghi rõ \"Báo cáo khác… thấp–cao… mỗi báo cáo một cách tính\"; không dùng dòng kiến trúc sư (vênh với TopCV)."
+    },
+    {
+      "id": "fact-063",
+      "claim": "Thu nhập bình quân tháng của người lao động Việt Nam quý III/2026 là 9,2 triệu đồng.",
+      "sourceUrl": "https://www.nso.gov.vn/wp-content/uploads/2026/10/Thong-cao-bao-chi-ve-tinh-hinh-lao-dong-viec-lam-QIII-nam-2026.pdf",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "p.8: 'Thu nhập bình quân tháng của người lao động quý III năm 2026 đạt 9,2 triệu đồng'. Footnote: covers wages or profit, including overtime and bonuses. Not used on screen in the 20/11 draft (kept for a hook alternative: 100/9,2 ≈ 11 lần). Trợ lý tìm nguồn mở PDF ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: p.8 đúng như ghi. Không dùng trên màn hình."
+    },
+    {
+      "id": "fact-064",
+      "claim": "Ở Mỹ, lương trung vị của lập trình viên phần mềm là 135.980 USD/năm (5/2025), khoảng 290 triệu đồng/tháng.",
+      "sourceUrl": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "'The median annual wage for software developers was $135,980 in May 2025.' 135.980/12 × 25.560 = 289,6 triệu (tỷ giá fact-069). The page's Quick Facts shows $134,040, which covers developers plus QA/testers. The page does not state tax treatment: the fact-checker should confirm from the BLS OEWS definitions that wages are gross (before tax) before the video says 'trước thuế' for the US. Trợ lý tìm nguồn mở trang ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: \"The median annual wage for software developers was $135,980 in May 2025.\" OEWS technical notes (https://www.bls.gov/oes/current/oes_tec.htm): \"Wages for the OEWS survey are straight-time, gross pay, exclusive of premium pay.\", nên \"chưa trừ thuế\" là đúng. 135.980 ÷ 12 × 25.560 = 289,64 triệu."
+    },
+    {
+      "id": "fact-065",
+      "claim": "Ở Singapore, lương gộp trung vị của software developer (chỉ tính người lao động thường trú làm toàn thời gian, doanh nghiệp tư nhân từ 25 người) là 7.808 SGD/tháng (6/2025), khoảng 153 triệu đồng; trước thuế và CPF, không gồm thưởng.",
+      "sourceUrl": "https://stats.mom.gov.sg/publications/statistical-tables-occupational-wages-2025/",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "mrsd_2025Wages_table1.xlsx, T1: '25121 | Software developer | 7605 | 7808' (basic, gross). Architect 25113: 13.614. Released 30/06/2026. Full-time RESIDENT employees only (citizens and PRs). MOM: gross = basic + overtime/commissions/allowances; 'do not include bonuses'. 7.808 × 19.605,79 = 153,1 triệu. Trợ lý tìm nguồn mở bảng ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: Table 1 \"…FULL-TIME RESIDENT EMPLOYEES…, JUNE 2025\": \"25121 Software developer\" basic 7,605, gross 7,808. Methodology: \"private sector establishments each with at least 25 employees\"; gross wage \"is before deduction of employee CPF contributions and personal income tax\". Không dùng trên màn hình (không đại diện cho người nước ngoài sang làm)."
+    },
+    {
+      "id": "fact-066",
+      "claim": "Ở Đức, lương gộp trung vị của lập trình viên phần mềm trình độ chuyên gia là 6.301 EUR/tháng (31/12/2025), khoảng 175 triệu đồng.",
+      "sourceUrl": "https://web.arbeitsagentur.de/entgeltatlas/",
+      "accessedAt": "2026-11-20",
+      "status": "unverified",
+      "confidence": "medium",
+      "notes": "Bundesagentur Entgeltatlas API rest.arbeitsagentur.de/infosysbub/entgeltatlas/pc/v1/entgelte/43414 (header X-API-Key: infosysbub-ega): KldB 43414, Experte, Deutschland, Gesamt: entgelt 6301, Q25 5034, Q75 7723, n 202.128. Spezialist 43413: 6.729; Fachkraft 43412: 4.612. Help page arbeitsagentur.de/hilfe-entgeltatlas: Stichtag 31.12.2025; full-time employees subject to social insurance; median; includes one-off payments. Confidence medium: read through the API, not the web page. 6.301 × 27.807,49 = 175,2 triệu. Not used on screen in the 20/11 draft. Trợ lý tìm nguồn ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: không mở được (trang tải dữ liệu bằng script, API cần header riêng). Không dùng trên màn hình."
+    },
+    {
+      "id": "fact-067",
+      "claim": "Ở Nhật, người làm phần mềm (ソフトウェア作成者) có thu nhập trung bình khoảng 5,78 triệu yên/năm kể cả thưởng (số liệu 2025), khoảng 76 triệu đồng/tháng, trước thuế.",
+      "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040421116&fileKind=4",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "令和7年賃金構造基本統計調査 (職種)第1表, 男女計, 企業規模計(10人以上): 年齢37.1, きまって支給する現金給与額 390.8千円, 年間賞与 1,095.1千円. 390,8×12 + 1.095,1 = 5.784,7千円. This is a MEAN, not a median (the video says 'trung bình' for Japan). Pay for June 2025; bonuses for 2024. '所得税等を控除する前の額' (mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/14.pdf). 5.784.700/12 = 482.058 yên × 157,02 = 75,7 triệu. Trợ lý tìm nguồn mở bảng ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: xác nhận định nghĩa (所得税等を控除する前の額; có tính cả lao động nước ngoài) nhưng không đọc được ô xlsx. Luồng chính tải file e-Stat ngày 20/11/2026 và đọc bảng: dòng \"ソフトウェア作成者\" (男女計, 企業規模計 10人以上): 年齢 37.1, きまって支給する現金給与額 390.8 千円, 年間賞与その他特別給与額 1095.1 千円. Lương tháng không kể thưởng ≈ 61,4 triệu, nên lời đọc nói \"tính cả thưởng\"."
+    },
+    {
+      "id": "fact-068",
+      "claim": "Ở Úc, thu nhập trung vị hằng tuần của lập trình viên phần mềm và ứng dụng là 2.496 AUD, khoảng 182 triệu đồng/tháng. (số liệu 1/2025, chỉ để tham khảo)",
+      "sourceUrl": "https://www.vic.gov.au/software-and-application-programmer",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "medium",
+      "notes": "Victorian Government page citing Jobs and Skills Australia: 'median weekly earnings… is $2,496'; 'current as of January 2025 and is indicative only'. JSA itself timed out. A search snippet showed a newer JSA figure of $2,537 (ABS May 2025); not verified, not cited. 2.496×52/12 × 16.848,72 = 182,2 triệu. Not used on screen in the 20/11 draft. Trợ lý tìm nguồn ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: \"The median weekly earnings for software and applications programmers in Australia is $2,496.\" \"Note this salary is current as of January 2025 and is indicative only.\" Không dùng trên màn hình."
+    },
+    {
+      "id": "fact-069",
+      "claim": "Tỷ giá quy đổi: Vietcombank, chuyển khoản, 20/11/2026: 1 USD = 25.560 đồng; 1 SGD = 19.605,79 đồng; 1 JPY = 157,02 đồng.",
+      "sourceUrl": "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx?b=10",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "Feed timestamp 11/20/2026 9:39 AM, Transfer column: USD 25.560; EUR 27.807,49; JPY 157,02; SGD 19.605,79; AUD 16.848,72. Trợ lý tìm nguồn ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: lúc mở thấy \"DateTime 11/20/2026 10:07:00 AM\", cùng các tỷ giá. Bản lưu: content/it/mot-ngay-lap-trinh-vien/evidence/vietcombank-tygia-20261120.xml (DateTime 11/20/2026 10:21:28 AM, Transfer USD 25,560.00, JPY 157.02, SGD 19,605.79)."
+    },
+    {
+      "id": "fact-070",
+      "claim": "Năm 2024, mặt bằng giá ở Mỹ cao gấp khoảng 3,5 lần Việt Nam, Úc khoảng 3,1 lần, Đức 2,6 lần, Nhật 2,2 lần, Singapore 2,1 lần (theo tỷ lệ mức giá PPP/tỷ giá thị trường của Ngân hàng Thế giới).",
+      "sourceUrl": "https://api.worldbank.org/v2/sources/57/country/VNM;USA;JPN;SGP;DEU;AUS/series/PA.NUS.PPPC.RF/version/202602/time/YR2024?format=json",
+      "accessedAt": "2026-11-20",
+      "status": "verified",
+      "confidence": "high",
+      "notes": "World Bank WDI Database Archives, version 2026 Feb, series PA.NUS.PPPC.RF 'Price level ratio of PPP conversion factor (GDP) to market exchange rate', USA = 1, year 2024: VNM 0.2879, USA 1, JPN 0.6241, SGP 0.6017, DEU 0.7586, AUS 0.8959 (2023: VNM 0.2876, JPN 0.6679). Arithmetic: country ÷ 0.2879. sourceNote: 'At the level of GDP, the price level ratio provides a measure of the differences in the general price levels of countries.' Live API says the indicator is archived; the Apr/Jul 2026 versions are empty. It covers the whole economy (GDP), not household living costs or rent, and is a national figure, not by city. Trợ lý tìm nguồn ngày 20/11/2026; chờ fact-checker. Fact-checker 20/11/2026: số liệu đúng (VNM 0.287894, USA 1, JPN 0.624066, SGP 0.601729, DEU 0.758599, AUS 0.895894; tỷ lệ so với VN: Mỹ 3,47, Úc 3,11, Đức 2,63, Nhật 2,17, Singapore 2,09). Đây là mặt bằng giá của cả nền kinh tế, không phải chi phí sinh hoạt; World Bank lưu ý không nên dùng để xếp hạng chính xác. Lời đọc dùng \"gấp vài lần\", nhãn ghi \"Mặt bằng giá chung: gấp khoảng 2–3,5 lần\"."
+    }
+  ]
+}

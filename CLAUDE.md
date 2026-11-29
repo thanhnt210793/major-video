@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this project is
 
-A semi-automated pipeline for 30–90 s vertical Vietnamese career-guidance videos ("Career POV") for TikTok and YouTube Shorts, aimed at secondary-school students (THCS/THPT). The full plan, in Vietnamese, is [ai-career-pov-2d-pipeline.md](ai-career-pov-2d-pipeline.md). Section numbers like "§9" below refer to it.
+A semi-automated pipeline for vertical Vietnamese career-guidance videos ("Career POV") for TikTok and YouTube, aimed at secondary-school students (THCS/THPT). The main series is "Một ngày làm <nghề>" (3–5 min, see "Video format" below). The full plan, in Vietnamese, is [ai-career-pov-2d-pipeline.md](ai-career-pov-2d-pipeline.md). Section numbers like "§9" below refer to it.
 
 The stack:
 - **HyperFrames** (HTML/CSS/SVG + GSAP → MP4; plugin `hyperframes@claude-plugins-official`) renders the video.
@@ -12,6 +12,24 @@ The stack:
 - **FFmpeg** is used for media probing and QA.
 
 Remotion is deliberately not used; do not add a second render path.
+
+## Video format
+
+On 2026-10-28 the channel owner made **"Một ngày làm <nghề>"** the main series, at **3–5 minutes**: long enough to give students the full picture. On YouTube a video over 3 minutes is a regular vertical video, not a Short; the owner accepted that. One video per occupation, in four parts:
+1. **Một ngày làm việc:** POV through a working day, with the clock jumping between beats. The occupation's situation idea from its `kichban/<group>/<n>-<occupation>/KE-HOACH.md` becomes the day's highlight.
+2. **Khó khăn và thuận lợi:** three or four of each, sourced.
+3. **Thăng tiến và lương:** one ladder. Each rung carries its pay and what the work becomes at that level, plus the directions people take after the senior rungs.
+4. **Học gì:** the official major names (never a specific school), other routes, and the skills employers ask for (languages, teamwork, real projects, internships).
+   - University majors come from Thông tư 74/2026/TT-BGDĐT. It replaces 09/2022 for admissions from 01/01/2027, which is when today's viewers apply.
+   - College and vocational routes come from Thông tư 77/2026/TT-BGDĐT.
+
+`storyboard.json` marks it with `"series": "mot-ngay"`, and every scene has a `part`. `/career-script` has the scene table, and the validator checks the parts and length (target 180–300 s, at most 330 s). When the owner lifts the cap for one video, `lengthOverride` in its storyboard records the new maximum, who decided and when. A long video needs signposts. The map scene after the hook lists the four parts, a corner strip keeps them on screen with the current part lit, and each part ends on the next question as an open loop. One-situation POV videos (`it/loi-production-sau-release`, `it/dev-local-port-bug`) remain possible when asked for, at 30–70 s without `series`.
+
+Pay and the ladder are the claims students act on, so:
+- name the source and data year on screen;
+- say that pay varies by company, city and skill;
+- state conflicting sources honestly;
+- treat private-sector ladders as common practice, not rules.
 
 ## Workflow — always go through the project skills
 
@@ -23,6 +41,7 @@ Remotion is deliberately not used; do not add a second render path.
 | 6–7 Narration, music, SFX | `/career-voiceover <slug>` (called from build Step 3.1) | `videos/<slug>/audio_meta.json`, `content/<slug>/audio-manifest.json` |
 | 8, §9 QA and publish gate | `/career-qa <slug> <mp4>` | `content/<slug>/qa/<render>/` |
 | 9, §8, §11 Effort and metrics | `/career-log <slug>` | `content/<slug>/production-log.md` |
+| After sign-off: tidy up | `/hoan-thanh <video>` | keeps the final render and what's needed to edit the video later; deletes drafts, snapshots and unused takes after the person confirms (`scripts/hoan-thanh.mjs`) |
 
 - **Non-technical reviewers use `/lam-video`.** It wraps the whole table in seven plain-Vietnamese steps: idea → analysis and suggestions → script → review and approval → video → feedback rounds → sign-off.
   - The reviewer reads, edits and approves `kichban/<group>/<occupation>/kichban_<name>_final.md`. That file is generated from and synced back to `storyboard.json` by `scripts/kichban.mjs`.
@@ -44,7 +63,7 @@ Videos are filed by career group. The groups are listed in `content/nhom-nganh.j
 - `scripts/` and `assets/` are shared by every group and are not split.
 
 ```
-content/<slug>/storyboard.json   source of truth: scenes + research (schema = §7 + status, learningObjective, closingQuestion, hook; per scene optional ttsNarration, voice, sound)
+content/<slug>/storyboard.json   source of truth: scenes + research (schema = §7 + status, learningObjective, closingQuestion, hook, optional series; per scene optional part, ttsNarration, voice, sound)
 content/<slug>/…                 y-tuong-goc.md (the reviewer's original idea), script.md, hook-options.md, audio-manifest.json, production-log.md, qa/
 content/nhom-nganh.json          the career-group registry (folder ids, Vietnamese names, safety-sensitive flag)
 kichban/<group>/<occupation>/kichban_<name>_final.md   reviewer-facing script (/lam-video); edits and the approval tick sync back to storyboard.json; kichban/KE-HOACH.md is the plan of upcoming videos per group and occupation (folders <n>-<occupation> follow kichban/<group>/top-5-nganh-hot.md, khac/ for the rest); kichban/HUONG-DAN.md is the reviewer guide
@@ -55,9 +74,10 @@ assets/                          shared library; every file has a row in assets/
   2d/                            shared SVG library (backgrounds, devices, hands, characters, props, icons); README.md lists files, layer recipes and animatable ids; preview.html shows them
   fonts/be-vietnam-pro/          local Vietnamese font (OFL); HyperFrames lint needs a local @font-face
   voice-samples/                 one test sentence in each of the 25 VieNeu presets, for choosing the narrator (git-ignored)
-  audio/music/  audio/sfx/       license-checked audio; sfx/ holds CC0 effects from Freesound and Kenney named <cue>--<source>-<id> (music/ is still empty)
+  audio/music/  audio/sfx/       license-checked audio (CC0 from Freesound, Kenney, OpenGameArt) named <cue>--<source>-<id>; music/ holds tension, comic-suspense and relief beds
 scripts/validate-storyboard.mjs  schema and content-rule validator (also the PostToolUse hook on any storyboard.json)
 scripts/kichban.mjs              storyboard.json ⇄ kichban md: render | diff | apply, plus open (a repo .md in VS Code, an .mp4 in the default player)
+scripts/script-md.mjs            storyboard.json (+ content/<slug>/script-notes.md) → content/<slug>/script.md
 scripts/tts_vieneu.py            storyboard.json → videos/<slug>/assets/voice/NN.wav (NN = 1-based scene order = frame number)
 scripts/build-audio-meta.mjs     voice WAVs + Whisper timings → videos/<slug>/audio_meta.json (faceless-explainer contract)
 ```
@@ -110,7 +130,9 @@ The HyperFrames skills come from the plugin, and `HYPERFRAMES_SKIP_SKILLS=1` is 
 
 ## Style and audio conventions
 
-- The video is 1080×1920 at 30 fps, 30–90 s (the template is 45 s with 7 scenes). Each scene carries one idea, and the hook lands within the first 1–3 s. Past 60 s, add a second turn (a new question or twist) around the middle so viewers keep watching. Frame 0 is fully composed, with no fade from black, and the hook moment is readable by 1 s. The patterns and rules are in `.claude/skills/career-hook/hook-patterns.md`.
+- The video is 1080×1920 at 30 fps.
+  - "Một ngày làm <nghề>" runs 3–5 min (180–300 s, at most 330 s). Scenes stay 5–9 s each, so a video has roughly 25–45 scenes.
+  - One-situation videos run 30–70 s (the template is 45 s with 7 scenes). The channel owner raised that cap from 60 s on 2026-10-27, since Shorts now allow up to 3 minutes, but shorter still keeps more viewers to the end. Each scene carries one idea, and the hook lands within the first 1–3 s. Frame 0 is fully composed, with no fade from black, and the hook moment is readable by 1 s. The patterns and rules are in `.claude/skills/career-hook/hook-patterns.md`.
 - The visuals are 2D vector POV:
   - Illustrated hands in the foreground, and job UI (editors, dashboards, checklists).
   - Subtle parallax, push-ins, cursor movement and typing.

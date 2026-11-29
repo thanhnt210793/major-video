@@ -3,6 +3,11 @@
   "status": "approved",
   "language": "vi-VN",
   "durationSeconds": 66.96,
+  "lengthOverride": {
+    "maxSeconds": 90,
+    "approvedBy": "Theo (Thanh Nguyen)",
+    "date": "2026-11-19"
+  },
   "fps": 30,
   "width": 1080,
   "height": 1920,

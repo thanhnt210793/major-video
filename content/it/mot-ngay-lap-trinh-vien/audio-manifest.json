@@ -1,0 +1,211 @@
+{
+  "items": [
+    {
+      "type": "narration",
+      "files": "videos/it/mot-ngay-lap-trinh-vien/assets/voice/*.wav",
+      "source": "VieNeu-TTS v3 Turbo, SDK 3.8.3, preset voice Hải Đăng (narrator)",
+      "sourceUrl": "https://github.com/pnnbao97/VieNeu-TTS",
+      "license": "Apache-2.0 (code and weights); preset-voice output allowed for commercial use per model card",
+      "attribution": "not required in the audio; credit the project if redistributing the model",
+      "notes": "Most expressive of 4 takes per scene that Whisper heard as the script (tools/pick-takes.mjs); trimmed and levelled: videos/it/mot-ngay-lap-trinh-vien/assets/voice/voice-build.json (58 lines at -14.6 LUFS)."
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/soft-pop.mp3",
+      "source": "Breviceps, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Breviceps/sounds/447910/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/soft-pop--freesound-447910.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/whoosh.mp3",
+      "source": "lesaucisson, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/lesaucisson/sounds/585257/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/whoosh--freesound-585257.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/notification.mp3",
+      "source": "AnthonyRox, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/AnthonyRox/sounds/740423/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/notification--freesound-740423.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/tap.mp3",
+      "source": "vacuumfan7072, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/vacuumfan7072/sounds/332713/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/tap--freesound-332713.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/chair-swivel.mp3",
+      "source": "connersaw8, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/connersaw8/sounds/125139/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/chair-swivel--freesound-125139.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/comedic-huh.mp3",
+      "source": "Sadiquecat, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Sadiquecat/sounds/812300/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/comedic-huh--freesound-812300.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/success-chime.mp3",
+      "source": "Fupicat, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Fupicat/sounds/538147/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/success-chime--freesound-538147.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/error-beep.mp3",
+      "source": "Kuru23, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Kuru23/sounds/145287/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/error-beep--freesound-145287.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/record-scratch.mp3",
+      "source": "Espinho123, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Espinho123/sounds/647583/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/record-scratch--freesound-647583.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/comedic-spring.mp3",
+      "source": "magnuswaker, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/magnuswaker/sounds/540790/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/comedic-spring--freesound-540790.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/phone-buzz.mp3",
+      "source": "Bratok999, Freesound",
+      "sourceUrl": "https://freesound.org/people/Bratok999/sounds/173562/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/phone-buzz--freesound-173562.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/pen-strike.mp3",
+      "source": "Tomoyo Ichijouji, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/Tomoyo%20Ichijouji/sounds/211247/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/pen-strike--freesound-211247.mp3; peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/typing.mp3",
+      "source": "Capt.Jack, Freesound",
+      "sourceUrl": "https://freesound.org/people/Capt.Jack/sounds/813214/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/typing-fast--freesound-813214.mp3; trim 1.6s, fade out 0.3s, peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/typing-long.mp3",
+      "source": "justinsalamon, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/justinsalamon/sounds/152586/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/keyboard-typing--freesound-152586.mp3; trim 3s, fade out 0.4s, peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/scroll-ticks.mp3",
+      "source": "HunteR4708, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/HunteR4708/sounds/256459/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/scroll-ticks--freesound-256459.mp3; trim 1.6s, fade out 0.3s, peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/relief-sigh.mp3",
+      "source": "EverydayEldritch, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/EverydayEldritch/sounds/615223/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/relief-sigh--freesound-615223.mp3; trim 1.1s, fade out 0.3s, peak −3 dBFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/timer-bed.mp3",
+      "source": "OwlStorm, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/OwlStorm/sounds/212181/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/clock-tick--freesound-212181.mp3; trim 3.7s (looped), fade in 0.2s, fade out 0.5s, -30 LUFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/clock-tick.mp3",
+      "source": "OwlStorm, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/OwlStorm/sounds/212181/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/clock-tick--freesound-212181.mp3; trim 1.5s, fade in 0.05s, fade out 0.3s, -26 LUFS"
+    },
+    {
+      "type": "sfx",
+      "file": "videos/it/mot-ngay-lap-trinh-vien/assets/sfx/alarm.mp3",
+      "source": "AnthonyRox, Freesound (HQ preview MP3)",
+      "sourceUrl": "https://freesound.org/people/AnthonyRox/sounds/740423/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "from assets/audio/sfx/notification--freesound-740423.mp3; trim 0.96s (looped), fade out 0.12s, peak −3 dBFS"
+    },
+    {
+      "type": "music",
+      "file": "assets/audio/music/relief-upbeat--freesound-561190.mp3",
+      "source": "code_box, Freesound",
+      "sourceUrl": "https://freesound.org/people/code_box/sounds/561190/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "placed, levelled and ducked under the narration by tools/music-bed.mjs into videos/it/mot-ngay-lap-trinh-vien/assets/bgm/bgm.wav"
+    },
+    {
+      "type": "music",
+      "file": "assets/audio/music/comic-suspense--freesound-381531.mp3",
+      "source": "dominictreis, Freesound",
+      "sourceUrl": "https://freesound.org/people/dominictreis/sounds/381531/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "placed, levelled and ducked under the narration by tools/music-bed.mjs into videos/it/mot-ngay-lap-trinh-vien/assets/bgm/bgm.wav"
+    },
+    {
+      "type": "music",
+      "file": "assets/audio/music/relief-upbeat--freesound-512340.mp3",
+      "source": "mistermender, Freesound",
+      "sourceUrl": "https://freesound.org/people/mistermender/sounds/512340/",
+      "license": "CC0 1.0",
+      "attribution": "No",
+      "notes": "placed, levelled and ducked under the narration by tools/music-bed.mjs into videos/it/mot-ngay-lap-trinh-vien/assets/bgm/bgm.wav"
+    }
+  ]
+}

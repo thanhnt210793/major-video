@@ -1,0 +1,244 @@
+<template>
+<style>
+
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Regular.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Medium.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-SemiBold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-Bold.ttf") format("truetype");}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-style:normal;font-display:block;src:url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-style:normal;font-display:block;src:url("assets/fonts/JetBrainsMono-Variable.ttf") format("truetype");}
+#root{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;font-family:"Be Vietnam Pro";color:#F5EFE4;}
+.f39-ground{position:absolute;inset:0;background:#0F1E33;}
+.f39-zoom{position:absolute;inset:0;}
+.f39-fg{position:absolute;inset:0;}
+.f39-flash{position:absolute;inset:0;background:#FFFFFF;opacity:0;}
+.f39-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center, rgba(229,83,75,0) 45%, rgba(229,83,75,0.55) 100%);opacity:0;}
+.f39-strip{position:absolute;left:30px;top:112px;display:flex;gap:10px;}
+.f39-sn{position:relative;width:192px;height:56px;border-radius:10px;display:flex;align-items:center;gap:8px;padding:0 10px;font-size:22px;font-weight:800;white-space:nowrap;background:rgba(15,30,51,0.82);border:2px solid rgba(245,239,228,0.18);color:#B8C4D3;}
+.f39-sn i{flex:0 0 30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:19px;background:rgba(245,239,228,0.14);color:#F5EFE4;}
+.f39-snlit{position:absolute;inset:-2px;border-radius:10px;background:#F2A93B;display:flex;align-items:center;gap:8px;padding:0 12px;color:#0F1E33;opacity:0;}
+.f39-sn100{position:absolute;right:-14px;top:-20px;padding:1px 10px;border-radius:100px;background:#1B2E4A;border:2px solid #14B8A6;color:#F5EFE4;font-size:22px;font-weight:800;white-space:nowrap;z-index:2;}
+.f39-sn100 b{position:absolute;left:-2px;right:-2px;top:-2px;bottom:-2px;border-radius:100px;background:#14B8A6;color:#0F1E33;display:flex;align-items:center;justify-content:center;gap:4px;font-weight:800;opacity:0;}
+.f39-snlit i{background:#0F1E33;color:#F2A93B;}
+.f39-tag{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;max-width:1000px;top:186px;white-space:nowrap;font-size:38px;font-weight:800;padding:12px 30px;border-radius:100px;background:rgba(15,30,51,0.92);border:3px solid #14B8A6;color:#F5EFE4;box-shadow:0 10px 24px rgba(0,0,0,0.35);}
+.f39-tag b{color:#F2A93B;font-weight:800;}
+.f39-fact{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;max-width:980px;padding:14px 24px;border-radius:18px;background:#0B1424;border:2px solid rgba(20,184,166,0.55);font-size:27px;font-weight:600;line-height:1.3;color:#F5EFE4;text-align:center;box-shadow:0 10px 24px rgba(0,0,0,0.4);}
+.f39-fact small{display:block;font-size:23px;font-weight:600;color:#B8C4D3;margin-top:4px;}
+.f39-scrim{position:absolute;left:0;right:0;top:0;height:330px;background:linear-gradient(180deg,rgba(11,20,36,0.92) 0%,rgba(11,20,36,0.7) 55%,rgba(11,20,36,0) 100%);}
+.f39-sim{position:absolute;left:36px;top:1238px;padding:6px 16px;border-radius:100px;background:rgba(11,20,36,0.8);border:2px solid rgba(245,239,228,0.18);font-size:23px;font-weight:600;color:#B8C4D3;white-space:nowrap;}
+.f39-banner{position:absolute;left:0;right:0;margin:0 auto;width:900px;top:640px;height:300px;border-radius:26px;background:#F2A93B;color:#0F1E33;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 30px 60px rgba(0,0,0,0.45);transform:rotate(-2deg);}
+.f39-banner span{font-size:44px;font-weight:800;opacity:0.75;}
+.f39-banner b{font-size:72px;white-space:nowrap;font-weight:800;line-height:1.1;text-align:center;}
+.f39-bubble{position:absolute;padding:18px 28px;border-radius:28px;background:#F5EFE4;color:#0F1E33;font-size:36px;font-weight:800;white-space:nowrap;box-shadow:0 14px 30px rgba(0,0,0,0.35);}
+.f39-sticker{position:absolute;padding:16px 28px;border-radius:16px;background:#F2A93B;color:#0F1E33;font-size:44px;font-weight:800;white-space:nowrap;box-shadow:0 14px 28px rgba(0,0,0,0.45);}
+
+
+.f39-bd{position:absolute;left:40px;top:292px;width:1000px;height:1290px;border-radius:22px;background:#F5EFE4;border:12px solid #B8C4D3;box-shadow:0 30px 60px rgba(0,0,0,0.5);box-sizing:border-box;}
+.f39-bh{position:absolute;left:70px;width:760px;color:#1B2E4A;}
+.f39-bt{top:318px;font-size:52px;font-weight:800;}
+.f39-bs{font-size:25px;font-weight:600;line-height:1.3;color:#5C6B82;}
+.f39-row{position:absolute;left:330px;width:690px;height:168px;color:#1B2E4A;}
+.f39-ry{position:absolute;left:0;top:10px;font-size:38px;font-weight:800;white-space:nowrap;}
+.f39-ry small{font-size:28px;font-weight:700;color:#5C6B82;margin-left:10px;}
+.f39-rp{position:absolute;left:0;top:56px;font-size:54px;font-weight:800;color:#0E6B61;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.f39-rp small{font-size:25px;font-weight:700;color:#5C6B82;margin-left:16px;}
+.f39-rw{position:absolute;left:0;top:124px;font-size:27px;font-weight:600;color:#5C6B82;white-space:nowrap;}
+.f39-rd{position:absolute;left:530px;top:20px;width:120px;height:140px;}
+.f39-pip{position:absolute;left:868px;top:300px;width:170px;height:250px;border-radius:30px;background:#070D17;border:5px solid #2C4262;overflow:hidden;box-shadow:0 18px 34px rgba(0,0,0,0.5);}
+.f39-pip span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-size:22px;font-weight:800;color:#F5EFE4;}
+.f39-ycard{position:absolute;left:70px;right:70px;padding:30px 34px;border-radius:26px;background:#2B2210;border:4px solid #F2A93B;box-shadow:0 24px 50px rgba(0,0,0,0.5);}
+.f39-ycard b{display:block;font-size:40px;font-weight:800;margin-bottom:14px;}
+.f39-ycard p{margin:10px 0 0;font-size:33px;font-weight:600;line-height:1.3;}
+.f39-ycard p em{font-style:normal;font-weight:800;color:#F2A93B;}
+.f39-ycard small{display:block;font-size:24px;font-weight:600;color:#B8C4D3;}
+.f39-ic{position:absolute;width:250px;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:32px;font-weight:800;color:#F5EFE4;}
+.f39-br{position:absolute;padding:20px 24px;border-radius:22px;background:#F5EFE4;border:5px solid;box-sizing:border-box;}
+.f39-br b{display:block;font-size:36px;font-weight:800;line-height:1.2;}
+.f39-br small{display:block;margin-top:6px;font-size:24px;font-weight:600;color:#5C6B82;}
+.f39-toastc{position:absolute;left:470px;top:1180px;width:560px;padding:18px 24px;border-radius:24px 8px 24px 24px;background:#22344F;border:3px solid #14B8A6;font-size:32px;font-weight:700;color:#F5EFE4;box-shadow:0 14px 28px rgba(0,0,0,0.45);}
+.f39-toastc small{display:block;font-size:22px;font-weight:700;color:#14B8A6;margin-bottom:4px;}
+
+</style>
+<div id="root" data-composition-id="39-bac-moi" data-width="1080" data-height="1920" data-duration="6.1">
+  <div id="f39-ground" class="f39-ground clip" data-start="0" data-duration="6.1" data-track-index="0"></div>
+  <div id="f39-zoom" class="f39-zoom clip" data-start="0" data-duration="6.1" data-track-index="1">
+    <div id="f39-beat" style="position:absolute;inset:0;transform-origin:540px 960px;"><div id="f39-sw" style="position:absolute;inset:0;transform-origin:540px 960px;">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;">
+  <defs><linearGradient id="f39-bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11223A"/><stop offset="1" stop-color="#0B1626"/></linearGradient></defs>
+  <rect width="1080" height="1920" fill="url(#f39-bw)"/>
+  <rect y="1560" width="1080" height="360" fill="#142640"/>
+  <circle cx="160" cy="180" r="300" fill="#F5EFE4" fill-opacity="0.05"/>
+</svg>
+<div class="f39-bd"></div>
+<div id="f39-h0" class="f39-bh f39-bt">Bậc thang lương</div>
+<div id="f39-h1" class="f39-bh f39-bs" style="top:388px;opacity:1;">Trung vị = mức đứng giữa: một nửa cao hơn, một nửa thấp hơn · khảo sát ITviec 2025–2026</div>
+<div id="f39-h2" class="f39-bh f39-bs" style="top:388px;opacity:0;">Lương trung vị lập trình viên back-end (phần chạy trên máy chủ) · ITviec 2025–2026 · triệu đồng/tháng</div>
+<div id="f39-h3" class="f39-bh f39-bs" style="top:458px;font-size:23px;opacity:1;">Tên cấp bậc và việc từng bậc theo blog TopDev, ITviec, GitLab · mỗi công ty mỗi khác</div>
+<svg id="f39-ladder" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;overflow:visible;">
+  <path id="f39-rail1" d="M112 1560 V604" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="1100" stroke-dashoffset="0"/>
+  <path id="f39-rail2" d="M262 1560 V604" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="1100" stroke-dashoffset="0"/>
+  <path id="f39-rung-0" d="M112 1516 H262" stroke="#0E6B61" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="0"/><path id="f39-rung-1" d="M112 1348 H262" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="150"/><path id="f39-rung-2" d="M112 1180 H262" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="150"/><path id="f39-rung-3" d="M112 1012 H262" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="150"/><path id="f39-rung-4" d="M112 844 H262" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="150"/><path id="f39-rung-5" d="M112 676 H262" stroke="#1B2E4A" stroke-width="10" stroke-linecap="round" stroke-dasharray="150" stroke-dashoffset="150"/>
+  <g id="f39-climber" transform="translate(187 1510)" opacity="1"><g transform="translate(0 0) scale(0.9)" stroke="#E5534B" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-22 -82 M0 -60 L22 -82"/></g></g>
+</svg>
+<div id="f39-row-0" class="f39-row" style="top:1404px;opacity:1;">
+  <div id="f39-ry-0" class="f39-ry">Thực tập<small>(Intern)</small></div>
+  <div id="f39-rp-0" class="f39-rp">học việc</div>
+  <div id="f39-rw-0" class="f39-rw">chọn nơi có người kèm</div>
+  <svg id="f39-rd-0" class="f39-rd" viewBox="-60 -10 120 140"><g transform="translate(28 110) scale(0.9)" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -38 M0 -60 L18 -38"/></g><g transform="translate(-30 110) scale(0.6)" stroke="#5C6B82" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -38 M0 -60 L18 -38"/></g><path d="M-6 60 l14 0" stroke="#5C6B82" stroke-width="4" stroke-dasharray="4 6"/></svg>
+</div><div id="f39-row-1" class="f39-row" style="top:1236px;opacity:0;">
+  <div id="f39-ry-1" class="f39-ry">Dưới 1 năm<small>(Fresher)</small></div>
+  <div id="f39-rp-1" class="f39-rp">~12 triệu</div>
+  <div id="f39-rw-1" class="f39-rw">làm việc được giao, hỏi người đi trước</div>
+  <svg id="f39-rd-1" class="f39-rd" viewBox="-60 -10 120 140"><g transform="translate(-24 110) scale(0.75)" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -38 M0 -60 L18 -38"/></g><path d="M8 20 q30 -24 50 0 q10 16 -10 28 l-10 10 l2 -14 q-26 -6 -32 -24 z" fill="none" stroke="#0E6B61" stroke-width="5"/><text x="34" y="34" text-anchor="middle" font-family="Be Vietnam Pro" font-weight="800" font-size="26" fill="#0E6B61">?</text></svg>
+</div><div id="f39-row-2" class="f39-row" style="top:1068px;opacity:0;">
+  <div id="f39-ry-2" class="f39-ry">1–2 năm<small>(Junior)</small></div>
+  <div id="f39-rp-2" class="f39-rp">~25 triệu</div>
+  <div id="f39-rw-2" class="f39-rw">tự làm việc đơn giản</div>
+  <svg id="f39-rd-2" class="f39-rd" viewBox="-60 -10 120 140"><g transform="translate(-20 110) scale(0.8)" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -58 L-20 -46 M0 -58 L20 -46"/></g><rect x="-40" y="42" width="42" height="34" rx="4" fill="none" stroke="#8A5208" stroke-width="5"/></svg>
+</div><div id="f39-row-3" class="f39-row" style="top:900px;opacity:0;">
+  <div id="f39-ry-3" class="f39-ry">3–4 năm<small>(Middle)</small></div>
+  <div id="f39-rp-3" class="f39-rp">~30 triệu</div>
+  <div id="f39-rw-3" class="f39-rw">làm độc lập, chỉ việc người mới</div>
+  <svg id="f39-rd-3" class="f39-rd" viewBox="-60 -10 120 140"><g transform="translate(-26 110) scale(0.85)" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -40 M0 -60 L30 -70"/></g><g transform="translate(36 110) scale(0.6)" stroke="#5C6B82" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -38 M0 -60 L18 -38"/></g></svg>
+</div><div id="f39-row-4" class="f39-row" style="top:732px;opacity:0;">
+  <div id="f39-ry-4" class="f39-ry">5–8 năm<small>(Senior)</small></div>
+  <div id="f39-rp-4" class="f39-rp">~40 triệu</div>
+  <div id="f39-rw-4" class="f39-rw">bài toán khó, xem code, kèm người</div>
+  <svg id="f39-rd-4" class="f39-rd" viewBox="-60 -10 120 140"><rect x="-50" y="0" width="40" height="28" rx="4" fill="none" stroke="#0E6B61" stroke-width="5"/><rect x="14" y="0" width="40" height="28" rx="4" fill="none" stroke="#0E6B61" stroke-width="5"/><rect x="-18" y="56" width="40" height="28" rx="4" fill="none" stroke="#0E6B61" stroke-width="5"/><path d="M-30 28 L2 56 M34 28 L2 56" stroke="#0E6B61" stroke-width="4"/><g transform="translate(-44 120) scale(0.45)" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -38 M0 -60 L18 -38"/></g><g transform="translate(48 120) scale(0.45)" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-86" r="16"/><path d="M0 -70 V-30 M0 -30 L-16 0 M0 -30 L16 0"/><path d="M0 -60 L-18 -38 M0 -60 L18 -38"/></g></svg>
+</div><div id="f39-row-5" class="f39-row" style="top:564px;opacity:0;">
+  <div id="f39-ry-5" class="f39-ry">Trên 8 năm</div>
+  <div id="f39-rp-5" class="f39-rp">~55 triệu</div>
+  <div id="f39-rw-5" class="f39-rw">số năm không quyết định tất cả</div>
+  <svg id="f39-rd-5" class="f39-rd" viewBox="-60 -10 120 140"><circle cx="0" cy="54" r="44" fill="none" stroke="#1B2E4A" stroke-width="6"/><path d="M0 26 V54 L20 66" stroke="#1B2E4A" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+</div>
+
+</div></div>
+  </div>
+  <div id="f39-fg" class="f39-fg clip" data-start="0" data-duration="6.1" data-track-index="2"><div id="f39-mk" style="position:absolute;left:0;top:0;transform:translate(1040px,1990px);filter:drop-shadow(16px 24px 12px rgba(5,10,20,0.35));">
+<div id="f39-mka" style="position:absolute;left:0;top:0;transform:rotate(62.99deg);transform-origin:0 0;">
+<svg width="1800" height="400" viewBox="-20 -200 1800 400" style="position:absolute;left:-20px;top:-200px;overflow:visible;">
+  <path d="M226 -64 L1760 -128 L1760 128 L226 64 Z" fill="#22385A"/>
+  <path d="M226 18 L1760 40 L1760 128 L226 64 Z" fill="#16263D" opacity="0.55"/>
+  <rect x="2" y="-17" width="150" height="34" rx="10" fill="#14B8A6" stroke="#0B1424" stroke-width="4"/>
+  <path d="M2 -12 L-14 0 L2 12 Z" fill="#1B2E4A"/>
+  <g transform="translate(232 0) rotate(-90) scale(1 -1) scale(0.92)">
+  <path d="M-52 2 C -62 -40 -70 -95 -66 -138 C -40 -152 40 -156 66 -142 C 72 -98 66 -40 52 2 Z" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/>
+  <g transform="rotate(-9 -50 -138)"><rect x="-65" y="-167.4" width="30" height="49.4" rx="15" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="-63" y="-169.4" width="26" height="18" rx="13" fill="#CF9572" opacity="0.55"/><path d="M-59 -149.4 h18" stroke="#F2C8A6" stroke-width="4" stroke-linecap="round" opacity="0.7"/></g><g transform="rotate(-3 -17 -138)"><rect x="-32" y="-175.8" width="30" height="57.8" rx="15" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="-30" y="-177.8" width="26" height="22" rx="13" fill="#CF9572" opacity="0.55"/><path d="M-26 -153.8 h18" stroke="#F2C8A6" stroke-width="4" stroke-linecap="round" opacity="0.7"/></g><g transform="rotate(2 17 -138)"><rect x="2" y="-178.32" width="30" height="60.32" rx="15" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="4" y="-180.32" width="26" height="23" rx="13" fill="#CF9572" opacity="0.55"/><path d="M8 -155.32 h18" stroke="#F2C8A6" stroke-width="4" stroke-linecap="round" opacity="0.7"/></g><g transform="rotate(8 50 -138)"><rect x="35" y="-173.28" width="30" height="55.28" rx="15" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/><rect x="37" y="-175.28" width="26" height="21" rx="13" fill="#CF9572" opacity="0.55"/><path d="M41 -152.28 h18" stroke="#F2C8A6" stroke-width="4" stroke-linecap="round" opacity="0.7"/></g>
+  <g transform="rotate(48 60 -62)"><rect x="44" y="-150" width="32" height="96" rx="16" fill="#E8B48F" stroke="#CF9572" stroke-width="3"/></g>
+  <ellipse cx="-48" cy="-136" rx="9" ry="5" fill="#CF9572" opacity="0.35"/><ellipse cx="-16" cy="-136" rx="9" ry="5" fill="#CF9572" opacity="0.35"/><ellipse cx="16" cy="-136" rx="9" ry="5" fill="#CF9572" opacity="0.35"/><ellipse cx="48" cy="-136" rx="9" ry="5" fill="#CF9572" opacity="0.35"/>
+  <path d="M-58 -128 C -30 -146 30 -148 60 -132" stroke="#F2C8A6" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.5"/></g>
+  <path d="M246 -70 L246 70" stroke="#14B8A6" stroke-opacity="0.6" stroke-width="20" stroke-linecap="round"/>
+</svg></div></div></div>
+  <div id="f39-ov" class="f39-fg clip" data-layout-allow-overlap data-start="0" data-duration="6.1" data-track-index="3"><div id="f39-pvig" style="position:absolute;inset:0;background:radial-gradient(ellipse 75% 62% at 50% 46%, rgba(4,8,15,0) 60%, rgba(4,8,15,0.5) 100%);pointer-events:none;"></div><div id="f39-vig" class="f39-vig"></div><div id="f39-strip" class="f39-strip" style="opacity:1;">
+  <div id="f39-sn-1" class="f39-sn"><i>1</i>Một ngày<div id="f39-snl-1" class="f39-snlit" style="opacity:0;"><i>1</i>Một ngày</div></div>
+  <div id="f39-sn-2" class="f39-sn"><i>2</i>Khó · thuận<div id="f39-snl-2" class="f39-snlit" style="opacity:0;"><i>2</i>Khó · thuận</div></div>
+  <div id="f39-sn-3" class="f39-sn"><i>3</i>Lương<div id="f39-snl-3" class="f39-snlit" style="opacity:1;"><i>3</i>Lương</div><span id="f39-sn100" class="f39-sn100">100tr?<b id="f39-sn100ok">100tr<svg width="20" height="20" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5 9.5-10" stroke="#0F1E33" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></b></span></div>
+  <div id="f39-sn-4" class="f39-sn"><i>4</i>Học gì<div id="f39-snl-4" class="f39-snlit" style="opacity:0;"><i>4</i>Học gì</div></div></div><div id="f39-pip" class="f39-pip" style="opacity:1;"><div style="position:absolute;left:-15px;top:22px;">
+<svg id="f39-cz" width="190" height="190" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="100" fill="#2E6A6A"/>
+  <path d="M30 200 C 36 150 66 132 100 130 C 134 132 164 150 170 200 Z" fill="#F5EFE4"/>
+  <rect x="86" y="112" width="28" height="30" rx="10" fill="#E8B48F"/>
+  <ellipse cx="100" cy="88" rx="50" ry="54" fill="#E8B48F" stroke="#CF9572" stroke-width="2"/>
+  <path d="M48 84 C 44 36 80 26 104 28 C 140 30 158 52 152 86 C 140 64 124 56 100 58 C 80 58 62 66 48 84 Z" fill="#1A1412"/>
+  <g id="f39-cz-eyes"><ellipse cx="82" cy="92" rx="6" ry="8" fill="#1A1412"/><ellipse cx="118" cy="92" rx="6" ry="8" fill="#1A1412"/></g>
+  <g id="f39-cz-brows" ><path d="M70 76 q12 -8 24 0 M106 76 q12 -8 24 0" stroke="#1A1412" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+  <path id="f39-cz-mouth" d="M86 116 q14 14 28 0" stroke="#7A3B2E" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse id="f39-cz-wow" cx="100" cy="120" rx="9" ry="11" fill="#7A3B2E" opacity="0"/>
+  <ellipse cx="70" cy="110" rx="9" ry="5" fill="#E5534B" fill-opacity="0.25"/><ellipse cx="130" cy="110" rx="9" ry="5" fill="#E5534B" fill-opacity="0.25"/>
+</svg></div><span>Em họ</span></div><div id="f39-flash" class="f39-flash"></div>
+<div id="f39-lidt" style="position:absolute;left:-60px;right:-60px;top:-40px;height:1150px;background:#04080F;border-radius:0 0 50% 50% / 0 0 120px 120px;transform-origin:50% 0%;transform:scaleY(0);"></div>
+<div id="f39-lidb" style="position:absolute;left:-60px;right:-60px;bottom:-40px;height:1150px;background:#04080F;border-radius:50% 50% 0 0 / 120px 120px 0 0;transform-origin:50% 100%;transform:scaleY(0);"></div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function () {
+  const P = "f39-";
+  const $ = (s) => document.getElementById(P + s);
+  const tl = gsap.timeline({ paused: true });
+  const D = 6.1;
+  gsap.set($("zoom"), { scale: 1.05, transformOrigin: "540px 1484px" });
+  // channel motion language (assets/style.json → motion)
+  const zoom = (sc, at, dur, ease) => tl.to($("zoom"), { scale: sc, duration: dur || 1.4, ease: ease || "sine.inOut" }, at);
+  const origin = (x, y, at, dur) => dur ? tl.to($("zoom"), { transformOrigin: x + "px " + y + "px", duration: dur, ease: "sine.inOut" }, at) : tl.set($("zoom"), { transformOrigin: x + "px " + y + "px" }, at);
+  const pop = (el, at, from) => tl.fromTo(el, { opacity: 0, scale: from == null ? 0.7 : from }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, at);
+  const fadeIn = (el, at, dur, dy) => tl.fromTo(el, { opacity: 0, y: dy == null ? 16 : dy }, { opacity: 1, y: 0, duration: dur || 0.4, ease: "power3.out" }, at);
+  const fadeOut = (el, at, dur) => tl.to(el, { opacity: 0, duration: dur || 0.3, ease: "power2.in" }, at);
+  const show = (el, at) => tl.set(el, { opacity: 1 }, at);
+  const hide = (el, at) => tl.set(el, { opacity: 0 }, at);
+  const flash = (color, at, peak, dur) => { tl.set($("flash"), { backgroundColor: color }, at); tl.fromTo($("flash"), { opacity: peak || 0.5 }, { opacity: 0, duration: dur || 0.35, ease: "power2.out", immediateRender: false }, at); };
+  const shake = (at, amp, n) => { amp = amp || 12; n = n || 3; tl.fromTo($("beat"), { x: 0, y: 0 }, { x: amp, y: -amp * 0.6, duration: 0.035, repeat: 2 * n - 1, yoyo: true, ease: "none", immediateRender: false }, at); tl.set($("beat"), { x: 0, y: 0 }, at + 0.035 * 2 * n + 0.01); };
+  // text written on left → right (marker / typing reveal)
+  const write = (el, at, dur) => tl.fromTo(el, { clipPath: "inset(0 100% 0 0)", opacity: 1 }, { clipPath: "inset(0 0% 0 0)", duration: dur || 0.6, ease: "none" }, at);
+  // whole numbers stepping evenly (no easing on numbers)
+  const count = (el, from, to, t0, t1, fmt) => { const steps = Math.max(1, Math.round((t1 - t0) / 0.08)); for (let k = 0; k <= steps; k++) { const v = from + (to - from) * k / steps; tl.set(el, { textContent: fmt ? fmt(v) : String(Math.round(v)) }, t0 + (t1 - t0) * k / steps); } };
+  // light a part in the corner strip
+  const lightPart = (n, at) => { [1, 2, 3, 4].forEach(function (k) { if (k !== n) tl.to($("snl-" + k), { opacity: 0, duration: 0.3 }, at); }); tl.fromTo($("snl-" + n), { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, at); };
+  // part banner: up at 0, holds, then flies into its strip slot (narration runs under it)
+  const banner = (n, slotX, slotY) => { tl.fromTo($("banner"), { opacity: 0, scale: 0.86, rotation: -6 }, { opacity: 1, scale: 1, rotation: -2, duration: 0.35, ease: "back.out(1.6)" }, 0.02); tl.to($("banner"), { x: slotX - 540, y: slotY - 790, scale: 0.2, opacity: 0, rotation: 0, duration: 0.55, ease: "power2.in" }, 1.35); lightPart(n, 1.5); };
+
+  // head sway: a smooth curve of absolute video time sampled every 0.3 s, so cuts never jump
+  const swayAt = (t) => { const a = 264.9 + t; return { x: 5 * Math.sin(a * 1.7) + 2 * Math.sin(a * 3.3 + 1), y: 4 * Math.sin(a * 1.3 + 2) + 1.5 * Math.sin(a * 2.9), rotation: 0.3 * Math.sin(a * 1.1 + 0.5) }; };
+  // phs = a time offset per element (a hand-held phone drifts on its own, out of step with the head)
+  const sway = (els, amps, phs) => { els.forEach(function (el, k) { if (!el) return; const m = amps[k], p = phs ? phs[k] : 0; const v0 = swayAt(p); gsap.set(el, { x: v0.x * m, y: v0.y * m, rotation: v0.rotation * m }); for (let t = 0; t < D; t += 0.3) { const v = swayAt(Math.min(D, t + 0.3) + p); tl.to(el, { x: v.x * m, y: v.y * m, rotation: v.rotation * m, duration: Math.min(0.3, D - t), ease: "none" }, t); } }); };
+  // blink: lids close and open (close only / open only at a cut)
+  const blinkClose = (at, dur) => { tl.to([$("lidt"), $("lidb")], { scaleY: 1, duration: dur || 0.12, ease: "power2.in" }, at); };
+  const blinkOpen = (at, dur) => { tl.to([$("lidt"), $("lidb")], { scaleY: 0, duration: dur || 0.2, ease: "power2.out" }, at); };
+  const blink = (at) => { blinkClose(at, 0.1); blinkOpen(at + 0.16, 0.18); };
+  // head turn: a small dip and roll on top of the pan
+  const headTurn = (at, dur, dir) => { tl.to($("zoom"), { y: 22, rotation: dir * 1.4, duration: dur / 2, ease: "sine.in" }, at); tl.to($("zoom"), { y: 0, rotation: 0, duration: dur / 2, ease: "sine.out" }, at + dur / 2); };
+  // mouse: move the cursor (screen coords), click with a ripple; the right hand follows a little
+  const curTo = (x, y, at, dur, ease) => { tl.to($("cur"), { x: x, y: y, duration: dur || 0.45, ease: ease || "power2.inOut" }, at); tl.to($("hand-r"), { x: (x - 700) * 0.06, y: (y - 700) * 0.03, duration: dur || 0.45, ease: ease || "power2.inOut" }, at); };
+  const click = (at) => { tl.fromTo($("curr"), { opacity: 1, scale: 0.4 }, { opacity: 0, scale: 1.4, duration: 0.35, ease: "power2.out", immediateRender: false }, at); tl.to($("hand-r"), { y: "+=6", duration: 0.06, yoyo: true, repeat: 1, ease: "power1.inOut" }, at); };
+  // sip: the right hand leaves the keyboard, the mug comes up close, the head tips down a touch
+  const sip = (at) => { tl.to($("hand-r"), { x: 140, y: 260, duration: 0.3, ease: "power2.in" }, at); tl.set($("cup"), { opacity: 0 }, at + 0.25);
+    tl.fromTo($("ncup"), { opacity: 1, x: 180, y: 420, scale: 0.7, rotation: 8 }, { x: -40, y: -60, scale: 1, rotation: -6, duration: 0.45, ease: "power2.out", immediateRender: false }, at + 0.25);
+    tl.to($("zoom"), { y: -26, duration: 0.45, ease: "sine.inOut" }, at + 0.3);
+    tl.to($("ncup"), { x: 180, y: 420, scale: 0.7, rotation: 8, duration: 0.4, ease: "power2.in" }, at + 1.25); tl.set($("ncup"), { opacity: 0 }, at + 1.65); tl.set($("cup"), { opacity: 1 }, at + 1.62);
+    tl.to($("zoom"), { y: 0, duration: 0.45, ease: "sine.inOut" }, at + 1.25);
+    tl.to($("hand-r"), { x: 0, y: 0, duration: 0.35, ease: "power2.out" }, at + 1.6);
+    [0, 1, 2].forEach(function (k) { tl.fromTo($("nst-" + k), { y: 0, opacity: 0 }, { y: -50, opacity: 0.8, duration: 0.6, ease: "sine.out", immediateRender: false }, at + 0.5 + k * 0.18); tl.to($("nst-" + k), { opacity: 0, duration: 0.3 }, at + 1.1 + k * 0.18); }); };
+  // a hand on the shoulder: slides in from the bottom-right, presses twice, leaves
+  const tap = (at, hold) => { tl.fromTo($("tap"), { opacity: 1, x: 300, y: 200 }, { x: 0, y: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, at);
+    tl.to($("tap"), { y: 14, duration: 0.09, yoyo: true, repeat: 3, ease: "sine.inOut" }, at + 0.3); tl.to($("zoom"), { x: -8, y: 6, duration: 0.09, yoyo: true, repeat: 3, ease: "sine.inOut" }, at + 0.3);
+    tl.to($("tap"), { x: 320, y: 220, opacity: 0, duration: 0.3, ease: "power2.in" }, at + (hold || 0.8)); };
+  sway([$("sw"), $("fg")], [1, 1]);
+
+  // the marker writes a text block: reveal left → right while the hand tip follows; the arm turns
+  // towards the shoulder (1300, 2500) with the same timing
+  const armAt = (x, y) => Math.atan2(2500 - y, 1300 - x) * 180 / Math.PI;
+  gsap.set($("mk"), { x: 1040, y: 1990 }); gsap.set($("mka"), { rotation: armAt(1040, 1990) });
+  const mkTo = (x, y, at, dur, ease) => { tl.to($("mk"), { x: x, y: y, duration: dur || 0.35, ease: ease || "power2.inOut" }, at); tl.to($("mka"), { rotation: armAt(x, y), duration: dur || 0.35, ease: ease || "power2.inOut" }, at); };
+  const writeAt = (id, x0, x1, y, at, dur) => { dur = dur || 0.6; mkTo(x0, y, at - 0.3, 0.3); write($(id), at, dur); mkTo(x1, y + 6, at, dur, "none"); };
+  const draw = (id, at, dur) => tl.to($(id), { strokeDashoffset: 0, duration: dur || 0.4, ease: "power1.inOut" }, at);
+  const mkRest = (at) => mkTo(1040, 1990, at, 0.5);
+  const nod = (at) => { tl.to($("cz"), { y: 8, duration: 0.16, ease: "sine.inOut", yoyo: true, repeat: 3 }, at); };
+  const wow = (at, dur) => { tl.set($("cz-wow"), { opacity: 1 }, at); tl.set($("cz-mouth"), { opacity: 0 }, at); tl.to($("cz-brows"), { y: -6, duration: 0.15 }, at); tl.set($("cz-wow"), { opacity: 0 }, at + (dur || 0.9)); tl.set($("cz-mouth"), { opacity: 1 }, at + (dur || 0.9)); tl.to($("cz-brows"), { y: 0, duration: 0.2 }, at + (dur || 0.9)); };
+  
+  
+  
+  tl.to($("h1"), { opacity: 0, duration: 0.3 }, 1.07); tl.set($("h2"), { opacity: 0 }, 0); tl.to($("h2"), { opacity: 1, duration: 0.4 }, 1.37);
+  draw("rung-1", 0.05, 0.35);
+  tl.set($("row-1"), { opacity: 1 }, 0); ["ry-1", "rp-1", "rw-1", "rd-1"].forEach(function (id) { tl.set($(id), { opacity: 0 }, 0); });
+  writeAt("ry-1", 330, 630, 1276, 0.35, 0.5);
+  writeAt("rp-1", 330, 590, 1336, 1.27, 0.45);
+  writeAt("rw-1", 330, 810, 1386, 2.31, 0.7);
+  tl.fromTo($("rd-1"), { opacity: 0, scale: 0.7, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 3.06);
+  tl.to($("climber"), { opacity: 1, duration: 0.2 }, 0.15);
+  tl.to($("climber"), { y: 1342, duration: 0.55, ease: "power2.inOut" }, 0.15);
+  tl.to($("rung-1"), { stroke: "#0E6B61", duration: 0.3 }, 0.65);
+  mkRest(3.31);
+  origin(540, 1316, 0.1, 1.4);
+  nod(1.57);
+  window.__timelines["39-bac-moi"] = tl;
+})();
+</script>
+</template>
