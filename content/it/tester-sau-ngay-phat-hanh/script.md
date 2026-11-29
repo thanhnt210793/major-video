@@ -1,6 +1,6 @@
 # POV: Kiểm thử phần mềm — sáng sau ngày phát hành, kiểm tra xanh hết mà khách không thấy nút Đặt hàng
 
-Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/khac/kichban_tester-sau-ngay-phat-hanh_final.md`.
+Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/6-tester/kichban_tester-sau-ngay-phat-hanh_final.md`.
 
 ## 1. Đối tượng và mục tiêu
 
@@ -83,7 +83,7 @@ Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là n
 - Người duyệt chọn câu hỏi kết: "Nếu kiểm thử một ứng dụng, bạn sẽ nhờ ai trong nhà dùng thử?" (đang dùng) hay "Ở nhà bạn, ai để chữ điện thoại to nhất?" (vui hơn, ít gắn với nghề hơn).
 - Cảnh `more` (thử thêm máy nhỏ, giao diện tối, chữ đậm) đã được bỏ sau khi soát: nó là cảnh nhẹ nhất và làm nửa sau chùng xuống. Video còn 81,2 s.
 - Cảnh `relief` (tin nhắn gõ dở "Ổn hết rồi chị ơi" cho chị Mai) có thể nối với tập "trước ngày phát hành" nếu loạt video đăng theo thứ tự; cần thống nhất với tập đó.
-- Tệp `kichban/it/khac/kichban_tester-sau-ngay-phat-hanh_final.md` vẫn là bản 59 s; cần chạy `node scripts/kichban.mjs render` để người duyệt thấy bản 86 s.
+- Tệp `kichban/it/6-tester/kichban_tester-sau-ngay-phat-hanh_final.md` vẫn là bản 59 s; cần chạy `node scripts/kichban.mjs render` để người duyệt thấy bản 86 s.
 
 
 Approved by Theo (Thanh Nguyen) on 2026-11-19 for building review videos (chat: "Hãy thực hiện generate ra 5 videos… tôi sẽ review sau khi có 5 videos đó"). The reviewer will still review the content after watching; the Duyệt box in the kichban file is left for them.

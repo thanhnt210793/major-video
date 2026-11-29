@@ -17,7 +17,7 @@ Nghiên cứu và nguồn: [it/top-5-nganh-hot.md](it/top-5-nganh-hot.md)
 | 3 | [Chuyên viên an ninh mạng](it/3-an-ninh-mang/KE-HOACH.md) | 1 ý tưởng | Ý tưởng |
 | 4 | [Chuyên viên phân tích dữ liệu / Kỹ sư dữ liệu](it/4-du-lieu/KE-HOACH.md) | 1 ý tưởng | Ý tưởng |
 | 5 | [Lập trình viên / nhà thiết kế game](it/5-lam-game/KE-HOACH.md) | 1 ý tưởng | Ý tưởng |
-| – | [Nghề khác: Kiểm thử phần mềm (Tester/QC)](it/khac/KE-HOACH.md) | 5 video: [bằng tay hay tự động](it/khac/kichban_tester-manual-hay-auto_final.md), [ngày bình thường](it/khac/kichban_tester-ngay-binh-thuong_final.md), [trước ngày phát hành](it/khac/kichban_tester-truoc-ngay-phat-hanh_final.md), [sau ngày phát hành](it/khac/kichban_tester-sau-ngay-phat-hanh_final.md), [lỗi trên hệ thống thật](it/khac/kichban_tester-loi-he-thong-that_final.md) | Đã có video, chờ bạn xem và duyệt |
+| 6 | [Kiểm thử phần mềm (Tester/QC)](it/6-tester/KE-HOACH.md) | 5 video: [bằng tay hay tự động](it/6-tester/kichban_tester-manual-hay-auto_final.md), [ngày bình thường](it/6-tester/kichban_tester-ngay-binh-thuong_final.md), [trước ngày phát hành](it/6-tester/kichban_tester-truoc-ngay-phat-hanh_final.md), [sau ngày phát hành](it/6-tester/kichban_tester-sau-ngay-phat-hanh_final.md), [lỗi trên hệ thống thật](it/6-tester/kichban_tester-loi-he-thong-that_final.md) | Đã có video, chờ bạn xem và duyệt |
 
 ## Y tế và sức khoẻ
 

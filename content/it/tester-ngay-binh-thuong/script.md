@@ -1,6 +1,6 @@
 # POV: Một ngày bình thường làm kiểm thử — một câu hỏi lúc 9 giờ, một lỗi lúc 3 giờ chiều
 
-Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/khac/kichban_tester-ngay-binh-thuong_final.md`.
+Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/6-tester/kichban_tester-ngay-binh-thuong_final.md`.
 
 ## 1. Đối tượng và mục tiêu
 

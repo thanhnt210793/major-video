@@ -1,6 +1,6 @@
 # POV: Kiểm thử phần mềm — đã đánh dấu "đạt", vậy mà khách vẫn gặp lỗi trên hệ thống thật
 
-Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/khac/kichban_tester-loi-he-thong-that_final.md`.
+Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/6-tester/kichban_tester-loi-he-thong-that_final.md`.
 
 ## 1. Đối tượng và mục tiêu
 
@@ -86,7 +86,7 @@ Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là n
 
 ## Vấn đề còn mở
 
-- **Tệp kịch bản cho người duyệt chưa cập nhật:** `kichban/it/khac/kichban_tester-loi-he-thong-that_final.md` vẫn là bản 56,2 s, 11 cảnh. Cần render lại từ `storyboard.json` và ghi lịch sử chỉnh sửa trước khi gửi người duyệt.
+- **Tệp kịch bản cho người duyệt chưa cập nhật:** `kichban/it/6-tester/kichban_tester-loi-he-thong-that_final.md` vẫn là bản 56,2 s, 11 cảnh. Cần render lại từ `storyboard.json` và ghi lịch sử chỉnh sửa trước khi gửi người duyệt.
 - **Biểu tượng cảm xúc khi dựng:** phông của kênh không có emoji. Cần vẽ ba biểu tượng SVG mới (quả ớt, hai trái tim, hai tay chắp) theo bảng màu kênh, ghi vào `assets/2d/README.md` và `assets/LICENSES.md`.
 - **Hình vẽ mới khác:** giao diện ứng dụng đặt món trên điện thoại (thêm trang có ba ô "Tên người nhận / Địa chỉ / Ghi chú cho quán" và vòng xoay chờ), khung chat nhóm, khung gọi nhanh của anh Quân, bảng theo dõi có công tắc và bộ đếm, phiếu báo lỗi, tài liệu rút kinh nghiệm, bảng bài kiểm tra tự động, hình tấm lưới ở cảnh `takeaway`; anh Quân và anh Tú chỉ cần ảnh đại diện nhỏ.
 - **Chọn mở đầu:** người duyệt có thể đổi sang dự phòng `curiosity-question` nếu muốn câu mở ngắn hơn (11 âm tiết), đổi lại mất chi tiết "mình đã đánh dấu đạt".

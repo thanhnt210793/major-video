@@ -1,6 +1,6 @@
 # POV: Kiểm thử phần mềm — Trước ngày phát hành, gõ "ổn" hay nói "khoan đã"?
 
-Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/khac/kichban_tester-truoc-ngay-phat-hanh_final.md`.
+Bản tổng hợp được tạo từ `storyboard.json`; tệp JSON vẫn là nguồn chính. Trạng thái: **cho phép dựng bản xem thử**. Người duyệt đọc và duyệt ở `kichban/it/6-tester/kichban_tester-truoc-ngay-phat-hanh_final.md`.
 
 ## 1. Đối tượng và mục tiêu
 

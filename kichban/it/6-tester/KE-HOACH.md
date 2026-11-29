@@ -1,8 +1,8 @@
-# Nghề khác — Công nghệ thông tin
+# Kiểm thử phần mềm (Tester / QC)
 
-Những nghề trong nhóm Công nghệ thông tin không nằm trong [top 5 nghề hot](../top-5-nganh-hot.md).
+Nhóm Công nghệ thông tin · nghề thứ 6, ngoài [top 5 nghề hot](../top-5-nganh-hot.md).
 
-## Kiểm thử phần mềm (Tester / QC)
+## Tóm tắt
 
 Người kiểm thử tìm lỗi trước khi phần mềm đến tay người dùng: bấm thử, viết code để máy kiểm tra, báo lỗi cho lập trình viên và xác nhận lỗi đã được sửa.
 
