@@ -22,3 +22,8 @@ videos/*/*/renders/
 # Draft/preview audio (regenerable)
 content/*/*/audio/**/*.wav
 content/*/*/audio/**/*.mp4
+
+# Per-video raw/alternate voice takes and baked music beds (regenerate with the video's tools/: normalize-voice / make-bed)
+videos/*/*/voice-raw/
+videos/*/*/assets/voice-raw/
+videos/*/*/assets/bgm/

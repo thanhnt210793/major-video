@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this project is
 
-A semi-automated pipeline for 30–60 s vertical Vietnamese career-guidance videos ("Career POV") for TikTok and YouTube Shorts, aimed at secondary-school students (THCS/THPT). The full plan, in Vietnamese, is [ai-career-pov-2d-pipeline.md](ai-career-pov-2d-pipeline.md). Section numbers like "§9" below refer to it.
+A semi-automated pipeline for 30–90 s vertical Vietnamese career-guidance videos ("Career POV") for TikTok and YouTube Shorts, aimed at secondary-school students (THCS/THPT). The full plan, in Vietnamese, is [ai-career-pov-2d-pipeline.md](ai-career-pov-2d-pipeline.md). Section numbers like "§9" below refer to it.
 
 The stack:
 - **HyperFrames** (HTML/CSS/SVG + GSAP → MP4; plugin `hyperframes@claude-plugins-official`) renders the video.
@@ -110,7 +110,7 @@ The HyperFrames skills come from the plugin, and `HYPERFRAMES_SKIP_SKILLS=1` is 
 
 ## Style and audio conventions
 
-- The video is 1080×1920 at 30 fps, 30–60 s (the template is 45 s with 7 scenes). Each scene carries one idea, and the hook lands within the first 1–3 s. Frame 0 is fully composed, with no fade from black, and the hook moment is readable by 1 s. The patterns and rules are in `.claude/skills/career-hook/hook-patterns.md`.
+- The video is 1080×1920 at 30 fps, 30–90 s (the template is 45 s with 7 scenes). Each scene carries one idea, and the hook lands within the first 1–3 s. Past 60 s, add a second turn (a new question or twist) around the middle so viewers keep watching. Frame 0 is fully composed, with no fade from black, and the hook moment is readable by 1 s. The patterns and rules are in `.claude/skills/career-hook/hook-patterns.md`.
 - The visuals are 2D vector POV:
   - Illustrated hands in the foreground, and job UI (editors, dashboards, checklists).
   - Subtle parallax, push-ins, cursor movement and typing.

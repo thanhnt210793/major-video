@@ -84,7 +84,7 @@ If the input names a video, a kichban file, an occupation or an idea from `kichb
 
 Judge the idea against the channel:
 - one career and one concrete situation
-- 30–60 s
+- 30–90 s
 - a THCS/THPT audience
 - a first-person POV
 - facts kept separate from fiction
@@ -97,7 +97,7 @@ Reply in chat with four short parts:
 3. **Nên chỉnh:** only what applies, each with a concrete suggestion.
    - Several ideas → pick one, and say which.
    - No concrete situation → 2–3 situations to choose from.
-   - Too long for 60 s → what to cut.
+   - Too long for 90 s → what to cut.
    - Words a 12–18-year-old won't know → simpler words.
    - Facts that need a source (numbers, salaries, "most…") → say you will check them, and that anything unsourced gets cut or rephrased.
    - A weak opening → one hook idea, using the `/career-hook` patterns.

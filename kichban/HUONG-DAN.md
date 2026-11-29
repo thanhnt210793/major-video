@@ -8,7 +8,7 @@ Bạn không cần biết lập trình. Bạn chỉ cần làm 4 việc:
 
 Mọi việc còn lại Claude làm: tìm nguồn, kiểm tra thông tin, viết kịch bản, làm giọng đọc, vẽ hình, dựng video.
 
-Video làm ra là video dọc 30–60 giây cho TikTok và YouTube Shorts. Mỗi video kể **một tình huống** trong **một nghề**, nhìn qua mắt người làm nghề đó, dành cho học sinh cấp 2 và cấp 3.
+Video làm ra là video dọc 30–90 giây cho TikTok và YouTube Shorts. Mỗi video kể **một tình huống** trong **một nghề**, nhìn qua mắt người làm nghề đó, dành cho học sinh cấp 2 và cấp 3.
 
 ## Chuẩn bị (chỉ làm một lần)
 
